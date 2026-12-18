@@ -1,10 +1,10 @@
 {
- "version": "2.3",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.3/ArabicPatchInstaller.exe",
- "exe_sha256": "2ba00285cb2d1ec10d6c71f1ad7dc250a34eeb95782be756347e96b1c06248b4",
- "exe_size": 15195725,
+ "version": "2.4",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.4/ArabicPatchInstaller.exe",
+ "exe_sha256": "116978b81dbf16216814063afb39c798b6e708d60aaa7351121342ea46ae12d1",
+ "exe_size": 15197446,
  "notes": "أول نسخة بالتحديث التلقائي: قائمة الألعاب والبرنامج يتحدّثون وحدهم.",
  "catalog_sha256": "0a5492cbfd30509c50c31bbb4368ae9d2c926bd54dda8c3ab5d1658e5467a22b",
  "games": 309,
- "published": "2026-12-18T23:57:54"
+ "published": "2026-12-18T23:58:49"
 }
