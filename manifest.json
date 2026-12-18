@@ -1,11 +1,11 @@
 {
- "version": "2.7",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.7/ArabicPatchInstaller.exe",
- "exe_sha256": "ddbd67e579629632d597f75b17cb1ad57ec08b96c5a1a7eb3282ec045ff011fa",
- "exe_size": 15885982,
- "notes": "العروض الجديدة توصل بنفس اللحظة وما ترجع للقديمة.",
+ "version": "2.8",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.8/ArabicPatchInstaller.exe",
+ "exe_sha256": "cf53e258392848dd048b54a6d06801d4307aab3d17661fd9607ef5c03f60b2fb",
+ "exe_size": 15884251,
+ "notes": "من تسد البرنامج ينطفي كامل، وما يبقى شي منه شغّال.",
  "catalog_sha256": "88cb30e54c14f2d81aae09324c3d1ddafdb5a20bb6deaa28021336f8933bc69a",
  "catalog_path": "catalogs/88cb30e54c14f2d8.json",
  "games": 309,
- "published": "2026-12-19T00:36:14"
+ "published": "2026-12-19T00:37:21"
 }
