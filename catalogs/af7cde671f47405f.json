@@ -8546,7 +8546,7 @@
     "name": "Resident Evil Requiem",
     "what": "الجزء التاسع · نزلت حديثاً",
     "iqd": "جديد",
-    "usd": "اسأل عن السعر",
+    "usd": "",
     "appid": 3764200,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg"
    },
@@ -8554,7 +8554,7 @@
     "name": "Attack on Titan 3",
     "what": "هجوم العمالقة · نزلت حديثاً",
     "iqd": "جديد",
-    "usd": "اسأل عن السعر",
+    "usd": "",
     "appid": 2916700,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/4f8050e28af7bfa290b187dda2ecf776db7b6c85/header.jpg"
    },
@@ -8562,7 +8562,7 @@
     "name": "Dawn of War IV",
     "what": "Warhammer 40,000 · نزلت حديثاً",
     "iqd": "جديد",
-    "usd": "اسأل عن السعر",
+    "usd": "",
     "appid": 2272360,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg"
    },
@@ -8607,6 +8607,13 @@
     "iqd": "15 ألف",
     "usd": "10$",
     "appid": 1551360
+   },
+   {
+    "name": "Game Pass",
+    "sub": "اشتراك إكس بوكس · مئات الألعاب",
+    "iqd": "اشتراك",
+    "usd": "",
+    "img": "https://cms-assets.xboxservices.com/assets/70/55/705584fb-b715-45b2-a3b0-c7477f171f6a.jpg?n=XGP-PMP_Image-0_Devices_767x550_01.jpg"
    }
   ],
   "services": [
