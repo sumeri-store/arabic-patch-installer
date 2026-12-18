@@ -4,8 +4,8 @@
  "exe_sha256": "748a4fd7f4e62c571e8c1b884b157cef3c6cf7bb247f8e1be5994216b48b9d35",
  "exe_size": 15883603,
  "notes": "صور الألعاب بالعروض تتبدّل وتتحدّث وحدها، وتصليح زر آخر العروض.",
- "catalog_sha256": "70826c6bc8db6926ac64f452fe29f5d9a79a8ed72f94752d6508aff3b963441e",
- "catalog_path": "catalogs/70826c6bc8db6926.json",
+ "catalog_sha256": "88cb30e54c14f2d81aae09324c3d1ddafdb5a20bb6deaa28021336f8933bc69a",
+ "catalog_path": "catalogs/88cb30e54c14f2d8.json",
  "games": 309,
- "published": "2026-12-19T00:29:16"
+ "published": "2026-12-19T00:30:39"
 }

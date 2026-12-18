@@ -8543,40 +8543,70 @@
  "store": {
   "offers": [
    {
+    "name": "Resident Evil Requiem",
+    "what": "الجزء التاسع · نزلت حديثاً",
+    "iqd": "جديد",
+    "usd": "",
+    "appid": 3764200,
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg"
+   },
+   {
+    "name": "Attack on Titan 3",
+    "what": "هجوم العمالقة · نزلت حديثاً",
+    "iqd": "جديد",
+    "usd": "",
+    "appid": 2916700,
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/4f8050e28af7bfa290b187dda2ecf776db7b6c85/header.jpg"
+   },
+   {
+    "name": "Dawn of War IV",
+    "what": "Warhammer 40,000 · نزلت حديثاً",
+    "iqd": "جديد",
+    "usd": "",
+    "appid": 2272360,
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg"
+   },
+   {
     "name": "Resident Evil",
     "what": "11 لعبة · ستيم أوفلاين",
     "iqd": "7 آلاف",
-    "usd": "5$"
+    "usd": "5$",
+    "appid": 1196590
    },
    {
     "name": "Far Cry",
     "what": "9 أجزاء · ستيم أوفلاين",
     "iqd": "7 آلاف",
-    "usd": "5$"
+    "usd": "5$",
+    "appid": 2369390
    },
    {
     "name": "GTA",
     "what": "السلسلة · ستيم أوفلاين",
     "iqd": "7 آلاف",
-    "usd": "5$"
+    "usd": "5$",
+    "appid": 271590
    },
    {
     "name": "Assassin's Creed",
     "what": "السلسلة · ستيم أوفلاين",
     "iqd": "7 آلاف",
-    "usd": "5$"
+    "usd": "5$",
+    "appid": 3035570
    },
    {
     "name": "FromSoftware",
     "what": "تسليم فوري · ستيم أوفلاين",
     "iqd": "7 آلاف",
-    "usd": "5$"
+    "usd": "5$",
+    "appid": 1245620
    },
    {
     "name": "Forza",
     "what": "6 ألعاب · أونلاين على حسابك",
     "iqd": "15 ألف",
-    "usd": "10$"
+    "usd": "10$",
+    "appid": 1551360
    }
   ],
   "services": [
