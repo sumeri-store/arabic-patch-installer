@@ -4,8 +4,8 @@
  "exe_sha256": "cf53e258392848dd048b54a6d06801d4307aab3d17661fd9607ef5c03f60b2fb",
  "exe_size": 15884251,
  "notes": "من تسد البرنامج ينطفي كامل، وما يبقى شي منه شغّال.",
- "catalog_sha256": "88cb30e54c14f2d81aae09324c3d1ddafdb5a20bb6deaa28021336f8933bc69a",
- "catalog_path": "catalogs/88cb30e54c14f2d8.json",
+ "catalog_sha256": "876014dd413694df75e78b3591fa1227343d4e9edadc78307b1a22dc5bcf34b0",
+ "catalog_path": "catalogs/876014dd413694df.json",
  "games": 309,
- "published": "2026-12-19T00:37:21"
+ "published": "2026-12-19T00:40:06"
 }
