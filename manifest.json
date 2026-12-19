@@ -1,11 +1,11 @@
 {
- "version": "2.11",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.11/ArabicPatchInstaller.exe",
- "exe_sha256": "23061de0b39b43624717a4e5bdf6ae30660b967a92130c85eedebbff391eebce",
- "exe_size": 18149943,
- "notes": "تعريبات عرب لوكن: صفحتهم تنفتح داخل البرنامج، تضغط زر التحميل والبرنامج يثبّته وحده.",
- "catalog_sha256": "98b0b8986590be769bd98a7cf304404fb04d727e5ad2e5bd0e77d8e40899a8b2",
- "catalog_path": "catalogs/98b0b8986590be76.json",
- "games": 320,
- "published": "2026-12-19T18:03:05"
+ "version": "2.12",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.12/ArabicPatchInstaller.exe",
+ "exe_sha256": "4b90b82ea0a21573a7c6499dd879b6d994fececbc13da6a1353cad0b91d2f383",
+ "exe_size": 18168251,
+ "notes": "21 تعريب جديد من Arabic L10 Hub (ترجمة علي العجيلي)، وتصليح بسيط عند إلغاء التعريب.",
+ "catalog_sha256": "771950a3b664d6a43ba134ce766ee1f173412055c3028cb0f15ecc9fc2fa0226",
+ "catalog_path": "catalogs/771950a3b664d6a4.json",
+ "games": 340,
+ "published": "2026-12-19T18:41:10"
 }
