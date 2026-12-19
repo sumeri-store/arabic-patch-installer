@@ -35,1335 +35,19 @@
    "name": "شبكة ترس",
    "site": "https://ters.co/",
    "support": "https://github.com/DiNaSoR/Tersreleases/releases"
+  },
+  "athbistudio": {
+   "name": "AthbiStudio",
+   "site": "https://athbistudio.pages.dev/",
+   "support": "https://athbistudio.pages.dev/resources/support/"
+  },
+  "arablocn": {
+   "name": "عرب لوكن",
+   "site": "https://arablocn.com/",
+   "support": "https://arablocn.com/"
   }
  },
  "games": [
-  {
-   "id": "ai-limit",
-   "name": "AI LIMIT",
-   "aliases": [
-    "AI LIMIT"
-   ],
-   "steam_appid": 2407270,
-   "folder_names": [
-    "AI LIMIT"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/ai-limit/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/AI%20LIMIT_AR.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 76.7,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "amnesia-the-bunker",
-   "name": "Amnesia: The Bunker",
-   "aliases": [
-    "Amnesia: The Bunker"
-   ],
-   "steam_appid": 1944430,
-   "folder_names": [
-    "Amnesia: The Bunker"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/amnesia-the-bunker/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Amnesia_etrdream.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 34.0,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "keys25",
-     "page": "https://keys25.com/t/amnesia-the-bunker/",
-     "download": "https://keys25.com/ar-packs/downloads/AmnesiaTheBunker_Arabic_Setup.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 3.8,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "animal-well",
-   "name": "ANIMAL WELL",
-   "aliases": [
-    "ANIMAL WELL"
-   ],
-   "steam_appid": 813230,
-   "folder_names": [
-    "ANIMAL WELL"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/animal-well",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Animal_Well.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.8,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "bad-north",
-   "name": "Bad North",
-   "aliases": [
-    "Bad North"
-   ],
-   "steam_appid": 688420,
-   "folder_names": [
-    "Bad North"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/bad-north/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/BadNorth_AR@etrdream.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 41.0,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "before-your-eyes",
-   "name": "Before Your Eyes",
-   "aliases": [
-    "Before Your Eyes"
-   ],
-   "steam_appid": 1082430,
-   "folder_names": [
-    "Before Your Eyes"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/before-your-eyes",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Before_Your_Eyes.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 1.3,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "blasphemous-2",
-   "name": "Blasphemous 2",
-   "aliases": [
-    "Blasphemous 2"
-   ],
-   "steam_appid": 2114740,
-   "folder_names": [
-    "Blasphemous 2"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/blasphemous-2",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Blasphemous_2.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 37.5,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/blasphemous-2/",
-     "download": "https://ta3reebat.net/Tarib_Blasphemous2_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 59.8,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "castlevania-belmont-s-curse",
-   "name": "Castlevania: Belmont's Curse",
-   "aliases": [
-    "Castlevania: Belmont's Curse"
-   ],
-   "steam_appid": 4231820,
-   "folder_names": [
-    "Castlevania: Belmont's Curse"
-   ],
-   "translations": [
-    {
-     "team": "ters",
-     "page": "https://github.com/DiNaSoR/Tersreleases/releases/tag/castelvaniabcar",
-     "download": "https://github.com/DiNaSoR/Tersreleases/releases/download/castelvaniabcar/CVBC-Arabic-2.1.2-Dub-Drag-and-Drop.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": "2.1.2",
-     "size_mb": 162.1,
-     "sha256": null,
-     "root": "CVBC-Arabic-2.1.2-Dub-Drag-and-Drop/Copy-to-Game",
-     "new_folders": [
-      "dotnet"
-     ],
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/castlevania-belmonts-curse/",
-     "download": "https://ta3reebat.net/Tarib_Castlevania_Belmonts_Curse_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 1.7,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "celeste",
-   "name": "Celeste",
-   "aliases": [
-    "Celeste"
-   ],
-   "steam_appid": 504230,
-   "folder_names": [
-    "Celeste"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/celeste",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Celeste.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 2.1,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "cuphead",
-   "name": "Cuphead",
-   "aliases": [
-    "Cuphead"
-   ],
-   "steam_appid": 268910,
-   "folder_names": [
-    "Cuphead"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/cuphead/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Cuphead_AR_1.3.4%20.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 86.9,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/cuphead/",
-     "download": "https://ta3reebat.net/Tarib_Cuphead_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 17.9,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "dishonored-2",
-   "name": "Dishonored 2",
-   "aliases": [
-    "Dishonored 2"
-   ],
-   "steam_appid": 403640,
-   "folder_names": [
-    "Dishonored 2"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/dishonored-2",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Dishonored_2.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 18.1,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/dishonored-2/",
-     "download": "https://ta3reebat.net/Tarib_Dishonored2_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 5.1,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "dynasty-warriors-3-complete-edition-remastered",
-   "name": "DYNASTY WARRIORS 3: Complete Edition Remastered",
-   "aliases": [
-    "DYNASTY WARRIORS 3: Complete Edition Remastered"
-   ],
-   "steam_appid": 3841510,
-   "folder_names": [
-    "DYNASTY WARRIORS 3: Complete Edition Remastered"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/dynasty-warriors-3",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Dynasty_Warriors_3.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 5.8,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "ender-magnolia-bloom-in-the-mist",
-   "name": "ENDER MAGNOLIA: Bloom in the Mist",
-   "aliases": [
-    "ENDER MAGNOLIA: Bloom in the Mist"
-   ],
-   "steam_appid": 2725260,
-   "folder_names": [
-    "ENDER MAGNOLIA: Bloom in the Mist"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/ender-magnolia",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_ENDER_MAGNOLIA.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 1.8,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "goodnight-universe",
-   "name": "Goodnight Universe",
-   "aliases": [
-    "Goodnight Universe"
-   ],
-   "steam_appid": 2416100,
-   "folder_names": [
-    "Goodnight Universe"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/goodnight-universe",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Goodnight_Universe.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.3,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "hades",
-   "name": "Hades",
-   "aliases": [
-    "Hades"
-   ],
-   "steam_appid": 1145360,
-   "folder_names": [
-    "Hades"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/hades",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Hades.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 4.6,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/hades/",
-     "download": "https://ta3reebat.net/Tarib_Hades_Installer_V2.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 4.6,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    },
-    {
-     "team": "keys25",
-     "page": "https://keys25.com/t/hades/",
-     "download": "https://keys25.com/ar-packs/downloads/Hades_Arabic_Setup_V2.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 7.3,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "hades-ii",
-   "name": "Hades II",
-   "aliases": [
-    "Hades II"
-   ],
-   "steam_appid": 1145350,
-   "folder_names": [
-    "Hades II"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/hades-ii",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Hades_II.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 3.5,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "half-life",
-   "name": "Half-Life",
-   "aliases": [
-    "Half-Life"
-   ],
-   "steam_appid": 70,
-   "folder_names": [
-    "Half-Life"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/half-life/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/HLSubtitles-ar-1.0.2.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 66.3,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "hollow-knight",
-   "name": "Hollow Knight",
-   "aliases": [
-    "Hollow Knight"
-   ],
-   "steam_appid": 367520,
-   "folder_names": [
-    "Hollow Knight"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/hollow-knight",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Hollow_Knight.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 1.0,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/hollow-knight/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/HKEtr%201.1.0%20-%201.512620%20Windows%20BepInEx5.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 2.0,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/hollow-knight/",
-     "download": "https://ta3reebat.net/Tarib_HollowKnight_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 5.1,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "inscryption",
-   "name": "Inscryption",
-   "aliases": [
-    "Inscryption"
-   ],
-   "steam_appid": 1092790,
-   "folder_names": [
-    "Inscryption"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/inscryption",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Inscryption.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 1.8,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "junji-ito-maniac-an-infinite-gaol",
-   "name": "Junji Ito Maniac: An Infinite Gaol",
-   "aliases": [
-    "Junji Ito Maniac: An Infinite Gaol"
-   ],
-   "steam_appid": 3633250,
-   "folder_names": [
-    "Junji Ito Maniac: An Infinite Gaol"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/junji-ito-maniac-an-infinite-gaol/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/JIM_AR_0.7.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.5,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "of-ash-and-steel",
-   "name": "Of Ash and Steel",
-   "aliases": [
-    "Of Ash and Steel"
-   ],
-   "steam_appid": 2893820,
-   "folder_names": [
-    "Of Ash and Steel"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/of-ash-and-steel",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Of_Ash_and_Steel.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 1.7,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "omori",
-   "name": "OMORI",
-   "aliases": [
-    "OMORI"
-   ],
-   "steam_appid": 1150690,
-   "folder_names": [
-    "OMORI"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/omori",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_OMORI.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 24.8,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/omori/",
-     "download": "https://github.com/YLBlack/omoriAR-website/releases/download/v1.0.8.1/Omori.AR.release.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 77.1,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/omori/",
-     "download": "https://ta3reebat.net/Tarib_OMORI_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 51.3,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "once-upon-a-puppet",
-   "name": "Once Upon A Puppet",
-   "aliases": [
-    "Once Upon A Puppet"
-   ],
-   "steam_appid": 1904880,
-   "folder_names": [
-    "Once Upon A Puppet"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/once-upon-a-puppet",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Once_Upon_a_Puppet.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.8,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "outer-wilds",
-   "name": "Outer Wilds",
-   "aliases": [
-    "Outer Wilds"
-   ],
-   "steam_appid": 753640,
-   "folder_names": [
-    "Outer Wilds"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/outer-wilds",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Outer_Wilds.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 1.8,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "paper-trail",
-   "name": "Paper Trail",
-   "aliases": [
-    "Paper Trail"
-   ],
-   "steam_appid": 1889740,
-   "folder_names": [
-    "Paper Trail"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/paper-trail",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Paper_Trail.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.8,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "peak",
-   "name": "PEAK",
-   "aliases": [
-    "PEAK"
-   ],
-   "steam_appid": 3527290,
-   "folder_names": [
-    "PEAK"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/peak/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Peak%20ETRD%20v1.3.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 2.3,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "peppered",
-   "name": "Peppered",
-   "aliases": [
-    "PEPPERED"
-   ],
-   "steam_appid": 1213600,
-   "folder_names": [
-    "Peppered"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/peppered",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_PEPPERED.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.2,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "phantom-blade-zero",
-   "name": "Phantom Blade Zero",
-   "aliases": [
-    "Phantom Blade Zero"
-   ],
-   "steam_appid": 4115450,
-   "folder_names": [
-    "Phantom Blade Zero"
-   ],
-   "translations": [
-    {
-     "team": "ters",
-     "page": "https://github.com/DiNaSoR/Tersreleases/releases/tag/phantomBladeAR",
-     "download": "https://github.com/DiNaSoR/Tersreleases/releases/download/phantomBladeAR/PBZ-Arabic-Portable-1.0.7.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": "1.0.7",
-     "size_mb": 17.9,
-     "sha256": null,
-     "root": null,
-     "new_folders": [
-      "platform"
-     ],
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/phantom-blade-zero/",
-     "download": "https://ta3reebat.net/Tarib_PhantomBladeZero_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 88.9,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    },
-    {
-     "team": "keys25",
-     "page": "https://keys25.com/t/phantom-blade-zero/",
-     "download": "https://keys25.com/ar-packs/downloads/PhantomBladeZero_Arabic_Setup_V2.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 111.9,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "restory-chill-electronics-repairs",
-   "name": "ReStory: Chill Electronics Repairs",
-   "aliases": [
-    "ReStory: Chill Electronics Repairs"
-   ],
-   "steam_appid": 3812600,
-   "folder_names": [
-    "ReStory: Chill Electronics Repairs"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/restory",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Restory.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.4,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "sheepy-a-short-adventure",
-   "name": "Sheepy: A Short Adventure",
-   "aliases": [
-    "Sheepy: A Short Adventure"
-   ],
-   "steam_appid": 1568400,
-   "folder_names": [
-    "Sheepy: A Short Adventure"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/sheepy-a-short-adventure",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Sheepy_A_Short_Adventure.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 207.2,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "shovel-knight-treasure-trove",
-   "name": "Shovel Knight: Treasure Trove",
-   "aliases": [
-    "Shovel Knight: Treasure Trove"
-   ],
-   "steam_appid": 250760,
-   "folder_names": [
-    "Shovel Knight: Treasure Trove"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/shovel-knight",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Shovel_Knight.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 7.2,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "silent-hill-f",
-   "name": "SILENT HILL f",
-   "aliases": [
-    "SILENT HILL f"
-   ],
-   "steam_appid": 2947440,
-   "folder_names": [
-    "SILENT HILL f"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/silent-hill-f/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Silent%20Hill%20f%20v11%20ETRD.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.9,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/silent-hill-f/",
-     "download": "https://ta3reebat.net/Tarib_SilentHillF_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 1.4,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "silver-pines",
-   "name": "Silver Pines",
-   "aliases": [
-    "Silver Pines"
-   ],
-   "steam_appid": 2333000,
-   "folder_names": [
-    "Silver Pines"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/silver-pines",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Silver_Pines.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 1.3,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "keys25",
-     "page": "https://keys25.com/t/silver-pines/",
-     "download": "https://keys25.com/ar-packs/downloads/SilverPines_Arabic_Setup_V2.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 23.3,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "slay-the-spire-2",
-   "name": "Slay the Spire 2",
-   "aliases": [
-    "Slay the Spire 2"
-   ],
-   "steam_appid": 2868840,
-   "folder_names": [
-    "Slay the Spire 2"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/slay-the-spire-2",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_STS2.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.3,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/slay-the-spire-2/",
-     "download": "https://ta3reebat.net/Tarib_SlayTheSpire2_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 2.3,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "super-battle-golf",
-   "name": "Super Battle Golf",
-   "aliases": [
-    "Super Battle Golf"
-   ],
-   "steam_appid": 4069520,
-   "folder_names": [
-    "Super Battle Golf"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/super-battle-golf/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Super%20Battle%20Golf%20ETRD.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 1.7,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "the-drifter",
-   "name": "The Drifter",
-   "aliases": [
-    "The Drifter"
-   ],
-   "steam_appid": 1170570,
-   "folder_names": [
-    "The Drifter"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/the-drifter",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_The_Drifter.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 7.2,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "the-perfect-pencil",
-   "name": "The Perfect Pencil",
-   "aliases": [
-    "The Perfect Pencil"
-   ],
-   "steam_appid": 1858810,
-   "folder_names": [
-    "The Perfect Pencil"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/the-perfect-pencil",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_The_Perfect_Pencil.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 9.1,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "the-stanley-parable-ultra-deluxe",
-   "name": "The Stanley Parable: Ultra Deluxe",
-   "aliases": [
-    "The Stanley Parable: Ultra Deluxe"
-   ],
-   "steam_appid": 1703340,
-   "folder_names": [
-    "The Stanley Parable: Ultra Deluxe"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/the-stanley-parable-ultra-deluxe",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_The.Stanley.Parable.Ultra.Deluxe.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 1.8,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "under-the-island",
-   "name": "Under The Island",
-   "aliases": [
-    "Under the Island"
-   ],
-   "steam_appid": 1583520,
-   "folder_names": [
-    "Under The Island"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/under-the-island",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Under_The_Island.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 22.5,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "viewfinder",
-   "name": "Viewfinder",
-   "aliases": [
-    "Viewfinder"
-   ],
-   "steam_appid": 1382070,
-   "folder_names": [
-    "Viewfinder"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/viewfinder",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Viewfinder.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.9,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "what-remains-of-edith-finch",
-   "name": "What Remains of Edith Finch",
-   "aliases": [
-    "What Remains of Edith Finch"
-   ],
-   "steam_appid": 501300,
-   "folder_names": [
-    "What Remains of Edith Finch"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/what-remains-of-edith-finch",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_What_Remains_of_Edith_Finch.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 19.7,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "wuchang-fallen-feathers",
-   "name": "WUCHANG: Fallen Feathers",
-   "aliases": [
-    "Wuchang: Fallen Feathers"
-   ],
-   "steam_appid": 2277560,
-   "folder_names": [
-    "WUCHANG: Fallen Feathers"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/wuchang-fallen-feathers/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Wuchang_etrdream_AR_1.0.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 5.5,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "yumenikki-dream-diary",
-   "name": "YUMENIKKI -DREAM DIARY-",
-   "aliases": [
-    "YUMENIKKI -DREAM DIARY"
-   ],
-   "steam_appid": 774811,
-   "folder_names": [
-    "YUMENIKKI -DREAM DIARY-"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/yumenikki-dream-diary/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/DreamDiary_AR.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 51.2,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 1
-  },
   {
    "id": "007-first-light",
    "name": "007 First Light",
@@ -1386,6 +70,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/007-first-light/",
+     "download": "https://arablocn.com/007-first-light/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -1561,6 +256,59 @@
    "tier": 2
   },
   {
+   "id": "ai-limit",
+   "name": "AI LIMIT",
+   "aliases": [
+    "AI LIMIT"
+   ],
+   "steam_appid": 2407270,
+   "folder_names": [
+    "AI LIMIT"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/ai-limit/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/AI%20LIMIT_AR.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 76.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "alan-wake-2",
+   "name": "Alan Wake 2",
+   "aliases": [
+    "Alan Wake 2"
+   ],
+   "steam_appid": null,
+   "folder_names": [
+    "Alan Wake 2"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/alan-wake-2/",
+     "download": "https://arablocn.com/alan-wake-2/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "alice-madness-returns",
    "name": "Alice: Madness Returns",
    "aliases": [
@@ -1613,6 +361,48 @@
    "tier": 2
   },
   {
+   "id": "amnesia-the-bunker",
+   "name": "Amnesia: The Bunker",
+   "aliases": [
+    "Amnesia: The Bunker"
+   ],
+   "steam_appid": 1944430,
+   "folder_names": [
+    "Amnesia: The Bunker"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/amnesia-the-bunker/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/Amnesia_etrdream.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 34.0,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/amnesia-the-bunker/",
+     "download": "https://keys25.com/ar-packs/downloads/AmnesiaTheBunker_Arabic_Setup.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 3.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "aniimo",
    "name": "Aniimo",
    "aliases": [
@@ -1637,6 +427,32 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "animal-well",
+   "name": "ANIMAL WELL",
+   "aliases": [
+    "ANIMAL WELL"
+   ],
+   "steam_appid": 813230,
+   "folder_names": [
+    "ANIMAL WELL"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/animal-well",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Animal_Well.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.8,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "armored-core-vi-fires-of-rubicon",
@@ -1689,6 +505,34 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "bad-north",
+   "name": "Bad North",
+   "aliases": [
+    "Bad North"
+   ],
+   "steam_appid": 688420,
+   "folder_names": [
+    "Bad North"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/bad-north/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/BadNorth_AR@etrdream.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 41.0,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "baldur-s-gate-3",
@@ -1891,6 +735,32 @@
    "tier": 2
   },
   {
+   "id": "before-your-eyes",
+   "name": "Before Your Eyes",
+   "aliases": [
+    "Before Your Eyes"
+   ],
+   "steam_appid": 1082430,
+   "folder_names": [
+    "Before Your Eyes"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/before-your-eyes",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Before_Your_Eyes.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 1.3,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "beyond-two-souls",
    "name": "Beyond: Two Souls",
    "aliases": [
@@ -1964,9 +834,58 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/black-myth-wukong/",
+     "download": "https://arablocn.com/black-myth-wukong/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "blasphemous-2",
+   "name": "Blasphemous 2",
+   "aliases": [
+    "Blasphemous 2"
+   ],
+   "steam_appid": 2114740,
+   "folder_names": [
+    "Blasphemous 2"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/blasphemous-2",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Blasphemous_2.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 37.5,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/blasphemous-2/",
+     "download": "https://ta3reebat.net/Tarib_Blasphemous2_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 59.8,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "borderlands-2",
@@ -2149,6 +1068,85 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "castlevania-belmont-s-curse",
+   "name": "Castlevania: Belmont's Curse",
+   "aliases": [
+    "Castlevania: Belmont's Curse"
+   ],
+   "steam_appid": 4231820,
+   "folder_names": [
+    "Castlevania: Belmont's Curse"
+   ],
+   "translations": [
+    {
+     "team": "ters",
+     "page": "https://github.com/DiNaSoR/Tersreleases/releases/tag/castelvaniabcar",
+     "download": "https://github.com/DiNaSoR/Tersreleases/releases/download/castelvaniabcar/CVBC-Arabic-2.1.2-Dub-Drag-and-Drop.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": "2.1.2",
+     "size_mb": 162.1,
+     "sha256": null,
+     "root": "CVBC-Arabic-2.1.2-Dub-Drag-and-Drop/Copy-to-Game",
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/castlevania-belmonts-curse/",
+     "download": "https://ta3reebat.net/Tarib_Castlevania_Belmonts_Curse_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 1.7,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/castlevania-belmonts-curse/",
+     "download": "https://arablocn.com/castlevania-belmonts-curse/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "celeste",
+   "name": "Celeste",
+   "aliases": [
+    "Celeste"
+   ],
+   "steam_appid": 504230,
+   "folder_names": [
+    "Celeste"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/celeste",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Celeste.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 2.1,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "cities-skylines",
@@ -2435,6 +1433,46 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "cuphead",
+   "name": "Cuphead",
+   "aliases": [
+    "Cuphead"
+   ],
+   "steam_appid": 268910,
+   "folder_names": [
+    "Cuphead"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/cuphead/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/Cuphead_AR_1.3.4%20.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 86.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/cuphead/",
+     "download": "https://ta3reebat.net/Tarib_Cuphead_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 17.9,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "dark-souls-iii",
@@ -2847,6 +1885,44 @@
    "tier": 2
   },
   {
+   "id": "dishonored-2",
+   "name": "Dishonored 2",
+   "aliases": [
+    "Dishonored 2"
+   ],
+   "steam_appid": 403640,
+   "folder_names": [
+    "Dishonored 2"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/dishonored-2",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Dishonored_2.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 18.1,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/dishonored-2/",
+     "download": "https://ta3reebat.net/Tarib_Dishonored2_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 5.1,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "dishonored-death-of-the-outsider",
    "name": "Dishonored®: Death of the Outsider™",
    "aliases": [
@@ -2979,6 +2055,32 @@
    "tier": 2
   },
   {
+   "id": "dynasty-warriors-3-complete-edition-remastered",
+   "name": "DYNASTY WARRIORS 3: Complete Edition Remastered",
+   "aliases": [
+    "DYNASTY WARRIORS 3: Complete Edition Remastered"
+   ],
+   "steam_appid": 3841510,
+   "folder_names": [
+    "DYNASTY WARRIORS 3: Complete Edition Remastered"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/dynasty-warriors-3",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Dynasty_Warriors_3.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 5.8,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "dyson-sphere-program",
    "name": "Dyson Sphere Program",
    "aliases": [
@@ -3003,6 +2105,57 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "end-of-abyss",
+   "name": "End of Abyss",
+   "aliases": [
+    "End of Abyss"
+   ],
+   "steam_appid": null,
+   "folder_names": [
+    "End of Abyss"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/end-of-abyss/",
+     "download": "https://arablocn.com/end-of-abyss/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "ender-magnolia-bloom-in-the-mist",
+   "name": "ENDER MAGNOLIA: Bloom in the Mist",
+   "aliases": [
+    "ENDER MAGNOLIA: Bloom in the Mist"
+   ],
+   "steam_appid": 2725260,
+   "folder_names": [
+    "ENDER MAGNOLIA: Bloom in the Mist"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/ender-magnolia",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_ENDER_MAGNOLIA.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 1.8,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "enshrouded",
@@ -3319,6 +2472,96 @@
    "tier": 2
   },
   {
+   "id": "final-fantasy",
+   "name": "FINAL FANTASY",
+   "aliases": [
+    "FINAL FANTASY Pixel Remaster"
+   ],
+   "steam_appid": 1173770,
+   "folder_names": [
+    "FINAL FANTASY"
+   ],
+   "translations": [
+    {
+     "team": "athbistudio",
+     "page": "https://athbistudio.pages.dev/projects/ff1pr/",
+     "download": "https://drive.usercontent.google.com/download?id=1wC50XiQ_7HjCkCj8RBYMmTKO-ZJbUFU-&export=download",
+     "kind": "7z",
+     "tier": 1,
+     "version": "1.00",
+     "size_mb": 23.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-ii",
+   "name": "FINAL FANTASY II",
+   "aliases": [
+    "FINAL FANTASY II Pixel Remaster"
+   ],
+   "steam_appid": 1173780,
+   "folder_names": [
+    "FINAL FANTASY II"
+   ],
+   "translations": [
+    {
+     "team": "athbistudio",
+     "page": "https://athbistudio.pages.dev/projects/ff2pr/",
+     "download": "https://drive.usercontent.google.com/download?id=1XR6OI0ikDGkVJ1FWL_dch9Nf4IyKkc3r&export=download",
+     "kind": "7z",
+     "tier": 1,
+     "version": "1.00",
+     "size_mb": 23.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-iii",
+   "name": "FINAL FANTASY III",
+   "aliases": [
+    "FINAL FANTASY III Pixel Remaster"
+   ],
+   "steam_appid": 1173790,
+   "folder_names": [
+    "FINAL FANTASY III"
+   ],
+   "translations": [
+    {
+     "team": "athbistudio",
+     "page": "https://athbistudio.pages.dev/projects/ff3pr/",
+     "download": "https://drive.usercontent.google.com/download?id=1KORfui6XQAWHLVsFBw21AvBLMkUKEI_d&export=download",
+     "kind": "7z",
+     "tier": 1,
+     "version": "1.00",
+     "size_mb": 23.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "final-fantasy-resonance",
    "name": "FINAL FANTASY RESONANCE",
    "aliases": [
@@ -3343,6 +2586,34 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "final-fantasy-vii",
+   "name": "FINAL FANTASY VII",
+   "aliases": [
+    "FINAL FANTASY VII"
+   ],
+   "steam_appid": 3837340,
+   "folder_names": [
+    "FINAL FANTASY VII"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/final-fantasy-vii",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_FFVII.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 123.6,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "final-fantasy-vii-rebirth",
@@ -3392,9 +2663,45 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/final-fantasy-vii-remake-intergrade/",
+     "download": "https://arablocn.com/final-fantasy-vii-remake-intergrade/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "final-fantasy-xv-windows-edition",
+   "name": "FINAL FANTASY XV WINDOWS EDITION",
+   "aliases": [
+    "FINAL FANTASY XV WINDOWS EDITION"
+   ],
+   "steam_appid": 637650,
+   "folder_names": [
+    "FINAL FANTASY XV WINDOWS EDITION"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/final-fantasy-xv-windows-edition/",
+     "download": "https://arablocn.com/final-fantasy-xv-windows-edition/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "forza-horizon-6",
@@ -3544,6 +2851,32 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "goodnight-universe",
+   "name": "Goodnight Universe",
+   "aliases": [
+    "Goodnight Universe"
+   ],
+   "steam_appid": 2416100,
+   "folder_names": [
+    "Goodnight Universe"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/goodnight-universe",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Goodnight_Universe.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.3,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "grand-theft-auto-iv-the-complete-edition",
@@ -3756,6 +3089,112 @@
    "tier": 2
   },
   {
+   "id": "hades",
+   "name": "Hades",
+   "aliases": [
+    "Hades"
+   ],
+   "steam_appid": 1145360,
+   "folder_names": [
+    "Hades"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/hades",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Hades.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 4.6,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/hades/",
+     "download": "https://ta3reebat.net/Tarib_Hades_Installer_V2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 4.6,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/hades/",
+     "download": "https://keys25.com/ar-packs/downloads/Hades_Arabic_Setup_V2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 7.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "hades-ii",
+   "name": "Hades II",
+   "aliases": [
+    "Hades II"
+   ],
+   "steam_appid": 1145350,
+   "folder_names": [
+    "Hades II"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/hades-ii",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Hades_II.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 3.5,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "half-life",
+   "name": "Half-Life",
+   "aliases": [
+    "Half-Life"
+   ],
+   "steam_appid": 70,
+   "folder_names": [
+    "Half-Life"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/half-life/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/HLSubtitles-ar-1.0.2.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 66.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "halo-campaign-evolved",
    "name": "Halo: Campaign Evolved",
    "aliases": [
@@ -3881,9 +3320,83 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/hitman-world-of-assassination/",
+     "download": "https://arablocn.com/hitman-world-of-assassination/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "hollow-knight",
+   "name": "Hollow Knight",
+   "aliases": [
+    "Hollow Knight"
+   ],
+   "steam_appid": 367520,
+   "folder_names": [
+    "Hollow Knight"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/hollow-knight",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Hollow_Knight.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 1.0,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/hollow-knight/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/HKEtr%201.1.0%20-%201.512620%20Windows%20BepInEx5.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 2.0,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/hollow-knight/",
+     "download": "https://ta3reebat.net/Tarib_HollowKnight_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 5.1,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/hollow-knight/",
+     "download": "https://arablocn.com/hollow-knight/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "hollow-knight-silksong",
@@ -3907,6 +3420,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/hollow-knight-silksong-2/",
+     "download": "https://arablocn.com/hollow-knight-silksong-2/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -4044,6 +3568,32 @@
    "tier": 2
   },
   {
+   "id": "inscryption",
+   "name": "Inscryption",
+   "aliases": [
+    "Inscryption"
+   ],
+   "steam_appid": 1092790,
+   "folder_names": [
+    "Inscryption"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/inscryption",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Inscryption.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 1.8,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "it-takes-two",
    "name": "It Takes Two",
    "aliases": [
@@ -4108,6 +3658,34 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "junji-ito-maniac-an-infinite-gaol",
+   "name": "Junji Ito Maniac: An Infinite Gaol",
+   "aliases": [
+    "Junji Ito Maniac: An Infinite Gaol"
+   ],
+   "steam_appid": 3633250,
+   "folder_names": [
+    "Junji Ito Maniac: An Infinite Gaol"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/junji-ito-maniac-an-infinite-gaol/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/JIM_AR_0.7.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "jurassic-world-evolution-2",
@@ -4261,6 +3839,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/lies-of-p/",
+     "download": "https://arablocn.com/lies-of-p/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -4368,6 +3957,31 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "lords-of-the-fallen",
+   "name": "Lords of the Fallen",
+   "aliases": [
+    "Lords of the Fallen"
+   ],
+   "steam_appid": 1501750,
+   "folder_names": [
+    "Lords of the Fallen"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/lords-of-the-fallen/",
+     "download": "https://arablocn.com/lords-of-the-fallen/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "lost-bitcoin",
@@ -4549,6 +4163,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/mafia-the-old-country/",
+     "download": "https://arablocn.com/mafia-the-old-country/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -4965,6 +4590,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/mouse-p-i-for-hire/",
+     "download": "https://arablocn.com/mouse-p-i-for-hire/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -5043,6 +4679,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/nier-replicant-ver-1-22474487139/",
+     "download": "https://arablocn.com/nier-replicant-ver-1-22474487139/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -5069,6 +4716,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/nier-automata/",
+     "download": "https://arablocn.com/nier-automata/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -5178,6 +4836,84 @@
    "tier": 2
   },
   {
+   "id": "of-ash-and-steel",
+   "name": "Of Ash and Steel",
+   "aliases": [
+    "Of Ash and Steel"
+   ],
+   "steam_appid": 2893820,
+   "folder_names": [
+    "Of Ash and Steel"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/of-ash-and-steel",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Of_Ash_and_Steel.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 1.7,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "omori",
+   "name": "OMORI",
+   "aliases": [
+    "OMORI"
+   ],
+   "steam_appid": 1150690,
+   "folder_names": [
+    "OMORI"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/omori",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_OMORI.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 24.8,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/omori/",
+     "download": "https://github.com/YLBlack/omoriAR-website/releases/download/v1.0.8.1/Omori.AR.release.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 77.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/omori/",
+     "download": "https://ta3reebat.net/Tarib_OMORI_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 51.3,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "once-human",
    "name": "Once Human",
    "aliases": [
@@ -5202,6 +4938,32 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "once-upon-a-puppet",
+   "name": "Once Upon A Puppet",
+   "aliases": [
+    "Once Upon A Puppet"
+   ],
+   "steam_appid": 1904880,
+   "folder_names": [
+    "Once Upon A Puppet"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/once-upon-a-puppet",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Once_Upon_a_Puppet.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.8,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "ori-and-the-blind-forest",
@@ -5254,6 +5016,32 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "outer-wilds",
+   "name": "Outer Wilds",
+   "aliases": [
+    "Outer Wilds"
+   ],
+   "steam_appid": 753640,
+   "folder_names": [
+    "Outer Wilds"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/outer-wilds",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Outer_Wilds.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 1.8,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "outlast",
@@ -5412,6 +5200,32 @@
    "tier": 2
   },
   {
+   "id": "paper-trail",
+   "name": "Paper Trail",
+   "aliases": [
+    "Paper Trail"
+   ],
+   "steam_appid": 1889740,
+   "folder_names": [
+    "Paper Trail"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/paper-trail",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Paper_Trail.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.8,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "path-of-exile-2",
    "name": "Path of Exile 2",
    "aliases": [
@@ -5436,6 +5250,60 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "peak",
+   "name": "PEAK",
+   "aliases": [
+    "PEAK"
+   ],
+   "steam_appid": 3527290,
+   "folder_names": [
+    "PEAK"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/peak/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/Peak%20ETRD%20v1.3.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 2.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "peppered",
+   "name": "Peppered",
+   "aliases": [
+    "PEPPERED"
+   ],
+   "steam_appid": 1213600,
+   "folder_names": [
+    "Peppered"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/peppered",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_PEPPERED.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.2,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "permafrost",
@@ -5514,6 +5382,73 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "phantom-blade-zero",
+   "name": "Phantom Blade Zero",
+   "aliases": [
+    "Phantom Blade Zero"
+   ],
+   "steam_appid": 4115450,
+   "folder_names": [
+    "Phantom Blade Zero"
+   ],
+   "translations": [
+    {
+     "team": "ters",
+     "page": "https://github.com/DiNaSoR/Tersreleases/releases/tag/phantomBladeAR",
+     "download": "https://github.com/DiNaSoR/Tersreleases/releases/download/phantomBladeAR/PBZ-Arabic-Portable-1.0.7.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": "1.0.7",
+     "size_mb": 17.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "platform"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/phantom-blade-zero/",
+     "download": "https://ta3reebat.net/Tarib_PhantomBladeZero_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 88.9,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/phantom-blade-zero/",
+     "download": "https://keys25.com/ar-packs/downloads/PhantomBladeZero_Arabic_Setup_V2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 111.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/phantom-blade-zero/",
+     "download": "https://arablocn.com/phantom-blade-zero/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "planet-zoo",
@@ -6018,6 +5953,32 @@
    "tier": 2
   },
   {
+   "id": "restory-chill-electronics-repairs",
+   "name": "ReStory: Chill Electronics Repairs",
+   "aliases": [
+    "ReStory: Chill Electronics Repairs"
+   ],
+   "steam_appid": 3812600,
+   "folder_names": [
+    "ReStory: Chill Electronics Repairs"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/restory",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Restory.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.4,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "rimworld",
    "name": "RimWorld",
    "aliases": [
@@ -6226,6 +6187,31 @@
    "tier": 2
   },
   {
+   "id": "sekiro-shadows-die-twice",
+   "name": "Sekiro Shadows Die Twice",
+   "aliases": [
+    "Sekiro Shadows Die Twice"
+   ],
+   "steam_appid": 814380,
+   "folder_names": [
+    "Sekiro Shadows Die Twice"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/sekiro-shadows-die-twice/",
+     "download": "https://arablocn.com/sekiro-shadows-die-twice/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "shady-part-of-me",
    "name": "Shady Part of Me",
    "aliases": [
@@ -6252,6 +6238,32 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "sheepy-a-short-adventure",
+   "name": "Sheepy: A Short Adventure",
+   "aliases": [
+    "Sheepy: A Short Adventure"
+   ],
+   "steam_appid": 1568400,
+   "folder_names": [
+    "Sheepy: A Short Adventure"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/sheepy-a-short-adventure",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Sheepy_A_Short_Adventure.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 207.2,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "shift-at-midnight",
@@ -6318,6 +6330,32 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "shovel-knight-treasure-trove",
+   "name": "Shovel Knight: Treasure Trove",
+   "aliases": [
+    "Shovel Knight: Treasure Trove"
+   ],
+   "steam_appid": 250760,
+   "folder_names": [
+    "Shovel Knight: Treasure Trove"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/shovel-knight",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Shovel_Knight.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 7.2,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "shred-a-billion",
@@ -6450,6 +6488,46 @@
    "tier": 2
   },
   {
+   "id": "silent-hill-f",
+   "name": "SILENT HILL f",
+   "aliases": [
+    "SILENT HILL f"
+   ],
+   "steam_appid": 2947440,
+   "folder_names": [
+    "SILENT HILL f"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/silent-hill-f/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/Silent%20Hill%20f%20v11%20ETRD.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/silent-hill-f/",
+     "download": "https://ta3reebat.net/Tarib_SilentHillF_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 1.4,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "silent-hill-townfall",
    "name": "SILENT HILL: Townfall",
    "aliases": [
@@ -6485,9 +6563,60 @@
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/silent-hill-townfall/",
+     "download": "https://arablocn.com/silent-hill-townfall/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "silver-pines",
+   "name": "Silver Pines",
+   "aliases": [
+    "Silver Pines"
+   ],
+   "steam_appid": 2333000,
+   "folder_names": [
+    "Silver Pines"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/silver-pines",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Silver_Pines.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 1.3,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/silver-pines/",
+     "download": "https://keys25.com/ar-packs/downloads/SilverPines_Arabic_Setup_V2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 23.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "slay-the-spire",
@@ -6514,6 +6643,44 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "slay-the-spire-2",
+   "name": "Slay the Spire 2",
+   "aliases": [
+    "Slay the Spire 2"
+   ],
+   "steam_appid": 2868840,
+   "folder_names": [
+    "Slay the Spire 2"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/slay-the-spire-2",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_STS2.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.3,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/slay-the-spire-2/",
+     "download": "https://ta3reebat.net/Tarib_SlayTheSpire2_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 2.3,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "sleeping-dogs-definitive-edition",
@@ -6581,11 +6748,11 @@
     {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/sniper-elite-3/",
-     "download": "https://ta3reebat.net/Tarib_Sniper_Elite_3_STRESS_Installer.zip",
+     "download": "https://ta3reebat.net/Tarib_Sniper_Elite_3_Installer.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
-     "size_mb": 1.2,
+     "size_mb": 1.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
@@ -7082,6 +7249,34 @@
    "tier": 2
   },
   {
+   "id": "super-battle-golf",
+   "name": "Super Battle Golf",
+   "aliases": [
+    "Super Battle Golf"
+   ],
+   "steam_appid": 4069520,
+   "folder_names": [
+    "Super Battle Golf"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/super-battle-golf/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/Super%20Battle%20Golf%20ETRD.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 1.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "supermarket-simulator",
    "name": "Supermarket Simulator",
    "aliases": [
@@ -7181,9 +7376,46 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/the-blood-of-dawnwalker/",
+     "download": "https://arablocn.com/the-blood-of-dawnwalker/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "the-drifter",
+   "name": "The Drifter",
+   "aliases": [
+    "The Drifter"
+   ],
+   "steam_appid": 1170570,
+   "folder_names": [
+    "The Drifter"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/the-drifter",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_The_Drifter.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 7.2,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "the-elder-scrolls-iv-oblivion-remastered",
@@ -7316,6 +7548,31 @@
    "tier": 2
   },
   {
+   "id": "the-life-and-suffering-of-sir-brante",
+   "name": "The Life and Suffering of Sir Brante",
+   "aliases": [
+    "The Life and Suffering of Sir Brante"
+   ],
+   "steam_appid": 1272160,
+   "folder_names": [
+    "The Life and Suffering of Sir Brante"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/the-life-and-suffering-of-sir-brante/",
+     "download": "https://arablocn.com/the-life-and-suffering-of-sir-brante/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "the-long-dark",
    "name": "The Long Dark",
    "aliases": [
@@ -7342,6 +7599,60 @@
    "tier": 2
   },
   {
+   "id": "the-outer-worlds-2",
+   "name": "The Outer Worlds 2",
+   "aliases": [
+    "The Outer Worlds 2"
+   ],
+   "steam_appid": 1449110,
+   "folder_names": [
+    "The Outer Worlds 2"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/the-outer-worlds-2",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_TOW2.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 10.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "the-perfect-pencil",
+   "name": "The Perfect Pencil",
+   "aliases": [
+    "The Perfect Pencil"
+   ],
+   "steam_appid": 1858810,
+   "folder_names": [
+    "The Perfect Pencil"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/the-perfect-pencil",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_The_Perfect_Pencil.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 9.1,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "the-sims-4",
    "name": "The Sims™ 4",
    "aliases": [
@@ -7366,6 +7677,32 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "the-stanley-parable-ultra-deluxe",
+   "name": "The Stanley Parable: Ultra Deluxe",
+   "aliases": [
+    "The Stanley Parable: Ultra Deluxe"
+   ],
+   "steam_appid": 1703340,
+   "folder_names": [
+    "The Stanley Parable: Ultra Deluxe"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/the-stanley-parable-ultra-deluxe",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_The.Stanley.Parable.Ultra.Deluxe.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 1.8,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "the-walking-dead-the-telltale-definitive-series",
@@ -7680,6 +8017,32 @@
    "tier": 2
   },
   {
+   "id": "under-the-island",
+   "name": "Under The Island",
+   "aliases": [
+    "Under the Island"
+   ],
+   "steam_appid": 1583520,
+   "folder_names": [
+    "Under The Island"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/under-the-island",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Under_The_Island.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 22.5,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "undertale",
    "name": "Undertale",
    "aliases": [
@@ -7820,6 +8183,32 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "viewfinder",
+   "name": "Viewfinder",
+   "aliases": [
+    "Viewfinder"
+   ],
+   "steam_appid": 1382070,
+   "folder_names": [
+    "Viewfinder"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/viewfinder",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Viewfinder.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 0.9,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "war-thunder",
@@ -7980,6 +8369,32 @@
    "tier": 2
   },
   {
+   "id": "what-remains-of-edith-finch",
+   "name": "What Remains of Edith Finch",
+   "aliases": [
+    "What Remains of Edith Finch"
+   ],
+   "steam_appid": 501300,
+   "folder_names": [
+    "What Remains of Edith Finch"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/what-remains-of-edith-finch",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_What_Remains_of_Edith_Finch.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 19.7,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "where-winds-meet",
    "name": "Where Winds Meet",
    "aliases": [
@@ -8108,6 +8523,34 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "wuchang-fallen-feathers",
+   "name": "WUCHANG: Fallen Feathers",
+   "aliases": [
+    "Wuchang: Fallen Feathers"
+   ],
+   "steam_appid": 2277560,
+   "folder_names": [
+    "WUCHANG: Fallen Feathers"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/wuchang-fallen-feathers/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/Wuchang_etrdream_AR_1.0.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 5.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
   },
   {
    "id": "xcom-2",
@@ -8370,6 +8813,34 @@
    "tier": 2
   },
   {
+   "id": "yumenikki-dream-diary",
+   "name": "YUMENIKKI -DREAM DIARY-",
+   "aliases": [
+    "YUMENIKKI -DREAM DIARY"
+   ],
+   "steam_appid": 774811,
+   "folder_names": [
+    "YUMENIKKI -DREAM DIARY-"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/yumenikki-dream-diary/",
+     "download": "https://file.garden/alC9qLnuWEQGo07K/DreamDiary_AR.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 51.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "zed-zone",
    "name": "ZED ZONE",
    "aliases": [
@@ -8607,6 +9078,13 @@
     "iqd": "15 ألف",
     "usd": "10$",
     "appid": 1551360
+   },
+   {
+    "name": "Game Pass",
+    "sub": "اشتراك إكس بوكس · مئات الألعاب",
+    "iqd": "اشتراك",
+    "usd": "",
+    "img": "https://cms-assets.xboxservices.com/assets/70/55/705584fb-b715-45b2-a3b0-c7477f171f6a.jpg?n=XGP-PMP_Image-0_Devices_767x550_01.jpg"
    }
   ],
   "services": [

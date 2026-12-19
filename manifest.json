@@ -1,11 +1,11 @@
 {
- "version": "2.9",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.9/ArabicPatchInstaller.exe",
- "exe_sha256": "d3a31e6573d8e9d3c33fff694726f4ac440cdfb0e67c1e29ea13961adae4e871",
- "exe_size": 18144145,
- "notes": "اسم جديد: عرب سومري. زر تثبيت أوضح، ودعم ملفات 7z، وألعاب جديدة منها فاينل فانتسي 1 و2 و3 و7 وThe Outer Worlds 2.",
- "catalog_sha256": "d64dd29901f8f82e36c55db5c329852ff0854f9c789b36f053b346bbf76652fb",
- "catalog_path": "catalogs/d64dd29901f8f82e.json",
- "games": 314,
- "published": "2026-12-19T13:56:09"
+ "version": "2.10",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.10/ArabicPatchInstaller.exe",
+ "exe_sha256": "f04b41d6d002d51369e8722504cc92c34f396b0c306afc03cdbceb3109053d90",
+ "exe_size": 18146434,
+ "notes": "تعريبات عرب لوكن: البرنامج يفتح صفحة التعريب، تنزّل الملف، وتختاره ويثبّته.",
+ "catalog_sha256": "98b0b8986590be769bd98a7cf304404fb04d727e5ad2e5bd0e77d8e40899a8b2",
+ "catalog_path": "catalogs/98b0b8986590be76.json",
+ "games": 320,
+ "published": "2026-12-19T17:55:02"
 }
