@@ -35,6 +35,11 @@
    "name": "شبكة ترس",
    "site": "https://ters.co/",
    "support": "https://github.com/DiNaSoR/Tersreleases/releases"
+  },
+  "athbistudio": {
+   "name": "AthbiStudio",
+   "site": "https://athbistudio.pages.dev/",
+   "support": "https://athbistudio.pages.dev/resources/support/"
   }
  },
  "games": [
@@ -418,6 +423,124 @@
      "version": null,
      "size_mb": 1.8,
      "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy",
+   "name": "FINAL FANTASY",
+   "aliases": [
+    "FINAL FANTASY Pixel Remaster"
+   ],
+   "steam_appid": 1173770,
+   "folder_names": [
+    "FINAL FANTASY"
+   ],
+   "translations": [
+    {
+     "team": "athbistudio",
+     "page": "https://athbistudio.pages.dev/projects/ff1pr/",
+     "download": "https://drive.usercontent.google.com/download?id=1wC50XiQ_7HjCkCj8RBYMmTKO-ZJbUFU-&export=download",
+     "kind": "7z",
+     "tier": 1,
+     "version": "1.00",
+     "size_mb": 23.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-ii",
+   "name": "FINAL FANTASY II",
+   "aliases": [
+    "FINAL FANTASY II Pixel Remaster"
+   ],
+   "steam_appid": 1173780,
+   "folder_names": [
+    "FINAL FANTASY II"
+   ],
+   "translations": [
+    {
+     "team": "athbistudio",
+     "page": "https://athbistudio.pages.dev/projects/ff2pr/",
+     "download": "https://drive.usercontent.google.com/download?id=1XR6OI0ikDGkVJ1FWL_dch9Nf4IyKkc3r&export=download",
+     "kind": "7z",
+     "tier": 1,
+     "version": "1.00",
+     "size_mb": 23.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-iii",
+   "name": "FINAL FANTASY III",
+   "aliases": [
+    "FINAL FANTASY III Pixel Remaster"
+   ],
+   "steam_appid": 1173790,
+   "folder_names": [
+    "FINAL FANTASY III"
+   ],
+   "translations": [
+    {
+     "team": "athbistudio",
+     "page": "https://athbistudio.pages.dev/projects/ff3pr/",
+     "download": "https://drive.usercontent.google.com/download?id=1KORfui6XQAWHLVsFBw21AvBLMkUKEI_d&export=download",
+     "kind": "7z",
+     "tier": 1,
+     "version": "1.00",
+     "size_mb": 23.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-vii",
+   "name": "FINAL FANTASY VII",
+   "aliases": [
+    "FINAL FANTASY VII"
+   ],
+   "steam_appid": 3837340,
+   "folder_names": [
+    "FINAL FANTASY VII"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/final-fantasy-vii",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_FFVII.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 123.6,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
      "steps_hint": null,
      "silent_args": null
     }
@@ -1172,6 +1295,34 @@
      "version": null,
      "size_mb": 7.2,
      "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "the-outer-worlds-2",
+   "name": "The Outer Worlds 2",
+   "aliases": [
+    "The Outer Worlds 2"
+   ],
+   "steam_appid": 1449110,
+   "folder_names": [
+    "The Outer Worlds 2"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/the-outer-worlds-2",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_TOW2.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 10.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
      "steps_hint": null,
      "silent_args": null
     }
@@ -6581,11 +6732,11 @@
     {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/sniper-elite-3/",
-     "download": "https://ta3reebat.net/Tarib_Sniper_Elite_3_STRESS_Installer.zip",
+     "download": "https://ta3reebat.net/Tarib_Sniper_Elite_3_Installer.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
-     "size_mb": 1.2,
+     "size_mb": 1.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
