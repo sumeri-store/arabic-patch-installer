@@ -1,11 +1,11 @@
 {
- "version": "2.10",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.10/ArabicPatchInstaller.exe",
- "exe_sha256": "f04b41d6d002d51369e8722504cc92c34f396b0c306afc03cdbceb3109053d90",
- "exe_size": 18146434,
- "notes": "تعريبات عرب لوكن: البرنامج يفتح صفحة التعريب، تنزّل الملف، وتختاره ويثبّته.",
+ "version": "2.11",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.11/ArabicPatchInstaller.exe",
+ "exe_sha256": "23061de0b39b43624717a4e5bdf6ae30660b967a92130c85eedebbff391eebce",
+ "exe_size": 18149943,
+ "notes": "تعريبات عرب لوكن: صفحتهم تنفتح داخل البرنامج، تضغط زر التحميل والبرنامج يثبّته وحده.",
  "catalog_sha256": "98b0b8986590be769bd98a7cf304404fb04d727e5ad2e5bd0e77d8e40899a8b2",
  "catalog_path": "catalogs/98b0b8986590be76.json",
  "games": 320,
- "published": "2026-12-19T17:55:02"
+ "published": "2026-12-19T18:03:05"
 }
