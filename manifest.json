@@ -1,11 +1,11 @@
 {
- "version": "2.14",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.14/ArabicPatchInstaller.exe",
- "exe_sha256": "f9f02849189ebd4345899fa4f82fe6e9dd66e40b4c69d70d4543cca8551c5a79",
- "exe_size": 18190919,
- "notes": "تحسينات أمان، وانضافت تعريبات Elite وفريق أسمر (442 لعبة)",
+ "version": "2.15",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.15/ArabicPatchInstaller.exe",
+ "exe_sha256": "99afcebae15e71cac84ee0027f14e68e8f30de32f1337e0d8e0f48b9470d3f90",
+ "exe_size": 18191457,
+ "notes": "إصلاح تثبيت تعريبات فريق تعريبات بالمثبّت الجديد (خطأ E15)",
  "catalog_sha256": "c0b18a2394855d3c1f7683f4fcc37d226c91f7ffa66c3a3deaaa1501014f50b3",
  "catalog_path": "catalogs/c0b18a2394855d3c.json",
  "games": 442,
- "published": "2026-12-20T19:34:50"
+ "published": "2026-12-21T01:33:13"
 }
