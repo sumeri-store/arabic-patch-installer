@@ -1,11 +1,11 @@
 {
- "version": "2.13",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.13/ArabicPatchInstaller.exe",
- "exe_sha256": "5a27aafae67e7619b3e87ce96057fdb615cf00c821620df08bc15f4b36e719b3",
- "exe_size": 18170899,
- "notes": "يقبل تعريبات ألعاب NW.js (مثل Sheepy) اللي بيها ملفات js",
- "catalog_sha256": "771950a3b664d6a43ba134ce766ee1f173412055c3028cb0f15ecc9fc2fa0226",
- "catalog_path": "catalogs/771950a3b664d6a4.json",
- "games": 340,
- "published": "2026-12-20T13:15:10"
+ "version": "2.14",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.14/ArabicPatchInstaller.exe",
+ "exe_sha256": "f9f02849189ebd4345899fa4f82fe6e9dd66e40b4c69d70d4543cca8551c5a79",
+ "exe_size": 18190919,
+ "notes": "تحسينات أمان، وانضافت تعريبات Elite وفريق أسمر (442 لعبة)",
+ "catalog_sha256": "c0b18a2394855d3c1f7683f4fcc37d226c91f7ffa66c3a3deaaa1501014f50b3",
+ "catalog_path": "catalogs/c0b18a2394855d3c.json",
+ "games": 442,
+ "published": "2026-12-20T19:34:50"
 }
