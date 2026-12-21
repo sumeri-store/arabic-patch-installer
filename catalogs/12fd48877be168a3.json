@@ -4,12 +4,12 @@
   "asmar": {
    "name": "فريق أسمر للتعريب",
    "site": "https://asmar-ar.com/",
-   "support": "https://asmar-ar.com/"
+   "support": "https://asmar-ar.com/about/"
   },
   "elite": {
    "name": "تعريبات Elite",
    "site": "https://tareeb-elite.com/",
-   "support": "https://tareeb-elite.com/"
+   "support": "https://creators.sa/rir0"
   },
   "ta3reebat": {
    "name": "تعريبات",
@@ -35,6 +35,23 @@
    "name": "شبكة ترس",
    "site": "https://ters.co/",
    "support": "https://github.com/DiNaSoR/Tersreleases/releases"
+  },
+  "athbistudio": {
+   "name": "AthbiStudio",
+   "site": "https://athbistudio.pages.dev/",
+   "support": "https://athbistudio.pages.dev/resources/support/"
+  },
+  "arablocn": {
+   "name": "عرب لوكن",
+   "site": "https://arablocn.com/",
+   "support": "https://arablocn.com/"
+  },
+  "l10hub": {
+   "name": "Arabic L10 Hub",
+   "site": "https://arabic-l10-hub.pages.dev/",
+   "support": "https://discord.gg/THPYXggyz",
+   "logo": "assets/teams/l10hub.png",
+   "independent": true
   }
  },
  "games": [
@@ -264,6 +281,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/castlevania-belmonts-curse/",
+     "download": "https://arablocn.com/castlevania-belmonts-curse/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 1
@@ -368,6 +396,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dishonored-2/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dishonored.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 43.7,
+     "sha256": "a4ab09cc3494cc164dc40e2d0c3ca991753d2e33765f57cc56de850be02ce940",
+     "root": "Dishonored.2.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 1
@@ -418,6 +460,124 @@
      "version": null,
      "size_mb": 1.8,
      "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy",
+   "name": "FINAL FANTASY",
+   "aliases": [
+    "FINAL FANTASY Pixel Remaster"
+   ],
+   "steam_appid": 1173770,
+   "folder_names": [
+    "FINAL FANTASY"
+   ],
+   "translations": [
+    {
+     "team": "athbistudio",
+     "page": "https://athbistudio.pages.dev/projects/ff1pr/",
+     "download": "https://drive.usercontent.google.com/download?id=1wC50XiQ_7HjCkCj8RBYMmTKO-ZJbUFU-&export=download",
+     "kind": "7z",
+     "tier": 1,
+     "version": "1.00",
+     "size_mb": 23.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-ii",
+   "name": "FINAL FANTASY II",
+   "aliases": [
+    "FINAL FANTASY II Pixel Remaster"
+   ],
+   "steam_appid": 1173780,
+   "folder_names": [
+    "FINAL FANTASY II"
+   ],
+   "translations": [
+    {
+     "team": "athbistudio",
+     "page": "https://athbistudio.pages.dev/projects/ff2pr/",
+     "download": "https://drive.usercontent.google.com/download?id=1XR6OI0ikDGkVJ1FWL_dch9Nf4IyKkc3r&export=download",
+     "kind": "7z",
+     "tier": 1,
+     "version": "1.00",
+     "size_mb": 23.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-iii",
+   "name": "FINAL FANTASY III",
+   "aliases": [
+    "FINAL FANTASY III Pixel Remaster"
+   ],
+   "steam_appid": 1173790,
+   "folder_names": [
+    "FINAL FANTASY III"
+   ],
+   "translations": [
+    {
+     "team": "athbistudio",
+     "page": "https://athbistudio.pages.dev/projects/ff3pr/",
+     "download": "https://drive.usercontent.google.com/download?id=1KORfui6XQAWHLVsFBw21AvBLMkUKEI_d&export=download",
+     "kind": "7z",
+     "tier": 1,
+     "version": "1.00",
+     "size_mb": 23.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-vii",
+   "name": "FINAL FANTASY VII",
+   "aliases": [
+    "FINAL FANTASY VII"
+   ],
+   "steam_appid": 3837340,
+   "folder_names": [
+    "FINAL FANTASY VII"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/final-fantasy-vii",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_FFVII.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 123.6,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
      "steps_hint": null,
      "silent_args": null
     }
@@ -524,6 +684,20 @@
      "sha256": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/hades-ii/",
+     "download": "https://ta3reebat.net/Tarib_HadesII_Installer_V2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 6.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
     }
    ],
    "tier": 1
@@ -604,6 +778,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/hollow-knight/",
+     "download": "https://arablocn.com/hollow-knight/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 1
@@ -924,6 +1109,44 @@
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/pbz.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-pbz.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/phantom-blade-zero/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Phantom.Blade.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 169.5,
+     "sha256": "52630e636d6c5ce12badb509f797b3c0609d7ba01038ee4ce48ff25471a28ff5",
+     "root": "Phantom.Blade.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/phantom-blade-zero/",
+     "download": "https://arablocn.com/phantom-blade-zero/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 1
@@ -1042,6 +1265,19 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/silenthillf.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-silenthillf.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 1
@@ -1072,15 +1308,42 @@
     {
      "team": "keys25",
      "page": "https://keys25.com/t/silver-pines/",
-     "download": "https://keys25.com/ar-packs/downloads/SilverPines_Arabic_Setup_V2.zip",
+     "download": "https://keys25.com/ar-packs/downloads/SilverPines_Arabic_Setup_V3.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
-     "size_mb": 23.3,
+     "size_mb": 26.0,
      "sha256": null,
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/silverpines.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-silverpines.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/silverpines/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Silver.Pines.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 70.6,
+     "sha256": "e7fc04c8f745d9cbf12abf29b8097fa77910219b125f3a7681fae4d364c37a1a",
+     "root": "Silver.Pines.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -1172,6 +1435,48 @@
      "version": null,
      "size_mb": 7.2,
      "sha256": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "the-outer-worlds-2",
+   "name": "The Outer Worlds 2",
+   "aliases": [
+    "The Outer Worlds 2"
+   ],
+   "steam_appid": 1449110,
+   "folder_names": [
+    "The Outer Worlds 2"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/the-outer-worlds-2",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_TOW2.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 10.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/the-outer-worlds-2/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Outer.Worlds.2.-.Asmar.Arabic.Launcher.v2026.12.03.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.03.1",
+     "size_mb": 85.4,
+     "sha256": "6e84432ea7b03bace6131fe4608b5053f199827d1f65551e79d1c3614aeecb86",
+     "root": "The.Outer.Worlds.2.-.Asmar.Arabic.Launcher.v2026.12.03.1",
+     "after_hint": null,
      "steps_hint": null,
      "silent_args": null
     }
@@ -1304,6 +1609,19 @@
      "sha256": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/edithfinch.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-edithfinch.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 1
@@ -1330,6 +1648,19 @@
      "sha256": null,
      "root": null,
      "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/wuchang.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-wuchang.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
      "steps_hint": null,
      "silent_args": null
     }
@@ -1386,6 +1717,44 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/firstlight.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-firstlight.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/007-first-light/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/007.First.Light.-.Asmar.Arabic.Launcher.v2026.12.12.2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.12.2",
+     "size_mb": 508.0,
+     "sha256": "d7b2c69c4f4c426cec9e74c401d85e16c10324582146b8f3b8adf38bd40aa06a",
+     "root": "007.First.Light.-.Asmar.Arabic.Launcher.v2026.12.12.2",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/007-first-light/",
+     "download": "https://arablocn.com/007-first-light/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -1445,6 +1814,58 @@
    "tier": 2
   },
   {
+   "id": "a-game-about-digging-a-hole",
+   "name": "A Game About Digging A Hole™",
+   "aliases": [
+    "A Game About Digging A Hole"
+   ],
+   "steam_appid": 3244220,
+   "folder_names": [
+    "A Game About Digging A Hole™"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/digahole.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-digahole.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "a-plague-tale-innocence",
+   "name": "A Plague Tale: Innocence",
+   "aliases": [],
+   "steam_appid": 752590,
+   "folder_names": [
+    "A Plague Tale: Innocence"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/aplaguetale.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-aplaguetale.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "a-way-out",
    "name": "A Way Out",
    "aliases": [
@@ -1465,6 +1886,20 @@
      "size_mb": 2.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/a-way-out/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/A.Way.Out.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 38.8,
+     "sha256": "58ccad9a46a5e5b09413755f9efb45159aa6165ccb1d3d80b0df6ffa317c56e7",
+     "root": "A.Way.Out.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -1535,6 +1970,32 @@
    "tier": 2
   },
   {
+   "id": "against-the-storm",
+   "name": "Against the Storm",
+   "aliases": [],
+   "steam_appid": 1336490,
+   "folder_names": [
+    "Against the Storm"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/against-the-storm/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Against.the.Storm.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.18.1",
+     "size_mb": 45.4,
+     "sha256": "d6313234c85fee80192831f963156c659d42ae5a4e290e1f0499084fdefba947",
+     "root": "Against.the.Storm.-.Asmar.Arabic.Launcher.v2026.12.18.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "age-of-empires-ii-definitive-edition",
    "name": "Age of Empires II: Definitive Edition",
    "aliases": [
@@ -1555,6 +2016,57 @@
      "size_mb": 3.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "agefield-high-rock-the-school",
+   "name": "Agefield High: Rock the School",
+   "aliases": [],
+   "steam_appid": 3562580,
+   "folder_names": [
+    "Agefield High: Rock the School"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/agefield.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-agefield.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "alabaster-dawn",
+   "name": "Alabaster Dawn",
+   "aliases": [],
+   "steam_appid": 3110760,
+   "folder_names": [
+    "Alabaster Dawn"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/alabaster/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Alabaster.Dawn.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 37.8,
+     "sha256": "a63208ec80c28824aa4a0cb83acd2b8fcce6f8a9eaf7568e72b1674a34fb24bf",
+     "root": "Alabaster.Dawn.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -1634,6 +2146,46 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/aniimo/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Aniimo.-.Asmar.Arabic.Launcher.v2026.12.20.3.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.20.3",
+     "size_mb": 172.2,
+     "sha256": "dcbcf73a704592cd8abf1b7e5bef4410e1099b1114f46154bce16c952f53447f",
+     "root": "Aniimo.-.Asmar.Arabic.Launcher.v2026.12.20.3",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "anno-mutationem",
+   "name": "ANNO: Mutationem",
+   "aliases": [],
+   "steam_appid": 1368030,
+   "folder_names": [
+    "ANNO: Mutationem"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/anno-mutationem/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/ANNO.Mutationem.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 111.9,
+     "sha256": "09145c7217acbae1cfbe45fe625dceb3735bf9b75d53f4921930f4e9f55e4c5c",
+     "root": "ANNO.Mutationem.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -1712,6 +2264,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/baldurs-gate-3/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Baldurs.Gate.3.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 46.6,
+     "sha256": "2bbf3a2c00fa213c2ea929170d2f31915ea9f342bbd52e7661c554d4bfd1b5cd",
+     "root": "Baldurs.Gate.3.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -1778,6 +2344,19 @@
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/bma.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-bma.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -1817,6 +2396,19 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/bak.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-bak.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -1858,6 +2450,33 @@
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/bm.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-bm.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/batman-arkham-origins/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Batman.Arkham.Origins.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 1775.5,
+     "sha256": "81e31ce520308c847067d0943953f507dc38069cbe60145f14bb2f4b504fb246",
+     "root": "Batman.Arkham.Origins.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -1891,6 +2510,86 @@
    "tier": 2
   },
   {
+   "id": "beast-of-reincarnation",
+   "name": "Beast of Reincarnation",
+   "aliases": [],
+   "steam_appid": 2001760,
+   "folder_names": [
+    "Beast of Reincarnation"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/bor.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-bor.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/beast-of-reincarnation/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Beast.of.Reincarnation.-.Asmar.Arabic.Launcher.v2026.12.06.2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.06.2",
+     "size_mb": 68.2,
+     "sha256": "77bbbfb86fb3c8b00a88ecc2af19e4b24393945d0706045c83f4638cfbb5c59a",
+     "root": "Beast.of.Reincarnation.-.Asmar.Arabic.Launcher.v2026.12.06.2",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/beast-of-reincarnation/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/beast-of-reincarnation-arabic-v2.5/Beast.of.Reincarnation_v2.5.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "2.5",
+     "size_mb": 7.4,
+     "sha256": null,
+     "root": "Beast of Reincarnation_v2.5_(Arabic)",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "beholder-2",
+   "name": "Beholder 2",
+   "aliases": [],
+   "steam_appid": 761620,
+   "folder_names": [
+    "Beholder 2"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/beholder2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-beholder2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "beyond-two-souls",
    "name": "Beyond: Two Souls",
    "aliases": [
@@ -1911,6 +2610,19 @@
      "size_mb": 410.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/beyond.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-beyond.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -1963,6 +2675,95 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/wukong.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-wukong.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/black-myth-wukong/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Black.Myth.Wukong.-.Asmar.Arabic.Launcher.v2026.12.10.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.10.1",
+     "size_mb": 55.8,
+     "sha256": "98aa9a67c013e5cc4b2abb9cfe424b4ff566239cbee2e79118f82a2b1db581b8",
+     "root": "Black.Myth.Wukong.-.Asmar.Arabic.Launcher.v2026.12.10.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/black-myth-wukong/",
+     "download": "https://arablocn.com/black-myth-wukong/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "blackwood",
+   "name": "BLACKWOOD",
+   "aliases": [],
+   "steam_appid": 3639070,
+   "folder_names": [
+    "BLACKWOOD"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/blackwood.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-blackwood.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "blades-of-fire",
+   "name": "Blades of Fire",
+   "aliases": [],
+   "steam_appid": 2091020,
+   "folder_names": [
+    "Blades of Fire"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/blades-of-fire/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Blades.of.Fire.-.Asmar.Arabic.Launcher.v2026.11.30.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.30.1",
+     "size_mb": 27.7,
+     "sha256": "133ca265862480d896be37cf99ed58dabdcc6203be98ee6b655533e65ce0d140",
+     "root": "Blades.of.Fire.-.Asmar.Arabic.Launcher.v2026.11.30.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -2099,6 +2900,31 @@
    "tier": 2
   },
   {
+   "id": "buckshot-roulette",
+   "name": "Buckshot Roulette",
+   "aliases": [],
+   "steam_appid": 2835570,
+   "folder_names": [
+    "Buckshot Roulette"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/buckshot.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-buckshot.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "car-mechanic-simulator-2018",
    "name": "Car Mechanic Simulator 2018",
    "aliases": [
@@ -2145,6 +2971,31 @@
      "size_mb": 46.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "cash-cleaner-simulator",
+   "name": "Cash Cleaner Simulator",
+   "aliases": [],
+   "steam_appid": 2488370,
+   "folder_names": [
+    "Cash Cleaner Simulator"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/cashcleaner.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-cashcleaner.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -2276,6 +3127,33 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/control.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-control.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/control-resonant/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/CONTROL.Resonant.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 94.2,
+     "sha256": "1c92f9e778e2c74c17ee942c5f64b1359c006589e0ad84693ec7f0994d29cb03",
+     "root": "CONTROL.Resonant.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -2353,6 +3231,56 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "crime-scene-cleaner-prologue",
+   "name": "Crime Scene Cleaner: Prologue",
+   "aliases": [],
+   "steam_appid": 2540100,
+   "folder_names": [
+    "Crime Scene Cleaner: Prologue"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/crimescenecleaner.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-crimescenecleaner.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "crime-simulator",
+   "name": "Crime Simulator",
+   "aliases": [],
+   "steam_appid": 2737070,
+   "folder_names": [
+    "Crime Simulator"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/crimesim.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-crimesim.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -2437,6 +3365,31 @@
    "tier": 2
   },
   {
+   "id": "cuffbust",
+   "name": "CUFFBUST",
+   "aliases": [],
+   "steam_appid": 2592220,
+   "folder_names": [
+    "CUFFBUST"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/cuffbust.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-cuffbust.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "dark-souls-iii",
    "name": "DARK SOULS™ III",
    "aliases": [
@@ -2457,6 +3410,19 @@
      "size_mb": 24.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/ds3.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-ds3.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -2637,6 +3603,31 @@
    "tier": 2
   },
   {
+   "id": "dead-island-2",
+   "name": "Dead Island 2",
+   "aliases": [],
+   "steam_appid": 934700,
+   "folder_names": [
+    "Dead Island 2"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/deadisland2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-deadisland2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "dead-space",
    "name": "Dead Space",
    "aliases": [
@@ -2657,6 +3648,31 @@
      "size_mb": 1.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "decay-the-mare",
+   "name": "Decay: The Mare",
+   "aliases": [],
+   "steam_appid": 323720,
+   "folder_names": [
+    "Decay: The Mare"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/decay.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-decay.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -2741,6 +3757,86 @@
    "tier": 2
   },
   {
+   "id": "deus-ex-human-revolution-director-s-cut",
+   "name": "Deus Ex: Human Revolution - Director's Cut",
+   "aliases": [],
+   "steam_appid": 238010,
+   "folder_names": [
+    "Deus Ex: Human Revolution - Director's Cut"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/deus-ex-human-revolution-dc/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Deus.Ex.Human.Revolution.Director.s.Cut.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 54.9,
+     "sha256": "9355df962e4309baa93661f3c94152d745e0ceaebce2e3e6e54478545bb046b5",
+     "root": "Deus.Ex.Human.Revolution.Director.s.Cut.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "deus-ex-mankind-divided",
+   "name": "Deus Ex: Mankind Divided",
+   "aliases": [],
+   "steam_appid": 337000,
+   "folder_names": [
+    "Deus Ex: Mankind Divided"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/deus-ex-mankind-divided/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Deus.Ex.Mankind.Divided.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 41.3,
+     "sha256": "db6b992354e0cf168f897e19accb81c8e244c131ec1a35736868d3fcb8728ce9",
+     "root": "Deus.Ex.Mankind.Divided.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "devil-may-cry-4-special-edition",
+   "name": "Devil May Cry 4 Special Edition",
+   "aliases": [
+    "تعريب ديفل ماي كراي 4 — Devil May Cry 4 Special Edition"
+   ],
+   "steam_appid": 329050,
+   "folder_names": [
+    "Devil May Cry 4 Special Edition"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/devil-may-cry-4/",
+     "download": "https://keys25.com/ar-packs/downloads/DevilMayCry4SE_Arabic_Setup.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 39.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "devil-may-cry-5",
    "name": "Devil May Cry 5",
    "aliases": [
@@ -2761,6 +3857,83 @@
      "size_mb": 19.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/dmc5.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-dmc5.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "devour",
+   "name": "DEVOUR",
+   "aliases": [],
+   "steam_appid": 1274570,
+   "folder_names": [
+    "DEVOUR"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/devour.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-devour.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "digimon-story-time-stranger",
+   "name": "Digimon Story Time Stranger",
+   "aliases": [],
+   "steam_appid": 1984270,
+   "folder_names": [
+    "Digimon Story Time Stranger"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/digimonts.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-digimonts.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/digimon-time-stranger/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Digimon.Story.Time.Stranger.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 46.1,
+     "sha256": "f23840c95cd8827d54201766e8f946ddfac7c3abb2a1ff641471ff03ee484d94",
+     "root": "Digimon.Story.Time.Stranger.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -2789,6 +3962,32 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "directive-8020",
+   "name": "Directive 8020",
+   "aliases": [],
+   "steam_appid": 2255370,
+   "folder_names": [
+    "Directive 8020"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/directive-8020/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Directive.8020.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 120.3,
+     "sha256": "777fc20301b1763e1c0cd564c9294e0baf451aa87a656084e99f1303d97f123f",
+     "root": "Directive.8020.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -2842,6 +4041,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dishonored/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dishonored.-.Asmar.Arabic.Launcher.v2026.11.26.4.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.26.4",
+     "size_mb": 1484.4,
+     "sha256": "fde21283caba352c061cd2d3158ba9db68ebb69dd007d6c9c49f2e5712e65cd7",
+     "root": "Dishonored.-.Asmar.Arabic.Launcher.v2026.11.26.4",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -2867,6 +4080,113 @@
      "size_mb": 15.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dispatch",
+   "name": "Dispatch",
+   "aliases": [],
+   "steam_appid": 2592160,
+   "folder_names": [
+    "Dispatch"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dispatch/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dispatch.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 53.1,
+     "sha256": "9feae3b36ead91bbf8e97ebbe045530a1ffd081395e330807d7786cc01b16e92",
+     "root": "Dispatch.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "disturbing-fears-workplace",
+   "name": "DISTURBING FEARS - Workplace",
+   "aliases": [],
+   "steam_appid": 4540090,
+   "folder_names": [
+    "DISTURBING FEARS - Workplace"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/disturbingfears.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-disturbingfears.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "divinity-original-sin-enhanced-edition",
+   "name": "Divinity: Original Sin - Enhanced Edition",
+   "aliases": [
+    "Divinity: Original Sin Enhanced Edition"
+   ],
+   "steam_appid": 373420,
+   "folder_names": [
+    "Divinity: Original Sin - Enhanced Edition"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/divinity-original-sin-ee/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Divinity.Original.Sin.Enhanced.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 131.4,
+     "sha256": "209cc0110108747d33240c8dcf36c9b7e09cedb25c132bcee2a3ddf57d49160b",
+     "root": "Divinity.Original.Sin.Enhanced.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "divinity-original-sin-2-definitive-edition",
+   "name": "Divinity: Original Sin 2 - Definitive Edition",
+   "aliases": [
+    "Divinity Original Sin 2"
+   ],
+   "steam_appid": 435150,
+   "folder_names": [
+    "Divinity: Original Sin 2 - Definitive Edition"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/divinity-original-sin-2/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Divinity.Original.Sin.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 193.0,
+     "sha256": "29432cecbcadbc24196e32e425b73b99f02a7f8606f3847996ab0d274c9a6526",
+     "root": "Divinity.Original.Sin.2.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -2927,6 +4247,193 @@
    "tier": 2
   },
   {
+   "id": "dragon-age-ii-ultimate-edition",
+   "name": "Dragon Age II: Ultimate Edition",
+   "aliases": [],
+   "steam_appid": 1238040,
+   "folder_names": [
+    "Dragon Age II: Ultimate Edition"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dragon-age-ii/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dragon.Age.II.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 59.6,
+     "sha256": "2609625a479d0ac0eee5daa8da3eee5d7df63bde6aa308ef3b66400499ab297d",
+     "root": "Dragon.Age.II.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dragon-age-origins-ultimate-edition",
+   "name": "Dragon Age: Origins - Ultimate Edition",
+   "aliases": [
+    "Dragon Age: Origins Ultimate Edition",
+    "Dragon Age: Origins"
+   ],
+   "steam_appid": 47810,
+   "folder_names": [
+    "Dragon Age: Origins - Ultimate Edition"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dragon-age-origins/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dragon.Age.Origins.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 68.4,
+     "sha256": "3b1fcdf34e46d01677cf30490b13b1c4c1ead33845c7b8c98ad27b74991927af",
+     "root": "Dragon.Age.Origins.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dragon-quest-vii-reimagined",
+   "name": "DRAGON QUEST VII Reimagined",
+   "aliases": [],
+   "steam_appid": 2499860,
+   "folder_names": [
+    "DRAGON QUEST VII Reimagined"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dragon-quest-vii-reimagined/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/DRAGON.QUEST.VII.Reimagined.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 38.1,
+     "sha256": "117d31cf1f7e0af06d41c7874a87d93e55cf44e54a7698b72380173ee2529d02",
+     "root": "DRAGON.QUEST.VII.Reimagined.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dragon-s-dogma-dark-arisen",
+   "name": "Dragon's Dogma: Dark Arisen",
+   "aliases": [],
+   "steam_appid": 367500,
+   "folder_names": [
+    "Dragon's Dogma: Dark Arisen"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dragons-dogma-dark-arisen/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dragons.Dogma.Dark.Arisen.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 125.7,
+     "sha256": "b1df110d4d5a0e9f913e0f59b209a8e8c81ee70aef73dc2095d3689f98dd0722",
+     "root": "Dragons.Dogma.Dark.Arisen.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dragonsword-awakening",
+   "name": "DragonSword : Awakening",
+   "aliases": [
+    "DragonSword: Awakening"
+   ],
+   "steam_appid": 4570720,
+   "folder_names": [
+    "DragonSword : Awakening"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dragonsword-awakening/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/DragonSword.Awakening.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 39.5,
+     "sha256": "38907760df20522bc75f1154fc1e3178c376202adab7f95ad8a4971587b5c1fc",
+     "root": "DragonSword.Awakening.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dread-flats",
+   "name": "Dread Flats",
+   "aliases": [
+    "DREAD FLATS"
+   ],
+   "steam_appid": 3114900,
+   "folder_names": [
+    "Dread Flats"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/dreadflats.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-dreadflats.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dread-neighbor",
+   "name": "Dread Neighbor",
+   "aliases": [],
+   "steam_appid": 4111260,
+   "folder_names": [
+    "Dread Neighbor"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/dreadneighbor.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-dreadneighbor.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "dreadmoor",
    "name": "DREADMOOR",
    "aliases": [
@@ -2979,6 +4486,71 @@
    "tier": 2
   },
   {
+   "id": "dumpster-gang",
+   "name": "Dumpster Gang",
+   "aliases": [],
+   "steam_appid": 2870790,
+   "folder_names": [
+    "Dumpster Gang"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dumpster-gang/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dumpster.Gang.-.Asmar.Arabic.Launcher.v2026.12.11.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.11.1",
+     "size_mb": 31.5,
+     "sha256": "672401c0e0a677bebea92617a4117ed51d2ae41806cbe4b6e711004b9419ca89",
+     "root": "Dumpster.Gang.-.Asmar.Arabic.Launcher.v2026.12.11.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dying-light",
+   "name": "Dying Light",
+   "aliases": [],
+   "steam_appid": 239140,
+   "folder_names": [
+    "Dying Light"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/dyinglight.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-dyinglight.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dying-light/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dying.Light.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.18.1",
+     "size_mb": 50.5,
+     "sha256": "cef7af11061becd605dfa18a620aea356e980a455533338aebd45a5cbcfb67f4",
+     "root": "Dying.Light.-.Asmar.Arabic.Launcher.v2026.12.18.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "dyson-sphere-program",
    "name": "Dyson Sphere Program",
    "aliases": [
@@ -2999,6 +4571,32 @@
      "size_mb": 3.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "echoes-of-the-end-enhanced-edition",
+   "name": "Echoes of the End: Enhanced Edition",
+   "aliases": [],
+   "steam_appid": 2821610,
+   "folder_names": [
+    "Echoes of the End: Enhanced Edition"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/echoes-of-the-end-enhanced-edition/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Echoes.of.the.End.Enhanced.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 38.6,
+     "sha256": "95962a804a29448b2457f3c2e81d1c61c9768b265eb1f52adb0e4436e16903d5",
+     "root": "Echoes.of.the.End.Enhanced.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -3051,6 +4649,31 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "escape-from-school",
+   "name": "Escape From School",
+   "aliases": [],
+   "steam_appid": 1729790,
+   "folder_names": [
+    "Escape From School"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/escapefromschool.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-escapefromschool.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -3132,6 +4755,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/fallout-4/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Fallout.4.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 46.1,
+     "sha256": "b2124c11a56d78678e8fa23678cca9840e94af782e2ed9e862a8b0185e026375",
+     "root": "Fallout.4.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -3157,6 +4794,20 @@
      "size_mb": 10.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/fallout-76/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Fallout.76.-.Asmar.Arabic.Launcher.v2026.12.07.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.07.1",
+     "size_mb": 1284.0,
+     "sha256": "14b0787fa3d76642e34559f74c89d69767aa793e1bf737355aae15dbcdc6033f",
+     "root": "Fallout.76.-.Asmar.Arabic.Launcher.v2026.12.07.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -3293,6 +4944,33 @@
    "tier": 2
   },
   {
+   "id": "far-cry-primal",
+   "name": "Far Cry® Primal",
+   "aliases": [
+    "Far Cry Primal"
+   ],
+   "steam_appid": 371660,
+   "folder_names": [
+    "Far Cry® Primal"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/fcprimal.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-fcprimal.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "fields-of-mistria",
    "name": "Fields of Mistria",
    "aliases": [
@@ -3366,6 +5044,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/final-fantasy-vii-rebirth/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/FINAL.FANTASY.VII.REBIRTH.-.Asmar.Arabic.Launcher.v2026.11.28.6.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.28.6",
+     "size_mb": 53.4,
+     "sha256": "de505b7fb4fd0ceb93d73d419be11fbcf1732fd2f6bcc4bb3a276f27702a63bb",
+     "root": "FINAL.FANTASY.VII.REBIRTH.-.Asmar.Arabic.Launcher.v2026.11.28.6",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -3392,37 +5084,95 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/final-fantasy-vii-remake-intergrade/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/FINAL.FANTASY.VII.REMAKE.INTERGRADE.-.Asmar.Arabic.Launcher.v2026.12.03.2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.03.2",
+     "size_mb": 342.2,
+     "sha256": "49144cbb954adf66974ac85b1f5bebae061b5175afc4e72cac0f95129ba642d0",
+     "root": "FINAL.FANTASY.VII.REMAKE.INTERGRADE.-.Asmar.Arabic.Launcher.v2026.12.03.2",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/final-fantasy-vii-remake-intergrade/",
+     "download": "https://arablocn.com/final-fantasy-vii-remake-intergrade/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
   },
   {
-   "id": "forza-horizon-6",
-   "name": "Forza Horizon 6",
+   "id": "final-fantasy-xv-windows-edition",
+   "name": "FINAL FANTASY XV WINDOWS EDITION",
    "aliases": [
-    "forza horizon 6",
-    "فورزا هورايزن 6",
-    "فورزا 6",
-    "fh6"
+    "FINAL FANTASY XV WINDOWS EDITION"
    ],
-   "steam_appid": null,
+   "steam_appid": 637650,
    "folder_names": [
-    "Forza Horizon 6",
-    "ForzaHorizon6"
+    "FINAL FANTASY XV WINDOWS EDITION"
    ],
    "translations": [
     {
      "team": "asmar",
-     "page": "https://asmar-ar.com/#/game/forza-horizon-6",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Forza.Horizon.6.Asmar.Arabic.Launcher.v2026.11.26.1.exe",
+     "page": "https://asmar-ar.com/games/ffxv-windows-edition/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/FINAL.FANTASY.XV.WINDOWS.EDITION.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.18.1",
+     "size_mb": 183.5,
+     "sha256": "54ab13fd6e413b077f9ebb9c8046c4b2c1378896791ef30765607f461fd91d0a",
+     "root": "FINAL.FANTASY.XV.WINDOWS.EDITION.-.Asmar.Arabic.Launcher.v2026.12.18.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/final-fantasy-xv-windows-edition/",
+     "download": "https://arablocn.com/final-fantasy-xv-windows-edition/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "forewarned",
+   "name": "FOREWARNED",
+   "aliases": [],
+   "steam_appid": 1562420,
+   "folder_names": [
+    "FOREWARNED"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/forewarned.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-forewarned.exe",
      "kind": "exe",
-     "version": "v2026.11.26.1",
-     "size_mb": 178.4,
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
      "sha256": null,
-     "steps_hint": "تنفتح نافذة لانشر أسمر: اضغط «تثبيت» فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "installer_type": "launcher",
-     "tier": 2
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -3546,6 +5296,99 @@
    "tier": 2
   },
   {
+   "id": "gothic-1-remake",
+   "name": "Gothic 1 Remake",
+   "aliases": [],
+   "steam_appid": 1297900,
+   "folder_names": [
+    "Gothic 1 Remake"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/gothic-1-remake/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Gothic.1.Remake.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 43.4,
+     "sha256": "39e8949bebeed6849cbc21ff408780ecb8b6b935017b5e0b94f04413fec9a712",
+     "root": "Gothic.1.Remake.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/gothic-1-remake/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/gothic-1-remake-arabic-v1.0/Gothic.1.Remake.-Arabic-Patch.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 69.7,
+     "sha256": null,
+     "root": "Gothic 1 Remake -Arabic-Patch/ترجمة لعبة Gothic 1 Remake",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "grain-rot",
+   "name": "GRAIN ROT",
+   "aliases": [],
+   "steam_appid": 4450620,
+   "folder_names": [
+    "GRAIN ROT"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/grainrot.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-grainrot.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "granblue-fantasy-relink",
+   "name": "Granblue Fantasy: Relink",
+   "aliases": [],
+   "steam_appid": 881020,
+   "folder_names": [
+    "Granblue Fantasy: Relink"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/granblue-fantasy-relink/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Granblue.Fantasy.Relink.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 53.8,
+     "sha256": "214cf141b7fcf3935ba49109ba31d540548b9f4806e43850633ba761f1cc0f69",
+     "root": "Granblue.Fantasy.Relink.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "grand-theft-auto-iv-the-complete-edition",
    "name": "Grand Theft Auto IV: The Complete Edition",
    "aliases": [
@@ -3566,6 +5409,19 @@
      "size_mb": 3.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/gta4.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-gta4.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -3592,6 +5448,19 @@
      "size_mb": 8.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/gta5.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-gta5.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -3678,6 +5547,32 @@
    "tier": 2
   },
   {
+   "id": "greedfall",
+   "name": "GreedFall",
+   "aliases": [],
+   "steam_appid": 606880,
+   "folder_names": [
+    "GreedFall"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/greedfall/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/GreedFall.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 39.7,
+     "sha256": "8297175da7a45822c80e0e817241d8cae51eaddca5f55d2e11c54e34fa96f9d5",
+     "root": "GreedFall.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "green-hell",
    "name": "Green Hell",
    "aliases": [
@@ -3756,6 +5651,31 @@
    "tier": 2
   },
   {
+   "id": "gylt",
+   "name": "GYLT",
+   "aliases": [],
+   "steam_appid": 2206210,
+   "folder_names": [
+    "GYLT"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/gylt.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-gylt.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "halo-campaign-evolved",
    "name": "Halo: Campaign Evolved",
    "aliases": [
@@ -3808,6 +5728,31 @@
    "tier": 2
   },
   {
+   "id": "hariti",
+   "name": "Hariti",
+   "aliases": [],
+   "steam_appid": 4018740,
+   "folder_names": [
+    "Hariti"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/hariti.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-hariti.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "hearts-of-iron-iv",
    "name": "Hearts of Iron IV",
    "aliases": [
@@ -3828,6 +5773,70 @@
      "size_mb": 7.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "hela-of-mice-magic",
+   "name": "Hela: of Mice & Magic",
+   "aliases": [],
+   "steam_appid": 3161310,
+   "folder_names": [
+    "Hela: of Mice & Magic"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/hela.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-hela.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/hela/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Hela.-.Asmar.Arabic.Launcher.v2026.12.14.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.14.1",
+     "size_mb": 745.4,
+     "sha256": "cd7d57d01e8b6f408b3a4c5018bb19aea25d303cb72e90fd9dcd6cdca32f2dd2",
+     "root": "Hela.-.Asmar.Arabic.Launcher.v2026.12.14.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "hello-neighbor-2",
+   "name": "Hello Neighbor 2",
+   "aliases": [],
+   "steam_appid": 1321680,
+   "folder_names": [
+    "Hello Neighbor 2"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/helloneighbor2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-helloneighbor2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -3881,6 +5890,80 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/hitman.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-hitman.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/hitman-world-of-assassination/",
+     "download": "https://arablocn.com/hitman-world-of-assassination/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "hobo-tough-life",
+   "name": "Hobo: Tough Life",
+   "aliases": [],
+   "steam_appid": 632300,
+   "folder_names": [
+    "Hobo: Tough Life"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/hobo.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-hobo.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "hollow-cocoon",
+   "name": "Hollow Cocoon",
+   "aliases": [],
+   "steam_appid": 2414630,
+   "folder_names": [
+    "Hollow Cocoon"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/hollowcocoon.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-hollowcocoon.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -3906,6 +5989,33 @@
      "size_mb": 11.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/hollow-knight-silksong-2/",
+     "download": "https://arablocn.com/hollow-knight-silksong-2/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    },
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/hollow-knight-silksong/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/hollow-knight-silksong-ar-v1.7/Hollow.Knight.Silksong.v1.7.1.Ali.Al-ojeely.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.7",
+     "size_mb": 3.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -3960,6 +6070,31 @@
      "size_mb": 54.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "house-flipper",
+   "name": "House Flipper",
+   "aliases": [],
+   "steam_appid": 613100,
+   "folder_names": [
+    "House Flipper"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/houseflipper.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-houseflipper.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -4044,6 +6179,99 @@
    "tier": 2
   },
   {
+   "id": "inazuma-eleven-victory-road",
+   "name": "INAZUMA ELEVEN: Victory Road",
+   "aliases": [
+    "Inazuma Eleven: Victory Road"
+   ],
+   "steam_appid": 2799860,
+   "folder_names": [
+    "INAZUMA ELEVEN: Victory Road"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/inazuma/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/INAZUMA.ELEVEN.Victory.Road.-.Asmar.Arabic.Launcher.v2026.12.10.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.10.1",
+     "size_mb": 326.6,
+     "sha256": "0ed0aa29f3a2b7a9aa05e3d37fb5910c7a801f5a4c20e4cb86654da376408a44",
+     "root": "INAZUMA.ELEVEN.Victory.Road.-.Asmar.Arabic.Launcher.v2026.12.10.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "indika",
+   "name": "INDIKA",
+   "aliases": [],
+   "steam_appid": 1373960,
+   "folder_names": [
+    "INDIKA"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/indika.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-indika.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "inzoi",
+   "name": "inZOI",
+   "aliases": [],
+   "steam_appid": 2456740,
+   "folder_names": [
+    "inZOI"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/inzoi/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/inZOI.-.Asmar.Arabic.Launcher.v2026.12.21.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.21.1",
+     "size_mb": 142.8,
+     "sha256": "b7088961fbbc2643af4ffec823104061025071a57c1425ac252d639f5e9130e2",
+     "root": "inZOI.-.Asmar.Arabic.Launcher.v2026.12.21.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/inzoi/",
+     "download": "https://ta3reebat.net/Tarib_inZOI_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 8.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "it-takes-two",
    "name": "It Takes Two",
    "aliases": [
@@ -4078,6 +6306,20 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/it-takes-two/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/It.Takes.Two.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 43.5,
+     "sha256": "cc3a47880a5a7a3ede1b37ccb21152dce1a707b8f414924009ba7a0af26c5fe0",
+     "root": "It.Takes.Two.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -4162,6 +6404,56 @@
    "tier": 2
   },
   {
+   "id": "karma-the-dark-world",
+   "name": "KARMA: The Dark World",
+   "aliases": [],
+   "steam_appid": 1376200,
+   "folder_names": [
+    "KARMA: The Dark World"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/karma.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-karma.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "kena-bridge-of-spirits",
+   "name": "Kena: Bridge of Spirits",
+   "aliases": [],
+   "steam_appid": 1954200,
+   "folder_names": [
+    "Kena: Bridge of Spirits"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/kena.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-kena.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "kingdom-come-deliverance",
    "name": "Kingdom Come: Deliverance",
    "aliases": [
@@ -4182,6 +6474,33 @@
      "size_mb": 27.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/kcd1.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-kcd1.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/kingdom-come-deliverance/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Kingdom.Come.Deliverance.-.Asmar.Arabic.Launcher.v2026.12.13.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.13.1",
+     "size_mb": 88.6,
+     "sha256": "4d0892db924ec5e718e63d38fb11f2a1f36560e75d79dc38a3fd7188589eb4f6",
+     "root": "Kingdom.Come.Deliverance.-.Asmar.Arabic.Launcher.v2026.12.13.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -4208,6 +6527,84 @@
      "size_mb": 16.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/kcd2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-kcd2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/kingdom-come-deliverance-ii/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Kingdom.Come.Deliverance.II.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 55.5,
+     "sha256": "623372639fd2947b7fdc9c0aa7c73a8d367b49aaae655aad5715b3cac56b513d",
+     "root": "Kingdom.Come.Deliverance.II.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "knights-of-honor-ii-sovereign",
+   "name": "Knights of Honor II: Sovereign",
+   "aliases": [],
+   "steam_appid": 736820,
+   "folder_names": [
+    "Knights of Honor II: Sovereign"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/koh2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-koh2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "layers-of-fear",
+   "name": "Layers of Fear",
+   "aliases": [],
+   "steam_appid": 1946700,
+   "folder_names": [
+    "Layers of Fear"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/layers-of-fear/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Layers.of.Fear.-.Asmar.Arabic.Launcher.v2026.12.03.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.03.1",
+     "size_mb": 75.3,
+     "sha256": "5db19eaa8bbfb36770554c8a7d4f63ded1213fb376737f11b7e643980f0cd880",
+     "root": "Layers.of.Fear.-.Asmar.Arabic.Launcher.v2026.12.03.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -4261,6 +6658,56 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/liesofp.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-liesofp.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/lies-of-p/",
+     "download": "https://arablocn.com/lies-of-p/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "life-is-strange-reunion",
+   "name": "Life is Strange: Reunion",
+   "aliases": [],
+   "steam_appid": 2624870,
+   "folder_names": [
+    "Life is Strange: Reunion"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/life-is-strange-reunion/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Life.is.Strange.Reunion.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 38.8,
+     "sha256": "dd5dec838a59855aaf74d34e1a0052abbbb9cff195b123f330595d7b257cc1d4",
+     "root": "Life.is.Strange.Reunion.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -4285,6 +6732,34 @@
      "version": null,
      "size_mb": 227.5,
      "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "like-a-dragon-infinite-wealth",
+   "name": "Like a Dragon: Infinite Wealth",
+   "aliases": [
+    "Like a Dragon Infinite Wealth"
+   ],
+   "steam_appid": 2072450,
+   "folder_names": [
+    "Like a Dragon: Infinite Wealth"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/like-a-dragon-infinite-wealth/",
+     "download": "https://ta3reebat.net/Tarib_LAD_IW_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 188.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
@@ -4396,6 +6871,31 @@
    "tier": 2
   },
   {
+   "id": "lost-in-anomaly",
+   "name": "Lost in Anomaly",
+   "aliases": [],
+   "steam_appid": 3312020,
+   "folder_names": [
+    "Lost in Anomaly"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/lostinanomaly.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-lostinanomaly.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "lost-judgment",
    "name": "Lost Judgment",
    "aliases": [
@@ -4409,13 +6909,38 @@
     {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/lost-judgment/",
-     "download": "https://ta3reebat.net/Tarib_LostJudgment_Installer.exe",
+     "download": "https://ta3reebat.net/Tarib_LostJudgment_Installer.zip",
      "kind": "exe",
      "tier": 2,
      "version": null,
-     "size_mb": null,
+     "size_mb": 57.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "lunch-lady",
+   "name": "Lunch Lady",
+   "aliases": [],
+   "steam_appid": 1571440,
+   "folder_names": [
+    "Lunch Lady"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/lunchlady.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-lunchlady.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -4549,6 +7074,44 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/mafiatoc.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-mafiatoc.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/mafia-the-old-country/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Mafia.The.Old.Country.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 38.2,
+     "sha256": "3e17553d9f7788c87e5de6f079b108ddf4bd5a9a14e4f946f33973969e5e958e",
+     "root": "Mafia.The.Old.Country.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/mafia-the-old-country/",
+     "download": "https://arablocn.com/mafia-the-old-country/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -4632,6 +7195,34 @@
    "tier": 2
   },
   {
+   "id": "mass-effect-andromeda-deluxe-edition",
+   "name": "Mass Effect: Andromeda Deluxe Edition",
+   "aliases": [
+    "Mass Effect: Andromeda"
+   ],
+   "steam_appid": 1238000,
+   "folder_names": [
+    "Mass Effect: Andromeda Deluxe Edition"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/mass-effect-andromeda/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Mass.Effect.Andromeda.-.Asmar.Arabic.Launcher.v2026.12.09.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.09.1",
+     "size_mb": 247.4,
+     "sha256": "e09a3229bc1f1955957d9f10b363e877083a5fadc40ff0d9ec6a73539e7bb2ed",
+     "root": "Mass.Effect.Andromeda.-.Asmar.Arabic.Launcher.v2026.12.09.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "mass-effect-legendary-edition",
    "name": "Mass Effect™ Legendary Edition",
    "aliases": [
@@ -4652,6 +7243,20 @@
      "size_mb": 164.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/mass-effect-legendary-edition/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Mass.Effect.Legendary.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 856.2,
+     "sha256": "5d0f38a2a7f2406f2a217f945a2af1a4fc8fc42dddacbab29ff39a9c6d147639",
+     "root": "Mass.Effect.Legendary.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -4678,6 +7283,31 @@
      "size_mb": 2.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "medieval-dynasty",
+   "name": "Medieval Dynasty",
+   "aliases": [],
+   "steam_appid": 1129580,
+   "folder_names": [
+    "Medieval Dynasty"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/medievaldynasty.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-medievaldynasty.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -4809,6 +7439,19 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/metroexodus.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-metroexodus.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -4866,6 +7509,57 @@
    "tier": 2
   },
   {
+   "id": "minemogul",
+   "name": "MineMogul",
+   "aliases": [],
+   "steam_appid": 3846120,
+   "folder_names": [
+    "MineMogul"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/minemogul.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-minemogul.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "moomintroll-winter-s-warmth",
+   "name": "Moomintroll: Winter's Warmth",
+   "aliases": [],
+   "steam_appid": 3256150,
+   "folder_names": [
+    "Moomintroll: Winter's Warmth"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/moomintroll/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Moomintroll.Winter.s.Warmth.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 124.1,
+     "sha256": "35820a41f9f5b37128e3e3e6dada95842bff8fa1365baa1d53b8b320face8dbb",
+     "root": "Moomintroll.Winter.s.Warmth.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "moon-sweepers",
    "name": "Moon Sweepers",
    "aliases": [
@@ -4913,6 +7607,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/mortal-shell-ii/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Mortal.Shell.II.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 41.2,
+     "sha256": "a816b1e4d1cd0346050dbd96f96266adc972d49e83d7db38f05b64a3615ab775",
+     "root": "Mortal.Shell.II.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -4939,6 +7647,19 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/bannerlord.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-bannerlord.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -4964,6 +7685,45 @@
      "size_mb": null,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/mouse-p-i-for-hire/",
+     "download": "https://arablocn.com/mouse-p-i-for-hire/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "my-hero-academia-all-s-justice",
+   "name": "MY HERO ACADEMIA: All’s Justice",
+   "aliases": [
+    "MY HERO ACADEMIA: All's Justice"
+   ],
+   "steam_appid": 2362050,
+   "folder_names": [
+    "MY HERO ACADEMIA: All’s Justice"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/my-hero-academia-alls-justice/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/MY.HERO.ACADEMIA.Alls.Justice.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 106.3,
+     "sha256": "4ded795e9a270ea10594994045e396a5eec09356f389b1b19e4e05645b9f1c3b",
+     "root": "MY.HERO.ACADEMIA.Alls.Justice.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -5022,6 +7782,62 @@
    "tier": 2
   },
   {
+   "id": "ni-no-kuni-wrath-of-the-white-witch-remastered",
+   "name": "Ni no Kuni Wrath of the White Witch™ Remastered",
+   "aliases": [
+    "Ni no Kuni: Wrath of the White Witch Remastered"
+   ],
+   "steam_appid": 798460,
+   "folder_names": [
+    "Ni no Kuni Wrath of the White Witch™ Remastered"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/ni-no-kuni-remastered/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Ni.no.Kuni.Wrath.of.the.White.Witch.Remastered.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 840.2,
+     "sha256": "64a52a6827537fed8bc5c4140f5474e80ea056e14f4995dea5ef34162e6f23a5",
+     "root": "Ni.no.Kuni.Wrath.of.the.White.Witch.Remastered.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "ni-no-kuni-ii-revenant-kingdom",
+   "name": "Ni no Kuni™ II: Revenant Kingdom",
+   "aliases": [
+    "Ni no Kuni II: Revenant Kingdom"
+   ],
+   "steam_appid": 589360,
+   "folder_names": [
+    "Ni no Kuni™ II: Revenant Kingdom"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/ni-no-kuni-ii-revenant-kingdom/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Ni.no.Kuni.II.Revenant.Kingdom.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 201.2,
+     "sha256": "facf26a1a7127d6466eac7a1447cee7625917eea6820fdac2358e12780d15af0",
+     "root": "Ni.no.Kuni.II.Revenant.Kingdom.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "nier-replicant-ver-1-22474487139",
    "name": "NieR Replicant™ ver.1.22474487139...",
    "aliases": [
@@ -5043,6 +7859,17 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/nier-replicant-ver-1-22474487139/",
+     "download": "https://arablocn.com/nier-replicant-ver-1-22474487139/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -5068,6 +7895,55 @@
      "size_mb": 49.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/nierautomata.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-nierautomata.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/nier-automata/",
+     "download": "https://arablocn.com/nier-automata/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "ninja-gaiden-4",
+   "name": "NINJA GAIDEN 4",
+   "aliases": [],
+   "steam_appid": 2627260,
+   "folder_names": [
+    "NINJA GAIDEN 4"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/ng4.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-ng4.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -5113,13 +7989,26 @@
     {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/no-mans-sky/",
-     "download": "https://ta3reebat.net/Tarib_NMS_Installer.exe",
+     "download": "https://ta3reebat.net/Tarib_NMS_Installer.zip",
      "kind": "exe",
      "tier": 2,
      "version": null,
-     "size_mb": null,
+     "size_mb": 7.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/nms.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-nms.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -5146,6 +8035,32 @@
      "size_mb": 70.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "nte-neverness-to-everness",
+   "name": "NTE: Neverness to Everness",
+   "aliases": [],
+   "steam_appid": 4508340,
+   "folder_names": [
+    "NTE: Neverness to Everness"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/neverness-to-everness/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/NTE.Neverness.to.Everness.-.Asmar.Arabic.Launcher.v2026.12.17.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.17.1",
+     "size_mb": 54.9,
+     "sha256": "6979ebe3589a654a8d61b46d382fd03f8f9dae04e967f24560557d2648777ff1",
+     "root": "NTE.Neverness.to.Everness.-.Asmar.Arabic.Launcher.v2026.12.17.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -5204,6 +8119,32 @@
    "tier": 2
   },
   {
+   "id": "one-piece-pirate-warriors-4",
+   "name": "ONE PIECE: PIRATE WARRIORS 4",
+   "aliases": [],
+   "steam_appid": 1089090,
+   "folder_names": [
+    "ONE PIECE: PIRATE WARRIORS 4"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/one-piece-pirate-warriors-4/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/ONE.PIECE.PIRATE.WARRIORS.4.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.18.1",
+     "size_mb": 189.3,
+     "sha256": "38ee9fab6ba4c90cb542659986891c9b5f39f099ff3222bc7738aeeecf2973de",
+     "root": "ONE.PIECE.PIRATE.WARRIORS.4.-.Asmar.Arabic.Launcher.v2026.12.18.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "ori-and-the-blind-forest",
    "name": "Ori and the Blind Forest",
    "aliases": [
@@ -5256,6 +8197,31 @@
    "tier": 2
   },
   {
+   "id": "out-of-sight",
+   "name": "Out of Sight",
+   "aliases": [],
+   "steam_appid": 2526310,
+   "folder_names": [
+    "Out of Sight"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/outofsight.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-outofsight.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "outlast",
    "name": "Outlast",
    "aliases": [
@@ -5276,6 +8242,19 @@
      "size_mb": 1.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/outlast.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-outlast.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -5302,6 +8281,19 @@
      "size_mb": 2.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/outlast2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-outlast2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -5407,6 +8399,96 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/palworld.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-palworld.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "paranoia-place-escape-together",
+   "name": "Paranoia Place: Escape Together",
+   "aliases": [
+    "PARANOIA PLACE"
+   ],
+   "steam_appid": 1592290,
+   "folder_names": [
+    "Paranoia Place: Escape Together"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/paranoiaplace.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-paranoiaplace.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "paranormal-cleanup",
+   "name": "Paranormal Cleanup",
+   "aliases": [],
+   "steam_appid": 2197890,
+   "folder_names": [
+    "Paranormal Cleanup"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/paranormalcleanup.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-paranormalcleanup.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "parking-tycoon-business-simulator",
+   "name": "Parking Tycoon: Business Simulator",
+   "aliases": [],
+   "steam_appid": 2475420,
+   "folder_names": [
+    "Parking Tycoon: Business Simulator"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/parkingtycoon.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-parkingtycoon.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -5432,6 +8514,60 @@
      "size_mb": 7.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "pathfinder-kingmaker-enhanced-plus-edition",
+   "name": "Pathfinder: Kingmaker - Enhanced Plus Edition",
+   "aliases": [
+    "Pathfinder: Kingmaker"
+   ],
+   "steam_appid": 640820,
+   "folder_names": [
+    "Pathfinder: Kingmaker - Enhanced Plus Edition"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/pathfinder-kingmaker/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Pathfinder.Kingmaker.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 44.5,
+     "sha256": "017764fbda9719baa182a36af5b5327795c232d707916794a3b884eaeb628d27",
+     "root": "Pathfinder.Kingmaker.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "pathfinder-wrath-of-the-righteous-enhanced-edition",
+   "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+   "aliases": [],
+   "steam_appid": 1184370,
+   "folder_names": [
+    "Pathfinder: Wrath of the Righteous - Enhanced Edition"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/pathfinder-wotr-ee/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Pathfinder.Wrath.of.the.Righteous.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 46.4,
+     "sha256": "2c6909a740050837bf56bf10d54671f85c8f56eb61f153c8f5329427ce27d6ce",
+     "root": "Pathfinder.Wrath.of.the.Righteous.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -5485,6 +8621,46 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/persona-3-reload/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Persona.3.Reload.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 127.8,
+     "sha256": "7fdbcdf7a4e70b8cb02d3e020fe432aca6d746649d7e58fd7cfe8ac26e02acf6",
+     "root": "Persona.3.Reload.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "persona-4-golden",
+   "name": "Persona 4 Golden",
+   "aliases": [],
+   "steam_appid": 1113000,
+   "folder_names": [
+    "Persona 4 Golden"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/persona-4-golden/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Persona.4.Golden.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 1388.1,
+     "sha256": "3e4a6e59da3aeac43033f8a87bbf8d0bf92a53ae780beb1edc6f06d260b4bc76",
+     "root": "Persona.4.Golden.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -5510,6 +8686,20 @@
      "size_mb": 50.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/persona-5-royal/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Persona.5.Royal.-.Asmar.Arabic.Launcher.v2026.12.16.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.16.1",
+     "size_mb": 544.9,
+     "sha256": "5e8158ac1be31bce39e4da1bb2e5c643b0931d959151e50ec31f0c1bdf23216b",
+     "root": "Persona.5.Royal.-.Asmar.Arabic.Launcher.v2026.12.16.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -5693,40 +8883,19 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "id": "quarantine-zone",
-   "name": "Quarantine Zone: The Last Check",
-   "aliases": [
-    "quarantine zone",
-    "كوارنتين زون",
-    "منطقة الحجر"
-   ],
-   "steam_appid": null,
-   "folder_names": [
-    "Quarantine Zone The Last Check",
-    "Quarantine Zone"
-   ],
-   "translations": [
+    },
     {
      "team": "elite",
      "page": "https://tareeb-elite.com/games/quarantinezone.html",
      "download": "https://tareeb-elite.com/dl/Tareeb-Elite-quarantinezone.exe",
      "kind": "exe",
+     "tier": 2,
      "version": null,
-     "size_mb": 72.8,
+     "size_mb": 0.0,
      "sha256": null,
-     "steps_hint": "تنفتح نافذة مثبّت Elite: اضغط «التالي» وتأكد إن المجلد هو مجلد اللعبة، وبعدها «تثبيت».",
-     "silent_args": null,
-     "installer_type": "nsis",
-     "silent_candidate": [
-      "/S",
-      "/D={folder}"
-     ],
-     "tier": 2
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -5778,6 +8947,46 @@
      "size_mb": 2.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/raft.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-raft.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "ranch-simulator-build-hunt-farm",
+   "name": "Ranch Simulator: Build, Hunt, Farm",
+   "aliases": [
+    "Ranch Simulator"
+   ],
+   "steam_appid": 1119730,
+   "folder_names": [
+    "Ranch Simulator: Build, Hunt, Farm"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/ranchsimulator.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-ranchsimulator.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -5882,6 +9091,44 @@
      "size_mb": 10.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/rdr2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-rdr2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "remothered-red-nun-s-legacy",
+   "name": "Remothered: Red Nun's Legacy",
+   "aliases": [],
+   "steam_appid": 3335310,
+   "folder_names": [
+    "Remothered: Red Nun's Legacy"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/remothered.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-remothered.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -6018,6 +9265,31 @@
    "tier": 2
   },
   {
+   "id": "rest-area-simulator",
+   "name": "Rest Area Simulator",
+   "aliases": [],
+   "steam_appid": 3732960,
+   "folder_names": [
+    "Rest Area Simulator"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/restareasimulator.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-restareasimulator.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "rimworld",
    "name": "RimWorld",
    "aliases": [
@@ -6038,6 +9310,56 @@
      "size_mb": 2.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "rise-of-the-ronin",
+   "name": "Rise of the Ronin",
+   "aliases": [],
+   "steam_appid": 1340990,
+   "folder_names": [
+    "Rise of the Ronin"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/ronin.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-ronin.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "roadside-research",
+   "name": "Roadside Research",
+   "aliases": [],
+   "steam_appid": 3643170,
+   "folder_names": [
+    "Roadside Research"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/roadside.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-roadside.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -6116,6 +9438,32 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "saints-row",
+   "name": "Saints Row",
+   "aliases": [],
+   "steam_appid": 742420,
+   "folder_names": [
+    "Saints Row"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/saints-row/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Saints.Row.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 93.0,
+     "sha256": "c5796114ec2b65112e852ecfd99621cdc54d897e7c7bab4c7e98a07fd50bd410",
+     "root": "Saints.Row.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -6221,6 +9569,44 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "sekiro-shadows-die-twice",
+   "name": "Sekiro Shadows Die Twice",
+   "aliases": [
+    "Sekiro Shadows Die Twice"
+   ],
+   "steam_appid": 814380,
+   "folder_names": [
+    "Sekiro Shadows Die Twice"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/sekiro.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-sekiro.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/sekiro-shadows-die-twice/",
+     "download": "https://arablocn.com/sekiro-shadows-die-twice/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -6419,6 +9805,19 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/sifu.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-sifu.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -6444,6 +9843,19 @@
      "size_mb": 5.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/sh2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-sh2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -6485,6 +9897,44 @@
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/townfall.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-townfall.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/silent-hill-townfall/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/SILENT.HILL.Townfall.-.Asmar.Arabic.Launcher.v2026.12.20.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.20.1",
+     "size_mb": 239.8,
+     "sha256": "58ff11cfab06b294793489487777c492996b92d9fb2d368809651ee8e31b55cd",
+     "root": "SILENT.HILL.Townfall.-.Asmar.Arabic.Launcher.v2026.12.20.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/silent-hill-townfall/",
+     "download": "https://arablocn.com/silent-hill-townfall/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -6581,11 +10031,11 @@
     {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/sniper-elite-3/",
-     "download": "https://ta3reebat.net/Tarib_Sniper_Elite_3_STRESS_Installer.zip",
+     "download": "https://ta3reebat.net/Tarib_Sniper_Elite_3_Installer.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
-     "size_mb": 1.2,
+     "size_mb": 1.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
@@ -6719,6 +10169,45 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/sotf.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-sotf.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "soulcalibur-vi",
+   "name": "SOULCALIBUR VI",
+   "aliases": [],
+   "steam_appid": 544750,
+   "folder_names": [
+    "SOULCALIBUR VI"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/soulcalibur6/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/SOULCALIBUR.VI.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 42.3,
+     "sha256": "54469e66d02cd232f38f5e59bb8ed9127ea2d76d6feb7bd05ae448a3c8a26793",
+     "root": "SOULCALIBUR.VI.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -6758,6 +10247,61 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/splitfiction.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-splitfiction.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/split-fiction/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Split.Fiction.-.Asmar.Arabic.Launcher.v2026.11.27.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.27.1",
+     "size_mb": 29.6,
+     "sha256": "099b24c8ceebc889bc210e97de4b36c60963cf19a48b15fc8757c40ffb5e38dc",
+     "root": "Split.Fiction.-.Asmar.Arabic.Launcher.v2026.11.27.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "star-wars-jedi-survivor",
+   "name": "STAR WARS Jedi: Survivor™",
+   "aliases": [
+    "STAR WARS Jedi: Survivor"
+   ],
+   "steam_appid": 1774580,
+   "folder_names": [
+    "STAR WARS Jedi: Survivor™"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/star-wars-jedi-survivor/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/STAR.WARS.Jedi.Survivor.-.Asmar.Arabic.Launcher.v2026.11.30.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.30.1",
+     "size_mb": 82.4,
+     "sha256": "43c3d703a2701d9d11e9abf90129615aeb59b605a4d3bf82336581e388ca87a5",
+     "root": "STAR.WARS.Jedi.Survivor.-.Asmar.Arabic.Launcher.v2026.11.30.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -6863,6 +10407,19 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/sod2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-sod2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -6888,6 +10445,31 @@
      "size_mb": 6.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "still-wakes-the-deep",
+   "name": "Still Wakes the Deep",
+   "aliases": [],
+   "steam_appid": 1622910,
+   "folder_names": [
+    "Still Wakes the Deep"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/stillwakesthedeep.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-stillwakesthedeep.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -6976,6 +10558,32 @@
    "tier": 2
   },
   {
+   "id": "stupid-never-dies",
+   "name": "Stupid Never Dies",
+   "aliases": [],
+   "steam_appid": 3486530,
+   "folder_names": [
+    "Stupid Never Dies"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/stupid-never-dies/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Stupid.Never.Dies.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 59.7,
+     "sha256": "6f676f57a3ac698165eace5462273dd86171ff3a67ca8f8cab841a0b48b924a8",
+     "root": "Stupid.Never.Dies.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "styx-blades-of-greed",
    "name": "Styx: Blades of Greed",
    "aliases": [
@@ -7049,6 +10657,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/subnautica2/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Subnautica.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 38.4,
+     "sha256": "0a89b51316a092f03250023d7a83ffb00e8628c43f34301db16649fcb2131248",
+     "root": "Subnautica.2.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -7102,6 +10724,31 @@
      "size_mb": 1.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "supernormal",
+   "name": "Supernormal",
+   "aliases": [],
+   "steam_appid": 2532430,
+   "folder_names": [
+    "Supernormal"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/supernormal.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-supernormal.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -7181,6 +10828,69 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/dawnwalker.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-dawnwalker.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dawnwalker/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Blood.of.Dawnwalker.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.23.1",
+     "size_mb": 42.9,
+     "sha256": "31fb71378a3363cbbaaeaf0622b30aee9b5fe50f3ebea889ca48b7c513b73531",
+     "root": "The.Blood.of.Dawnwalker.-.Asmar.Arabic.Launcher.v2026.11.23.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/the-blood-of-dawnwalker/",
+     "download": "https://arablocn.com/the-blood-of-dawnwalker/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "the-break-in",
+   "name": "The Break-In",
+   "aliases": [],
+   "steam_appid": 1397390,
+   "folder_names": [
+    "The Break-In"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/breakin.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-breakin.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -7233,6 +10943,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/skyrim-special-edition/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Skyrim.Special.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 43.9,
+     "sha256": "2fd8b711477bb0f512f13f52e78eed8fb79477c1b42d8540e24415bce7a3ec9b",
+     "root": "Skyrim.Special.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -7258,6 +10982,20 @@
      "size_mb": 44.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/the-evil-within/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Evil.Within.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 78.4,
+     "sha256": "946321df9a29f43dbdfb3da0f9c95b077938a55dbcc47a1634a72c32222dd3b2",
+     "root": "The.Evil.Within.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -7285,6 +11023,58 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/tew2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-tew2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/evil-within-2/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Evil.Within.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 38.5,
+     "sha256": "bc55a1d81bb3fe995fe08cd951013cbae92498f0fd1d4b2368db05b9dd6ea0cd",
+     "root": "The.Evil.Within.2.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "the-infected",
+   "name": "The Infected",
+   "aliases": [],
+   "steam_appid": 1360000,
+   "folder_names": [
+    "The Infected"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/theinfected.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-theinfected.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -7311,6 +11101,126 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/tlou.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-tlou.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/the-last-of-us-part-i/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Last.of.Us.Part.I.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 65.0,
+     "sha256": "14ea3e0b6e111a1c8393c229b133ce07c5011d60446363b96eb6970d01282916",
+     "root": "The.Last.of.Us.Part.I.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "the-last-of-us-part-ii-remastered",
+   "name": "The Last of Us™ Part II Remastered",
+   "aliases": [
+    "The Last of Us Part II"
+   ],
+   "steam_appid": 2531310,
+   "folder_names": [
+    "The Last of Us™ Part II Remastered"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/tlou2.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-tlou2.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/the-last-of-us-part-ii-remastered/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Last.of.Us.Part.II.Remastered.-.Asmar.Arabic.Launcher.v2026.11.28.2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.28.2",
+     "size_mb": 64.5,
+     "sha256": "6cf68200a56f2a76490947de538279cb64164a595aec07d2d6ff3ee4e29c1414",
+     "root": "The.Last.of.Us.Part.II.Remastered.-.Asmar.Arabic.Launcher.v2026.11.28.2",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "the-legend-of-heroes-trails-from-zero",
+   "name": "The Legend of Heroes: Trails from Zero",
+   "aliases": [],
+   "steam_appid": 1668510,
+   "folder_names": [
+    "The Legend of Heroes: Trails from Zero"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/trails-from-zero/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Legend.of.Heroes.Trails.from.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 272.2,
+     "sha256": "788198c007e1372ca3b139674b9802ed77b4c48dd0b540023962dc9abf654d3c",
+     "root": "The.Legend.of.Heroes.Trails.from.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "the-legend-of-heroes-trails-in-the-sky-the-3rd",
+   "name": "The Legend of Heroes: Trails in the Sky the 3rd",
+   "aliases": [],
+   "steam_appid": 436670,
+   "folder_names": [
+    "The Legend of Heroes: Trails in the Sky the 3rd"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/trails-sky-3rd/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Legend.of.Heroes.Trails.in.the.Sky.the.3rd.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 97.9,
+     "sha256": "b2e39254d3c7975096899fed41161372e6789ede742d74a846551135c1047699",
+     "root": "The.Legend.of.Heroes.Trails.in.the.Sky.the.3rd.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -7336,6 +11246,60 @@
      "size_mb": 180.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "the-outer-worlds-spacer-s-choice-edition",
+   "name": "The Outer Worlds: Spacer's Choice Edition",
+   "aliases": [],
+   "steam_appid": 1920490,
+   "folder_names": [
+    "The Outer Worlds: Spacer's Choice Edition"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/the-outer-worlds-spacers-choice/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Outer.Worlds.Spacer.s.Choice.Edition.-.Asmar.Arabic.Launcher.v2026.12.09.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.09.1",
+     "size_mb": 59.7,
+     "sha256": "e159cab57358e0b29a75987619db25c49f4ca0d8a8062a3bbefdd7b76ad8e843",
+     "root": "The.Outer.Worlds.Spacer's.Choice.Edition.-.Asmar.Arabic.Launcher.v2026.12.09.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "the-saboteur",
+   "name": "The Saboteur™",
+   "aliases": [
+    "The Saboteur"
+   ],
+   "steam_appid": 24880,
+   "folder_names": [
+    "The Saboteur™"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/the-saboteur/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Saboteur.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 387.9,
+     "sha256": "ca7e897b8093eb73e54e5d4ad4e7ed9e4fe1cdf1f9923d5361b0fd2d7b3e0a5d",
+     "root": "The.Saboteur.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -7472,6 +11436,58 @@
    "tier": 2
   },
   {
+   "id": "thronebreaker-the-witcher-tales",
+   "name": "Thronebreaker: The Witcher Tales",
+   "aliases": [],
+   "steam_appid": 973760,
+   "folder_names": [
+    "Thronebreaker: The Witcher Tales"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/thronebreaker/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Thronebreaker.The.Witcher.Tales.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 742.6,
+     "sha256": "466e603b0cd143938b1d1452fc0e6d6cbf21160fae742a2d4cb7497b130e20df",
+     "root": "Thronebreaker.The.Witcher.Tales.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "total-conflict-resistance",
+   "name": "Total Conflict: Resistance",
+   "aliases": [],
+   "steam_appid": 1860510,
+   "folder_names": [
+    "Total Conflict: Resistance"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/total-conflict-resistance/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Total.Conflict.Resistance.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 39.1,
+     "sha256": "bbeb99446b6f736d4a5458d523a0eab1325a22b60edc5ff07ce1656be523f0ca",
+     "root": "Total.Conflict.Resistance.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "total-war-pharaoh",
    "name": "Total War: PHARAOH",
    "aliases": [
@@ -7597,6 +11613,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/trails-sky-1st/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Trails.in.the.Sky.1st.Chapter.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 95.5,
+     "sha256": "e253f3a1b049891b77ffaddee9fdfdbc361063aac9b886cc758e06a144db5e24",
+     "root": "Trails.in.the.Sky.1st.Chapter.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -7622,6 +11652,20 @@
      "size_mb": 10.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/trails-sky-2nd/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Trails.in.the.Sky.2nd.Chapter.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 118.5,
+     "sha256": "bd4fa2e16b68e955393bae80211aa9af1da0f57b80aee24b75e5d011b5e6e5dd",
+     "root": "Trails.in.the.Sky.2nd.Chapter.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -7744,6 +11788,31 @@
    "tier": 2
   },
   {
+   "id": "vacation-cafe-simulator",
+   "name": "Vacation Cafe Simulator",
+   "aliases": [],
+   "steam_appid": 3196440,
+   "folder_names": [
+    "Vacation Cafe Simulator"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/vacationcafe.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-vacationcafe.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "valheim",
    "name": "Valheim",
    "aliases": [
@@ -7822,6 +11891,32 @@
    "tier": 2
   },
   {
+   "id": "wandering-sword",
+   "name": "Wandering Sword",
+   "aliases": [],
+   "steam_appid": 1876890,
+   "folder_names": [
+    "Wandering Sword"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/wandering-sword/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Wandering.Sword.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 41.1,
+     "sha256": "c8a4719aafc4aa5c5e2bb6f4f56fd0251491c1499907cf39ffee33d493492949",
+     "root": "Wandering.Sword.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "war-thunder",
    "name": "War Thunder",
    "aliases": [
@@ -7835,11 +11930,11 @@
     {
      "team": "keys25",
      "page": "https://keys25.com/t/war-thunder/",
-     "download": "https://keys25.com/ar-packs/downloads/WarThunder_Arabic_Setup.zip",
+     "download": "https://keys25.com/ar-packs/downloads/WarThunder_Arabic_Setup_V2.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
-     "size_mb": 28.3,
+     "size_mb": 28.5,
      "sha256": null,
      "root": null,
      "new_folders": null,
@@ -7870,6 +11965,46 @@
      "size_mb": 8.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/warhammer-40000-dawn-of-war-iv/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Warhammer.40.000.Dawn.of.War.IV.-.Asmar.Arabic.Launcher.v2026.12.12.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.12.1",
+     "size_mb": 210.6,
+     "sha256": "c9a50eb0fd759f495962b2967b4f4a089b332d36a45d1d94e7c5a4788d7b3df9",
+     "root": "Warhammer.40.000.Dawn.of.War.IV.-.Asmar.Arabic.Launcher.v2026.12.12.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "warhammer-40-000-rogue-trader",
+   "name": "Warhammer 40,000: Rogue Trader",
+   "aliases": [],
+   "steam_appid": 2186680,
+   "folder_names": [
+    "Warhammer 40,000: Rogue Trader"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/wh40k-rogue-trader/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Warhammer.40.000.Rogue.Trader.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 41.8,
+     "sha256": "291029f015cb92a6e8b9acd16f50d4eee215fc266a1f46e0a1b1b238a95dc0cc",
+     "root": "Warhammer.40.000.Rogue.Trader.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -7902,6 +12037,60 @@
    "tier": 2
   },
   {
+   "id": "wasteland-2-director-s-cut",
+   "name": "Wasteland 2: Director's Cut",
+   "aliases": [
+    "Wasteland 2: Director's Cut & Classic"
+   ],
+   "steam_appid": 240760,
+   "folder_names": [
+    "Wasteland 2: Director's Cut"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/wasteland-2/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Wasteland.2.-.Asmar.Arabic.Launcher.v2026.11.29.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.29.1",
+     "size_mb": 45.1,
+     "sha256": "ac4e422b7ce53d685a11152d80aa6d60f385413d16836c51c231fd6cf13222e0",
+     "root": "Wasteland.2.-.Asmar.Arabic.Launcher.v2026.11.29.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "wasteland-3",
+   "name": "Wasteland 3",
+   "aliases": [],
+   "steam_appid": 719040,
+   "folder_names": [
+    "Wasteland 3"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/wasteland-3/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Wasteland.3.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 41.9,
+     "sha256": "27e32ddd09be17be65b9700a17727a6bea57f7b37ea66eb120264d6ee4d50406",
+     "root": "Wasteland.3.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "watch-dogs",
    "name": "Watch_Dogs™",
    "aliases": [
@@ -7922,6 +12111,32 @@
      "size_mb": 4.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "we-happy-few",
+   "name": "We Happy Few",
+   "aliases": [],
+   "steam_appid": 320240,
+   "folder_names": [
+    "We Happy Few"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/we-happy-few/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/We.Happy.Few.-.Asmar.Arabic.Launcher.v2026.12.10.3.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.10.3",
+     "size_mb": 753.7,
+     "sha256": "ff6327686b8e0b096448136eaa1efbf0247fad9321a88cccb51bc130270f23d1",
+     "root": "We.Happy.Few.-.Asmar.Arabic.Launcher.v2026.12.10.3",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -8000,6 +12215,58 @@
      "size_mb": 72.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "windrose",
+   "name": "Windrose",
+   "aliases": [],
+   "steam_appid": 3041230,
+   "folder_names": [
+    "Windrose"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/windrose/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Windrose.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 37.7,
+     "sha256": "1db07071b5587ec865ec8a32dad7ebaaacb1c007cd612dda1ecee4c1c4522306",
+     "root": "Windrose.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "wo-long-fallen-dynasty",
+   "name": "Wo Long: Fallen Dynasty",
+   "aliases": [],
+   "steam_appid": 1448440,
+   "folder_names": [
+    "Wo Long: Fallen Dynasty"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/wo-long/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Wo.Long.Fallen.Dynasty.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 51.6,
+     "sha256": "1934295ea6dc4c65ad20b7ac373bcf8f9a7c23e71ac566a2073fc62450673970",
+     "root": "Wo.Long.Fallen.Dynasty.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -8110,6 +12377,32 @@
    "tier": 2
   },
   {
+   "id": "workers-resources-soviet-republic",
+   "name": "Workers & Resources: Soviet Republic",
+   "aliases": [],
+   "steam_appid": 784150,
+   "folder_names": [
+    "Workers & Resources: Soviet Republic"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/workers-resources/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Workers.Resources.Soviet.Republic.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 38.7,
+     "sha256": "70d65c77cc8e3b61e3554ef6db582d0ee18b1d0d4a8bdd35d994fc2186b85c89",
+     "root": "Workers.Resources.Soviet.Republic.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "xcom-2",
    "name": "XCOM® 2",
    "aliases": [
@@ -8157,6 +12450,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/yakuza-0-directors-cut/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.0.Directors.Cut.-.Asmar.Arabic.Launcher.v2026.12.05.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.05.1",
+     "size_mb": 69.4,
+     "sha256": "6a2a9c0f11806ae80a0f34fd52226659232b18ff06fb8167c0746bcf401ca9ca",
+     "root": "Yakuza.0.Director's.Cut.-.Asmar.Arabic.Launcher.v2026.12.05.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -8182,6 +12489,20 @@
      "size_mb": 7.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/yakuza-3-remastered/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.3.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.23.1",
+     "size_mb": 64.2,
+     "sha256": "2166ad14350a94daa79bead43cabd0f9d44d0c0e58353666563c1cc471a034b8",
+     "root": "Yakuza.3.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -8209,6 +12530,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/yakuza-4-remastered/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.4.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.23.1",
+     "size_mb": 53.3,
+     "sha256": "ac5dc5937c3fc3f392100e23882f8333fcd5a0eb58318c45e6bd3b65ab74ed07",
+     "root": "Yakuza.4.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -8235,6 +12570,20 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/yakuza-5-remastered/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.5.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.3.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.23.3",
+     "size_mb": 119.2,
+     "sha256": "364982ac663b94fd171f491b729de2a1d666b125c93ccc70206df5c386b6ad76",
+     "root": "Yakuza.5.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.3",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -8260,6 +12609,20 @@
      "size_mb": 61.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/yakuza-6-the-song-of-life/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.6.The.Song.of.Life.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 993.9,
+     "sha256": "f444814a585d48e770b60eed116438b742b6c720f79f3332c3efdb924087fb28",
+     "root": "Yakuza.6.The.Song.of.Life.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -8312,6 +12675,20 @@
      "size_mb": 209.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/yakuza-kiwami-2/",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.Kiwami.2.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.23.1",
+     "size_mb": 62.2,
+     "sha256": "5c94af49dd470b90b0931d9c92b7597ee1195a0a3971bb718643166c7d951910",
+     "root": "Yakuza.Kiwami.2.-.Asmar.Arabic.Launcher.v2026.11.23.1",
+     "after_hint": null,
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -8447,6 +12824,19 @@
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/bmc.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-bmc.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -8534,6 +12924,674 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "alan-wake-2",
+   "name": "Alan Wake 2",
+   "aliases": [
+    "Alan Wake 2"
+   ],
+   "steam_appid": null,
+   "folder_names": [
+    "Alan Wake 2"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/alan-wake-2/",
+     "download": "https://arablocn.com/alan-wake-2/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "end-of-abyss",
+   "name": "End of Abyss",
+   "aliases": [
+    "End of Abyss"
+   ],
+   "steam_appid": null,
+   "folder_names": [
+    "End of Abyss"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/end-of-abyss/",
+     "download": "https://arablocn.com/end-of-abyss/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "lords-of-the-fallen",
+   "name": "Lords of the Fallen",
+   "aliases": [
+    "Lords of the Fallen"
+   ],
+   "steam_appid": 1501750,
+   "folder_names": [
+    "Lords of the Fallen"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/lords-of-the-fallen/",
+     "download": "https://arablocn.com/lords-of-the-fallen/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "the-life-and-suffering-of-sir-brante",
+   "name": "The Life and Suffering of Sir Brante",
+   "aliases": [
+    "The Life and Suffering of Sir Brante"
+   ],
+   "steam_appid": 1272160,
+   "folder_names": [
+    "The Life and Suffering of Sir Brante"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/the-life-and-suffering-of-sir-brante/",
+     "download": "https://arablocn.com/the-life-and-suffering-of-sir-brante/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "all-quiet-in-the-trenches",
+   "name": "All Quiet in the Trenches",
+   "aliases": [],
+   "steam_appid": 863500,
+   "folder_names": [
+    "All Quiet in the Trenches"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/all-quiet-in-the-trenches/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/all-quiet-in-the-trenches-ar-v1.0.3/All_Quiet_in_the_Trenches_v1.0.3_Game_v0.13.2.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.3",
+     "size_mb": 22.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "banished",
+   "name": "Banished",
+   "aliases": [],
+   "steam_appid": 242920,
+   "folder_names": [
+    "Banished"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/banished/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/banished-ar-v1.0.1/Banished_Arabic_Localization_v1.0.1.7z",
+     "kind": "7z",
+     "tier": 4,
+     "version": "1.0.1",
+     "size_mb": 0.3,
+     "sha256": null,
+     "root": "Banished_Arabic_Localization_v1.0.1",
+     "new_folders": [
+      "LICENSES"
+     ],
+     "after_hint": "باللعبة افتح قائمة المودات (Mods)، فعّل Banished Arabic Translation واضغط OK.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "battle-brothers",
+   "name": "Battle Brothers",
+   "aliases": [],
+   "steam_appid": 365360,
+   "folder_names": [
+    "Battle Brothers"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/battle-brothers/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/battle_brothers_v1.0.0/Battle_Brothers_Arabic_v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 18.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "LICENSES"
+     ],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "chrono-ark",
+   "name": "Chrono Ark",
+   "aliases": [],
+   "steam_appid": 1188930,
+   "folder_names": [
+    "Chrono Ark"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/chrono-ark/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/Chrono_Ark_v1.0/Chrono_Ark_Arabic_20261030_.v1.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 52.2,
+     "sha256": null,
+     "root": "Chrono_Ark_Arabic_20261030_ v1.0/COPY_TO_GAME",
+     "new_folders": [],
+     "after_hint": "شغّل اللعبة على اللغة الإنجليزية: التعريب يحل محلها.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "desperados-iii",
+   "name": "Desperados III",
+   "aliases": [],
+   "steam_appid": 610370,
+   "folder_names": [
+    "Desperados III"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/desperados-iii/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/desperados-iii-ar-v1.0/Desperados_III_ar_v1.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 474.6,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "eriksholm-the-stolen-dream",
+   "name": "Eriksholm: The Stolen Dream",
+   "aliases": [],
+   "steam_appid": 2377280,
+   "folder_names": [
+    "Eriksholm: The Stolen Dream"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/eriksholm-the-stolen-dream/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/eriksholm-the-stolen-dream-arabic-v1.0/Eriksholm.-.The.Stolen.Dream-Arabic-Patch.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 0.9,
+     "sha256": null,
+     "root": "Eriksholm - The Stolen Dream-Arabic-Patch/تعريب لعبة Eriksholm - The Stolen Dream",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "escape-from-ever-after",
+   "name": "Escape from Ever After",
+   "aliases": [],
+   "steam_appid": 1996390,
+   "folder_names": [
+    "Escape from Ever After"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/tag/escape-from-ever-after-ar-v1.0.0",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/escape-from-ever-after-ar-v1.0.0/Escape.from.Ever.After.-.Arabic.Localization.v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 2.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "ghost-trick-phantom-detective",
+   "name": "Ghost Trick: Phantom Detective",
+   "aliases": [],
+   "steam_appid": 1967430,
+   "folder_names": [
+    "Ghost Trick: Phantom Detective"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/ghost-trick-phantom-detective/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/ghost-trick-phantom-detective-v1.0/Ghost_Trick_Phantom_Detective_v1.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 14.9,
+     "sha256": null,
+     "root": "Ghost_Trick_Phantom_Detective_Arabic_v1.0.0",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "grounded-2",
+   "name": "Grounded 2",
+   "aliases": [],
+   "steam_appid": 2661300,
+   "folder_names": [
+    "Grounded 2"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/grounded-2/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/grounded-2-arabic-v1.0/Grounded_2_.Arabic.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 0.6,
+     "sha256": null,
+     "root": "Grounded_2_(Arabic)/Grounded 2 (Arabic)",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "guacamelee-2",
+   "name": "Guacamelee! 2",
+   "aliases": [],
+   "steam_appid": 534550,
+   "folder_names": [
+    "Guacamelee! 2"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/guacamelee-2/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/guacamelee-2-ar-v1.0/Guacamelee2_Arabic_v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 1655.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "guacamelee-super-turbo-championship-edition",
+   "name": "Guacamelee! Super Turbo Championship Edition",
+   "aliases": [],
+   "steam_appid": 275390,
+   "folder_names": [
+    "Guacamelee! Super Turbo Championship Edition"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/guacamelee-super-turbo-championship-edition/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/guacamelee-stce-ar-v1.0/Guacamelee_STCE_Arabic_v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 456.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "have-a-nice-death",
+   "name": "Have a Nice Death",
+   "aliases": [],
+   "steam_appid": 1740720,
+   "folder_names": [
+    "Have a Nice Death"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/have-a-nice-death/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/have-a-nice-death-ar-v1.0.0/Have_a_Nice_Death_Arabic_v1.0.1.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 7.7,
+     "sha256": null,
+     "root": "Have_a_Nice_Death_Arabic_v1.0.1_Manual",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "help-will-come-tomorrow",
+   "name": "Help Will Come Tomorrow",
+   "aliases": [],
+   "steam_appid": 1119600,
+   "folder_names": [
+    "Help Will Come Tomorrow"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/help-will-come-tomorrow/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/help-will-come-tomorrow-arabic-v1.0/Help_Will_Come_Tomorrow_Arabic.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 6.2,
+     "sha256": null,
+     "root": "Help_Will_Come_Tomorrow_Arabic/Help_Will_Come_Tomorrow_Arabic_v1.0",
+     "new_folders": [
+      "_Technical"
+     ],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "kill-the-shadow",
+   "name": "Kill The Shadow",
+   "aliases": [],
+   "steam_appid": 2660230,
+   "folder_names": [
+    "Kill The Shadow"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/kill-the-shadow/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/v1.1.0/Kill_The_Shadow_Arabic_v1.1.0_Build_24925748.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.1.0",
+     "size_mb": 523.6,
+     "sha256": null,
+     "root": "Kill_The_Shadow_Arabic_v1.1.0/Patch",
+     "new_folders": [],
+     "after_hint": "شغّل اللعبة على اللغة الإنجليزية: التعريب يحل محلها.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "laika-aged-through-blood",
+   "name": "Laika: Aged Through Blood",
+   "aliases": [],
+   "steam_appid": 1796220,
+   "folder_names": [
+    "Laika: Aged Through Blood"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/laika-aged-through-blood/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/laika-arabic-v1.0.0-game-v1.0.14/Laika_Aged_Through_Blood_ver_1.0.14.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 125.9,
+     "sha256": null,
+     "root": "Laika_Aged_Through_Blood_ver_1.0.14",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "men-of-war",
+   "name": "Men of War™",
+   "aliases": [
+    "Men of War"
+   ],
+   "steam_appid": 7830,
+   "folder_names": [
+    "Men of War™"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/men-of-war/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/men-of-war-arabic-v1.0/Men_of_War_Arabic.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 2.6,
+     "sha256": null,
+     "root": "Men_of_War_Arabic/Men of War - Arabic/Mod/Game_Root",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "phoenix-wright-ace-attorney-trilogy",
+   "name": "Phoenix Wright: Ace Attorney Trilogy",
+   "aliases": [],
+   "steam_appid": 787480,
+   "folder_names": [
+    "Phoenix Wright: Ace Attorney Trilogy"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/phoenix-wright-ace-attorney-trilogy/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/phoenix-wright-trilogy-ar-v1.1.2/Phoenix_Wright_Ace_Attorney_Trilogy_Arabic_v1.1.2.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.1.2",
+     "size_mb": 83.4,
+     "sha256": null,
+     "root": "Phoenix_Wright_Ace_Attorney_Trilogy_Arabic_v1.1.2/Payload",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "stella-of-the-end",
+   "name": "Stella of The End",
+   "aliases": [],
+   "steam_appid": 2510770,
+   "folder_names": [
+    "Stella of The End"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/stella-of-the-end/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/stella-of-the-end-arabic-v1.0/Stella_of_The_End.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 10.7,
+     "sha256": null,
+     "root": "Stella_of_The_End/STELLA_ARABIC_RELEASE_v1.0.0",
+     "new_folders": [],
+     "after_hint": "شغّل اللعبة على اللغة الإنجليزية: التعريب يحل محلها.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "the-great-ace-attorney-chronicles",
+   "name": "The Great Ace Attorney Chronicles",
+   "aliases": [],
+   "steam_appid": 1158850,
+   "folder_names": [
+    "The Great Ace Attorney Chronicles"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/the-great-ace-attorney-chronicles/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/tgaac-ar-v1.0/TGAAC_Arabic_v1.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 288.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "the-mound-omen-of-cthulhu",
+   "name": "The Mound: Omen of Cthulhu",
+   "aliases": [],
+   "steam_appid": 2569760,
+   "folder_names": [
+    "The Mound: Omen of Cthulhu"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/the-mound-omen-of-cthulhu/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/the-mound-omen-of-cthulhu-arabic-v1.0/The.Mound.Omen.of.Cthulhu-Arabic-Patch.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 1.1,
+     "sha256": null,
+     "root": "The Mound Omen of Cthulhu-Arabic-Patch/The Mound Omen of Cthulhu - Arabic",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
   }
  ],
  "allow_installers": false,

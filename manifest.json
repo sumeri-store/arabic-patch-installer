@@ -1,11 +1,11 @@
 {
- "version": "2.15",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.15/ArabicPatchInstaller.exe",
- "exe_sha256": "99afcebae15e71cac84ee0027f14e68e8f30de32f1337e0d8e0f48b9470d3f90",
- "exe_size": 18191457,
- "notes": "إصلاح تثبيت تعريبات فريق تعريبات بالمثبّت الجديد (خطأ E15)",
- "catalog_sha256": "c0b18a2394855d3c1f7683f4fcc37d226c91f7ffa66c3a3deaaa1501014f50b3",
- "catalog_path": "catalogs/c0b18a2394855d3c.json",
- "games": 442,
- "published": "2026-12-21T01:33:13"
+ "version": "2.16",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.16/ArabicPatchInstaller.exe",
+ "exe_sha256": "7bac5b537fb0e6db94c8b97472a2a49d553c45cc961ad45717585f431b8314e0",
+ "exe_size": 18234622,
+ "notes": "البرنامج يلگي اللعبة وحده بأي قرص، ويفهم اسمها حتى لو بي غلط، وتعريبات جديدة ومحدّثة.",
+ "catalog_sha256": "12fd48877be168a387ade44afa5f2021bb247fa8093a75dd55846e33be79f325",
+ "catalog_path": "catalogs/12fd48877be168a3.json",
+ "games": 446,
+ "published": "2026-12-21T17:59:02"
 }

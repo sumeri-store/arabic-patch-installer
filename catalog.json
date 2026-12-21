@@ -684,6 +684,20 @@
      "sha256": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/hades-ii/",
+     "download": "https://ta3reebat.net/Tarib_HadesII_Installer_V2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 6.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
     }
    ],
    "tier": 1
@@ -1294,11 +1308,11 @@
     {
      "team": "keys25",
      "page": "https://keys25.com/t/silver-pines/",
-     "download": "https://keys25.com/ar-packs/downloads/SilverPines_Arabic_Setup_V2.zip",
+     "download": "https://keys25.com/ar-packs/downloads/SilverPines_Arabic_Setup_V3.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
-     "size_mb": 23.3,
+     "size_mb": 26.0,
      "sha256": null,
      "root": null,
      "new_folders": null,
@@ -3795,6 +3809,34 @@
    "tier": 2
   },
   {
+   "id": "devil-may-cry-4-special-edition",
+   "name": "Devil May Cry 4 Special Edition",
+   "aliases": [
+    "تعريب ديفل ماي كراي 4 — Devil May Cry 4 Special Edition"
+   ],
+   "steam_appid": 329050,
+   "folder_names": [
+    "Devil May Cry 4 Special Edition"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/devil-may-cry-4/",
+     "download": "https://keys25.com/ar-packs/downloads/DevilMayCry4SE_Arabic_Setup.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 39.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "devil-may-cry-5",
    "name": "Devil May Cry 5",
    "aliases": [
@@ -6201,15 +6243,29 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/inzoi/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/inZOI.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/inZOI.-.Asmar.Arabic.Launcher.v2026.12.21.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.11.22.1",
-     "size_mb": 47.6,
-     "sha256": "ed5be9b3b6714106da98e5a8331040e7b12e266c25c45db08f28548b96237067",
-     "root": "inZOI.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "version": "2026.12.21.1",
+     "size_mb": 142.8,
+     "sha256": "b7088961fbbc2643af4ffec823104061025071a57c1425ac252d639f5e9130e2",
+     "root": "inZOI.-.Asmar.Arabic.Launcher.v2026.12.21.1",
      "after_hint": null,
      "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/inzoi/",
+     "download": "https://ta3reebat.net/Tarib_inZOI_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 8.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
    ],
@@ -6683,6 +6739,34 @@
    "tier": 2
   },
   {
+   "id": "like-a-dragon-infinite-wealth",
+   "name": "Like a Dragon: Infinite Wealth",
+   "aliases": [
+    "Like a Dragon Infinite Wealth"
+   ],
+   "steam_appid": 2072450,
+   "folder_names": [
+    "Like a Dragon: Infinite Wealth"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/like-a-dragon-infinite-wealth/",
+     "download": "https://ta3reebat.net/Tarib_LAD_IW_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 188.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "like-a-dragon-ishin",
    "name": "Like a Dragon: Ishin!",
    "aliases": [
@@ -6825,11 +6909,11 @@
     {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/lost-judgment/",
-     "download": "https://ta3reebat.net/Tarib_LostJudgment_Installer.exe",
+     "download": "https://ta3reebat.net/Tarib_LostJudgment_Installer.zip",
      "kind": "exe",
      "tier": 2,
      "version": null,
-     "size_mb": null,
+     "size_mb": 57.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
@@ -7905,11 +7989,11 @@
     {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/no-mans-sky/",
-     "download": "https://ta3reebat.net/Tarib_NMS_Installer.exe",
+     "download": "https://ta3reebat.net/Tarib_NMS_Installer.zip",
      "kind": "exe",
      "tier": 2,
      "version": null,
-     "size_mb": null,
+     "size_mb": 7.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
@@ -11846,11 +11930,11 @@
     {
      "team": "keys25",
      "page": "https://keys25.com/t/war-thunder/",
-     "download": "https://keys25.com/ar-packs/downloads/WarThunder_Arabic_Setup.zip",
+     "download": "https://keys25.com/ar-packs/downloads/WarThunder_Arabic_Setup_V2.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
-     "size_mb": 28.3,
+     "size_mb": 28.5,
      "sha256": null,
      "root": null,
      "new_folders": null,
@@ -13114,6 +13198,34 @@
    "tier": 4
   },
   {
+   "id": "escape-from-ever-after",
+   "name": "Escape from Ever After",
+   "aliases": [],
+   "steam_appid": 1996390,
+   "folder_names": [
+    "Escape from Ever After"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/tag/escape-from-ever-after-ar-v1.0.0",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/escape-from-ever-after-ar-v1.0.0/Escape.from.Ever.After.-.Arabic.Localization.v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 2.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
    "id": "ghost-trick-phantom-detective",
    "name": "Ghost Trick: Phantom Detective",
    "aliases": [],
@@ -13161,6 +13273,34 @@
      "size_mb": 0.6,
      "sha256": null,
      "root": "Grounded_2_(Arabic)/Grounded 2 (Arabic)",
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "guacamelee-2",
+   "name": "Guacamelee! 2",
+   "aliases": [],
+   "steam_appid": 534550,
+   "folder_names": [
+    "Guacamelee! 2"
+   ],
+   "translations": [
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/guacamelee-2/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/guacamelee-2-ar-v1.0/Guacamelee2_Arabic_v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0",
+     "size_mb": 1655.1,
+     "sha256": null,
+     "root": null,
      "new_folders": [],
      "after_hint": null,
      "steps_hint": null,
