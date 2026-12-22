@@ -13654,8 +13654,10 @@
      "tier": 3,
      "manual": true,
      "version": null,
-     "size_mb": null,
-     "sha256": null
+     "size_mb": 2.9,
+     "mediafire": "https://www.mediafire.com/file/bj1r1keawfap1ye/Avowed_3badioh_F1.zip",
+     "sha256": "9ce9a616b55c7aa9278a90014ab631ab4b4ad93f573132e1257c52a700e75f9a",
+     "after_hint": "مهم: من إعدادات اللعبة اختر اللغة الفرنسية (Français)، وتطلع النصوص بالعربي."
     }
    ],
    "tier": 3

@@ -1,11 +1,11 @@
 {
- "version": "2.16",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.16/ArabicPatchInstaller.exe",
- "exe_sha256": "7bac5b537fb0e6db94c8b97472a2a49d553c45cc961ad45717585f431b8314e0",
- "exe_size": 18234622,
- "notes": "البرنامج يلگي اللعبة وحده بأي قرص، ويفهم اسمها حتى لو بي غلط، وتعريبات جديدة ومحدّثة.",
- "catalog_sha256": "e7551650b184b8073e1eb4ef31b903b914c6217c68329bb32454155dca57c6b7",
- "catalog_path": "catalogs/e7551650b184b807.json",
+ "version": "2.17",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.17/ArabicPatchInstaller.exe",
+ "exe_sha256": "53f174cd7af61b6be38e9b4997ae9690703ccbcb26186ffcdfc7c009a2689e8a",
+ "exe_size": 18236387,
+ "notes": "تعريب Avowed ينزل ويتثبّت بضغطة وحدة، ودعم روابط MediaFire.",
+ "catalog_sha256": "40aecc8875bcb86b56afaaa9969c3e8d77133094f1c71bdd3e00111ba9cdb785",
+ "catalog_path": "catalogs/40aecc8875bcb86b.json",
  "games": 468,
- "published": "2026-12-22T20:53:18"
+ "published": "2026-12-22T21:01:03"
 }
