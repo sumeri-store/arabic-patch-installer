@@ -1,11 +1,11 @@
 {
- "version": "2.17",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.17/ArabicPatchInstaller.exe",
- "exe_sha256": "53f174cd7af61b6be38e9b4997ae9690703ccbcb26186ffcdfc7c009a2689e8a",
- "exe_size": 18236387,
- "notes": "تعريب Avowed ينزل ويتثبّت بضغطة وحدة، ودعم روابط MediaFire.",
+ "version": "2.18",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.18/ArabicPatchInstaller.exe",
+ "exe_sha256": "40c9cbb157504ed3e85c36d06ef1383eba08bba7a6c2cc2ab42ce10ff7b59c9a",
+ "exe_size": 18238142,
+ "notes": "البرنامج يلگي ألعاب Game Pass على الكمبيوتر وحده.",
  "catalog_sha256": "40aecc8875bcb86b56afaaa9969c3e8d77133094f1c71bdd3e00111ba9cdb785",
  "catalog_path": "catalogs/40aecc8875bcb86b.json",
  "games": 468,
- "published": "2026-12-22T21:01:03"
+ "published": "2026-12-22T21:25:21"
 }
