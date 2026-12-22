@@ -52,6 +52,11 @@
    "support": "https://discord.gg/THPYXggyz",
    "logo": "assets/teams/l10hub.png",
    "independent": true
+  },
+  "abadioh": {
+   "name": "عباديوه",
+   "site": "https://muarrab.com/patches/teams/عباديوه/",
+   "support": "https://x.com/i3badioh"
   }
  },
  "games": [
@@ -13618,6 +13623,33 @@
      "team": "arablocn",
      "page": "https://arablocn.com/alan-wake-2/",
      "download": "https://arablocn.com/alan-wake-2/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "avowed",
+   "name": "Avowed",
+   "aliases": [
+    "Avowed",
+    "أفاود",
+    "افاود"
+   ],
+   "steam_appid": 2457220,
+   "folder_names": [
+    "Avowed"
+   ],
+   "translations": [
+    {
+     "team": "abadioh",
+     "page": "https://muarrab.com/patches/avowed/",
+     "download": "https://muarrab.com/patches/avowed/",
      "kind": "zip",
      "tier": 3,
      "manual": true,
