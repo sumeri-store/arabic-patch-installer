@@ -57,6 +57,12 @@
    "name": "عباديوه",
    "site": "https://muarrab.com/patches/teams/عباديوه/",
    "support": "https://tip.dokan.sa/3badioh"
+  },
+  "arabpatch": {
+   "name": "عرب باتش",
+   "site": "https://arabpatch.com/",
+   "support": "https://creators.sa/arabpatch",
+   "independent": true
   }
  },
  "games": [
@@ -362,6 +368,21 @@
      "size_mb": 17.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/cuphead/",
+     "download": "https://arabpatch.com/download/cuphead-v0.1.7#/cuphead-v0.1.7.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "0.1.7",
+     "size_mb": 8.0,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -794,6 +815,21 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/hollow-knight/",
+     "download": "https://arabpatch.com/download/hollow-knight-v2.0.1#/hollow-knight-v2.0.1.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "2.0.1",
+     "size_mb": 13.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 1
@@ -1180,6 +1216,21 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/phantom-blade-zero/",
+     "download": "https://arabpatch.com/download/phantom-blade-zero-v3.1.0#/phantom-blade-zero-v3.1.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "3.1.0",
+     "size_mb": 3.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 1
@@ -6461,6 +6512,21 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/hollow-knight-silksong/",
+     "download": "https://arabpatch.com/download/hollow-knight-silksong-v3.0.2#/hollow-knight-silksong-v3.0.2.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "3.0.2",
+     "size_mb": 32.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -9450,6 +9516,21 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/queens-domain/",
+     "download": "https://arabpatch.com/download/queens-domain-v1.0.0#/queens-domain-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 31.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: من إعدادات اللعبة اختر اللغة «العربية».",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -10299,6 +10380,23 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/shinobi-art-of-vengeance/",
+     "download": "https://arabpatch.com/download/shinobi-art-of-vengeance-v1.0.5#/shinobi-art-of-vengeance-v1.0.5.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.5",
+     "size_mb": 564.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "ArabPatch-Licenses"
+     ],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
      "silent_args": null
     }
    ],
@@ -12176,6 +12274,21 @@
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/total-war-shogun-2-complete-edition/",
+     "download": "https://arabpatch.com/download/total-war-shogun-2-complete-edition-v1.0.2#/total-war-shogun-2-complete-edition-v1.0.2.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.2",
+     "size_mb": 22.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -13738,6 +13851,33 @@
    "tier": 3
   },
   {
+   "id": "a-hat-in-time",
+   "name": "A Hat in Time",
+   "aliases": [],
+   "steam_appid": 253230,
+   "folder_names": [
+    "A Hat in Time"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/a-hat-in-time/",
+     "download": "https://arabpatch.com/download/a-hat-in-time-v1.0.2#/a-hat-in-time-v1.0.2.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.2",
+     "size_mb": 264.0,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
    "id": "all-quiet-in-the-trenches",
    "name": "All Quiet in the Trenches",
    "aliases": [],
@@ -13819,6 +13959,60 @@
       "LICENSES"
      ],
      "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "beyond-hanwell",
+   "name": "Beyond Hanwell",
+   "aliases": [],
+   "steam_appid": 2565550,
+   "folder_names": [
+    "Beyond Hanwell"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/beyond-hanwell/",
+     "download": "https://arabpatch.com/download/beyond-hanwell-v1.0.0#/beyond-hanwell-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 109.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "burning-sword-death-sun",
+   "name": "Burning Sword: Death Sun",
+   "aliases": [],
+   "steam_appid": 2561460,
+   "folder_names": [
+    "Burning Sword: Death Sun"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/burning-sword-death-sun/",
+     "download": "https://arabpatch.com/download/burning-sword-death-sun-v1.0.0#/burning-sword-death-sun-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 77.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
     }
@@ -14108,6 +14302,89 @@
    "tier": 4
   },
   {
+   "id": "heros-hour",
+   "name": "Hero's Hour",
+   "aliases": [],
+   "steam_appid": 1656780,
+   "folder_names": [
+    "Hero's Hour"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/heros-hour/",
+     "download": "https://arabpatch.com/download/heros-hour-v1.0.4#/heros-hour-v1.0.4.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.4",
+     "size_mb": 114.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "heroes-of-might-and-magic-olden-era",
+   "name": "Heroes of Might and Magic: Olden Era",
+   "aliases": [],
+   "steam_appid": 3105440,
+   "folder_names": [
+    "Heroes of Might and Magic: Olden Era"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/heroes-of-might-and-magic-olden-era/",
+     "download": "https://arabpatch.com/download/heroes-of-might-and-magic-olden-era-v1.0.2#/heroes-of-might-and-magic-olden-era-v1.0.2.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.2",
+     "size_mb": 405.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "Licenses"
+     ],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "hyper-light-drifter",
+   "name": "Hyper Light Drifter",
+   "aliases": [],
+   "steam_appid": 257850,
+   "folder_names": [
+    "Hyper Light Drifter"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/hyper-light-drifter/",
+     "download": "https://arabpatch.com/download/hyper-light-drifter-v1.0.1#/hyper-light-drifter-v1.0.1.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.1",
+     "size_mb": 203.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: من إعدادات اللعبة اختر اللغة «العربية».",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
    "id": "kill-the-shadow",
    "name": "Kill The Shadow",
    "aliases": [],
@@ -14164,6 +14441,33 @@
    "tier": 4
   },
   {
+   "id": "marlow-briggs-and-the-mask-of-death",
+   "name": "Marlow Briggs and the Mask of Death",
+   "aliases": [],
+   "steam_appid": 249680,
+   "folder_names": [
+    "Marlow Briggs and the Mask of Death"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/marlow-briggs/",
+     "download": "https://arabpatch.com/download/marlow-briggs-v1.0.0#/marlow-briggs-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 919.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
    "id": "men-of-war",
    "name": "Men of War™",
    "aliases": [
@@ -14187,6 +14491,62 @@
      "root": "Men_of_War_Arabic/Men of War - Arabic/Mod/Game_Root",
      "new_folders": [],
      "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "monster-train-2",
+   "name": "Monster Train 2",
+   "aliases": [],
+   "steam_appid": 2742830,
+   "folder_names": [
+    "Monster Train 2"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/monster-train-2/",
+     "download": "https://arabpatch.com/download/monster-train-2-v1.5.0#/monster-train-2-v1.5.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.5.0",
+     "size_mb": 207.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "licenses"
+     ],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "paperhead",
+   "name": "PAPERHEAD",
+   "aliases": [],
+   "steam_appid": 2680280,
+   "folder_names": [
+    "PAPERHEAD"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/paperhead/",
+     "download": "https://arabpatch.com/download/paperhead-v1.0.0#/paperhead-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 114.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
     }
@@ -14222,6 +14582,93 @@
    "tier": 4
   },
   {
+   "id": "sea-of-stars-sunset-edition",
+   "name": "Sea of Stars: Sunset Edition",
+   "aliases": [
+    "Sea of Stars"
+   ],
+   "steam_appid": 1244090,
+   "folder_names": [
+    "Sea of Stars: Sunset Edition"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/sea-of-stars/",
+     "download": "https://arabpatch.com/download/sea-of-stars-v2.0.0#/sea-of-stars-v2.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "2.0.0",
+     "size_mb": 16.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": [
+      "ArabPatch-Licenses"
+     ],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "song-of-horror-complete-edition",
+   "name": "SONG OF HORROR COMPLETE EDITION",
+   "aliases": [
+    "Song of Horror"
+   ],
+   "steam_appid": 1096570,
+   "folder_names": [
+    "SONG OF HORROR COMPLETE EDITION"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/song-of-horror/",
+     "download": "https://arabpatch.com/download/song-of-horror-v1.0.2#/song-of-horror-v1.0.2.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.2",
+     "size_mb": 1.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "songs-of-conquest",
+   "name": "Songs of Conquest",
+   "aliases": [],
+   "steam_appid": 867210,
+   "folder_names": [
+    "Songs of Conquest"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/songs-of-conquest/",
+     "download": "https://arabpatch.com/download/songs-of-conquest-v2.5.0#/songs-of-conquest-v2.5.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "2.5.0",
+     "size_mb": 86.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
    "id": "stella-of-the-end",
    "name": "Stella of The End",
    "aliases": [],
@@ -14243,6 +14690,87 @@
      "root": "Stella_of_The_End/STELLA_ARABIC_RELEASE_v1.0.0",
      "new_folders": [],
      "after_hint": "شغّل اللعبة على اللغة الإنجليزية: التعريب يحل محلها.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "syberia-remastered",
+   "name": "Syberia - Remastered",
+   "aliases": [],
+   "steam_appid": 3660220,
+   "folder_names": [
+    "Syberia - Remastered"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/syberia-remastered/",
+     "download": "https://arabpatch.com/download/syberia-remastered-v0.1.4#/syberia-remastered-v0.1.4.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "0.1.4",
+     "size_mb": 90.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "syberia-the-world-before",
+   "name": "Syberia: The World Before",
+   "aliases": [],
+   "steam_appid": 1410640,
+   "folder_names": [
+    "Syberia: The World Before"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/syberia-the-world-before/",
+     "download": "https://arabpatch.com/download/syberia-the-world-before-v1.0.0#/syberia-the-world-before-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 1094.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "tabletop-tavern",
+   "name": "Tabletop Tavern",
+   "aliases": [],
+   "steam_appid": 3337380,
+   "folder_names": [
+    "Tabletop Tavern"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/tabletop-tavern/",
+     "download": "https://arabpatch.com/download/tabletop-tavern-v2.0.0#/tabletop-tavern-v2.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "2.0.0",
+     "size_mb": 187.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
     }
@@ -14299,6 +14827,87 @@
      "root": "The Mound Omen of Cthulhu-Arabic-Patch/The Mound Omen of Cthulhu - Arabic",
      "new_folders": [],
      "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "the-sinking-city-remastered",
+   "name": "The Sinking City Remastered",
+   "aliases": [],
+   "steam_appid": 750130,
+   "folder_names": [
+    "The Sinking City Remastered"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/the-sinking-city-remastered/",
+     "download": "https://arabpatch.com/download/the-sinking-city-remastered-v1.0.0#/the-sinking-city-remastered-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 6.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "two-point-museum",
+   "name": "Two Point Museum",
+   "aliases": [],
+   "steam_appid": 2185060,
+   "folder_names": [
+    "Two Point Museum"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/two-point-museum/",
+     "download": "https://arabpatch.com/download/two-point-museum-v1.0.0#/two-point-museum-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 209.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 4
+  },
+  {
+   "id": "voidwrought",
+   "name": "Voidwrought",
+   "aliases": [],
+   "steam_appid": 2014550,
+   "folder_names": [
+    "Voidwrought"
+   ],
+   "translations": [
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/voidwrought/",
+     "download": "https://arabpatch.com/download/voidwrought-v1.1.0#/voidwrought-v1.1.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.1.0",
+     "size_mb": 9.0,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
     }
