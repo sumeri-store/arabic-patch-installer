@@ -4,8 +4,8 @@
  "exe_sha256": "7bac5b537fb0e6db94c8b97472a2a49d553c45cc961ad45717585f431b8314e0",
  "exe_size": 18234622,
  "notes": "البرنامج يلگي اللعبة وحده بأي قرص، ويفهم اسمها حتى لو بي غلط، وتعريبات جديدة ومحدّثة.",
- "catalog_sha256": "12fd48877be168a387ade44afa5f2021bb247fa8093a75dd55846e33be79f325",
- "catalog_path": "catalogs/12fd48877be168a3.json",
- "games": 446,
- "published": "2026-12-21T17:59:02"
+ "catalog_sha256": "721bea5eaf2ac55c8c13f3dfc92bc1ce8fc2e6ec6b05ee9430949ce3fbd2c8f2",
+ "catalog_path": "catalogs/721bea5eaf2ac55c.json",
+ "games": 467,
+ "published": "2026-12-22T13:21:27"
 }

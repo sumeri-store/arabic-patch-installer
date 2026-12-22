@@ -794,6 +794,34 @@
    "tier": 1
   },
   {
+   "id": "hue",
+   "name": "Hue",
+   "aliases": [
+    "Hue"
+   ],
+   "steam_appid": 383270,
+   "folder_names": [
+    "Hue"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/hue",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Hue.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 2.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "inscryption",
    "name": "Inscryption",
    "aliases": [
@@ -2243,6 +2271,90 @@
    "tier": 2
   },
   {
+   "id": "attack-on-titan-a-o-t-wings-of-freedom",
+   "name": "Attack on Titan / A.O.T. Wings of Freedom",
+   "aliases": [
+    "Attack on Titan / A.O.T. Wings of Freedom"
+   ],
+   "steam_appid": 449800,
+   "folder_names": [
+    "Attack on Titan / A.O.T. Wings of Freedom"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/attack-on-titan-a-o-t-wings-of-freedom/",
+     "download": "https://ta3reebat.net/Tarib_AoT_WoF_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 6.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "attack-on-titan-2-a-o-t-2",
+   "name": "Attack on Titan 2 - A.O.T.2",
+   "aliases": [
+    "Attack on Titan 2 - A.O.T.2"
+   ],
+   "steam_appid": 601050,
+   "folder_names": [
+    "Attack on Titan 2 - A.O.T.2"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/attack-on-titan-2-a-o-t-2/",
+     "download": "https://ta3reebat.net/Tarib_AOT2_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 3.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "attack-on-titan-3-a-o-t-3",
+   "name": "Attack on Titan 3 / A.O.T. 3",
+   "aliases": [
+    "Attack on Titan 3 / A.O.T. 3"
+   ],
+   "steam_appid": 2916700,
+   "folder_names": [
+    "Attack on Titan 3 / A.O.T. 3"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/attack-on-titan-3-a-o-t-3/",
+     "download": "https://ta3reebat.net/Tarib_AOT3_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 4.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "baldur-s-gate-3",
    "name": "Baldur's Gate 3",
    "aliases": [
@@ -2655,6 +2767,93 @@
    "tier": 2
   },
   {
+   "id": "bioshock-2-legacy-edition",
+   "name": "BioShock 2 Remastered (Legacy Edition)",
+   "aliases": [
+    "BioShock 2 Remastered"
+   ],
+   "steam_appid": 409720,
+   "folder_names": [
+    "BioShock 2: Legacy Edition",
+    "BioShock 2 Remastered"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/bioshock-2-remastered/",
+     "download": "https://ta3reebat.net/Tarib_BioShock2_Remastered_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 2.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "bioshock-infinite-legacy-edition",
+   "name": "BioShock Infinite: Legacy Edition",
+   "aliases": [
+    "BioShock Infinite"
+   ],
+   "steam_appid": 8870,
+   "folder_names": [
+    "BioShock Infinite: Legacy Edition",
+    "BioShock Infinite"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/bioshock-infinite/",
+     "download": "https://ta3reebat.net/Tarib_BioShockInfinite_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 7.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "bioshock-legacy-edition",
+   "name": "BioShock Remastered (Legacy Edition)",
+   "aliases": [
+    "BioShock Remastered"
+   ],
+   "steam_appid": 409710,
+   "folder_names": [
+    "BioShock: Legacy Edition",
+    "BioShock Remastered"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/bioshock-remastered/",
+     "download": "https://ta3reebat.net/Tarib_BioShock_Remastered_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 1.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "black-myth-wukong",
    "name": "Black Myth: Wukong",
    "aliases": [
@@ -2925,6 +3124,34 @@
    "tier": 2
   },
   {
+   "id": "call-to-arms-gates-of-hell-ostfront",
+   "name": "Call to Arms - Gates of Hell: Ostfront",
+   "aliases": [
+    "Call to Arms - Gates of Hell: Ostfront"
+   ],
+   "steam_appid": 400750,
+   "folder_names": [
+    "Call to Arms - Gates of Hell: Ostfront"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/call-to-arms-gates-of-hell-ostfront/",
+     "download": "https://ta3reebat.net/Tarib_GatesOfHell_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 7.1,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "car-mechanic-simulator-2018",
    "name": "Car Mechanic Simulator 2018",
    "aliases": [
@@ -3047,6 +3274,34 @@
      "version": null,
      "size_mb": 1.3,
      "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "clive-barker-s-hellraiser-revival",
+   "name": "Clive Barker's Hellraiser: Revival",
+   "aliases": [
+    "Clive Barker's Hellraiser - Revival"
+   ],
+   "steam_appid": 1551980,
+   "folder_names": [
+    "Clive Barker's Hellraiser: Revival"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/clive-barkers-hellraiser-revival/",
+     "download": "https://ta3reebat.net/Tarib_Hellraiser_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 2.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
@@ -3757,6 +4012,62 @@
    "tier": 2
   },
   {
+   "id": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles",
+   "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+   "aliases": [
+    "تعريب Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles"
+   ],
+   "steam_appid": 1490890,
+   "folder_names": [
+    "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles/",
+     "download": "https://ta3reebat.net/Tarib_DemonSlayer_HC_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 7.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2",
+   "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+   "aliases": [
+    "تعريب Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2"
+   ],
+   "steam_appid": 2928600,
+   "folder_names": [
+    "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2/",
+     "download": "https://ta3reebat.net/Tarib_DemonSlayer_HC2_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 13.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "deus-ex-human-revolution-director-s-cut",
    "name": "Deus Ex: Human Revolution - Director's Cut",
    "aliases": [],
@@ -3777,6 +4088,20 @@
      "root": "Deus.Ex.Human.Revolution.Director.s.Cut.-.Asmar.Arabic.Launcher.v2026.11.22.1",
      "after_hint": null,
      "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/deus-ex-human-revolution-directors-cut/",
+     "download": "https://ta3reebat.net/Tarib_DXHRDC_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 3.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
    ],
@@ -4160,6 +4485,20 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/divinity-original-sin-enhanced-edition/",
+     "download": "https://ta3reebat.net/Tarib_DOS_EE_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 44.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -4187,6 +4526,20 @@
      "root": "Divinity.Original.Sin.2.-.Asmar.Arabic.Launcher.v2026.11.22.1",
      "after_hint": null,
      "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/divinity-original-sin-2-divine-ascension/",
+     "download": "https://ta3reebat.net/Tarib_DOS2_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 60.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
    ],
@@ -4840,6 +5193,34 @@
    "tier": 2
   },
   {
+   "id": "fantasy-life-i-the-girl-who-steals-time",
+   "name": "FANTASY LIFE i: The Girl Who Steals Time",
+   "aliases": [
+    "FANTASY LIFE i"
+   ],
+   "steam_appid": 2993780,
+   "folder_names": [
+    "FANTASY LIFE i: The Girl Who Steals Time"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/fantasy-life-i/",
+     "download": "https://ta3reebat.net/Tarib_FantasyLifeI_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 43.0,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "far-cry-3",
    "name": "Far Cry 3",
    "aliases": [
@@ -5461,6 +5842,64 @@
      "sha256": null,
      "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
      "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "grand-theft-auto-san-andreas",
+   "name": "Grand Theft Auto: San Andreas",
+   "aliases": [
+    "Grand Theft Auto: San Andreas"
+   ],
+   "steam_appid": 12120,
+   "folder_names": [
+    "Grand Theft Auto: San Andreas",
+    "GTA San Andreas"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/grand-theft-auto-san-andreas/",
+     "download": "https://ta3reebat.net/Tarib_GTA_San_Andreas_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 1.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "grand-theft-auto-vice-city",
+   "name": "Grand Theft Auto: Vice City",
+   "aliases": [
+    "Grand Theft Auto: Vice City"
+   ],
+   "steam_appid": 12110,
+   "folder_names": [
+    "Grand Theft Auto: Vice City",
+    "GTA Vice City"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/grand-theft-auto-vice-city/",
+     "download": "https://ta3reebat.net/Tarib_GTA_Vice_City_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 1.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
    ],
@@ -6682,6 +7121,34 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "life-is-strange-episode-1",
+   "name": "Life is Strange - Episode 1",
+   "aliases": [
+    "Life is Strange - Episode 1"
+   ],
+   "steam_appid": 319630,
+   "folder_names": [
+    "Life is Strange - Episode 1"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/life-is-strange-episode-1/",
+     "download": "https://ta3reebat.net/Tarib_LifeIsStrange_Arabic.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 2.0,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -7950,6 +8417,34 @@
    "tier": 2
   },
   {
+   "id": "nioh-2-the-complete-edition",
+   "name": "Nioh 2 – The Complete Edition",
+   "aliases": [
+    "Nioh 2 – The Complete Edition"
+   ],
+   "steam_appid": 1325200,
+   "folder_names": [
+    "Nioh 2 – The Complete Edition"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/nioh-2-the-complete-edition/",
+     "download": "https://ta3reebat.net/Tarib_Nioh2_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 31.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "nioh-complete-edition",
    "name": "Nioh: Complete Edition",
    "aliases": [
@@ -8810,6 +9305,34 @@
    "tier": 2
   },
   {
+   "id": "probably-stolen-cyberpunk-shopkeeper-sim",
+   "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+   "aliases": [
+    "Probably Stolen - Cyberpunk Shopkeeper Sim"
+   ],
+   "steam_appid": 4348910,
+   "folder_names": [
+    "Probably Stolen - Cyberpunk Shopkeeper Sim"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/probably-stolen-cyberpunk-shopkeeper-sim/",
+     "download": "https://ta3reebat.net/Tarib_Probably_Stolen_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 1.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "professor-layton-and-the-new-world-of-steam",
    "name": "Professor Layton and the New World of Steam",
    "aliases": [
@@ -9129,6 +9652,35 @@
      "sha256": null,
      "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
      "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "resident-evil",
+   "name": "Resident Evil",
+   "aliases": [
+    "Resident Evil"
+   ],
+   "steam_appid": 304240,
+   "folder_names": [
+    "Resident Evil",
+    "Resident Evil Biohazard HD REMASTER"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/resident-evil/",
+     "download": "https://ta3reebat.net/Tarib_Resident_Evil_HD_Remaster_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 24.6,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
    ],
@@ -9470,6 +10022,34 @@
    "tier": 2
   },
   {
+   "id": "sally-face-episode-one",
+   "name": "Sally Face - Episode One",
+   "aliases": [
+    "Sally Face - Episode One"
+   ],
+   "steam_appid": 541570,
+   "folder_names": [
+    "Sally Face - Episode One"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/sally-face-episode-one/",
+     "download": "https://ta3reebat.net/Tarib_SallyFace_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 24.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "satisfactory",
    "name": "Satisfactory",
    "aliases": [
@@ -9595,6 +10175,20 @@
      "sha256": null,
      "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
      "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/sekiro-shadows-die-twice-goty-edition/",
+     "download": "https://ta3reebat.net/Sekiro.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 8.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     },
     {
@@ -9935,6 +10529,34 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "slay-the-princess-the-pristine-cut",
+   "name": "Slay the Princess — The Pristine Cut",
+   "aliases": [
+    "Slay the Princess — The Pristine Cut"
+   ],
+   "steam_appid": 1989270,
+   "folder_names": [
+    "Slay the Princess — The Pristine Cut"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/slay-the-princess-the-pristine-cut/",
+     "download": "https://ta3reebat.net/Tarib_SlayThePrincess_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 45.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -11168,6 +11790,20 @@
      "root": "The.Last.of.Us.Part.II.Remastered.-.Asmar.Arabic.Launcher.v2026.11.28.2",
      "after_hint": null,
      "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/the-last-of-us-part-ii/",
+     "download": "https://ta3reebat.net/Tarib_TLOU2_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 4.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
    ],
@@ -12429,6 +13065,34 @@
    "tier": 2
   },
   {
+   "id": "yakuza-0",
+   "name": "Yakuza 0",
+   "aliases": [
+    "Yakuza 0"
+   ],
+   "steam_appid": 638970,
+   "folder_names": [
+    "Yakuza 0"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/yakuza-0/",
+     "download": "https://ta3reebat.net/Tarib_Yakuza_0_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 73.4,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "yakuza-0-director-s-cut",
    "name": "Yakuza 0 Director's Cut",
    "aliases": [
@@ -12836,6 +13500,20 @@
      "sha256": null,
      "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
      "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/batman-arkham-city-game-of-the-year-edition/",
+     "download": "https://ta3reebat.net/Tarib_BatmanArkhamCity_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 6.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
    ],
