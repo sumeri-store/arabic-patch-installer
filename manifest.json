@@ -1,11 +1,11 @@
 {
- "version": "2.19",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.19/ArabicPatchInstaller.exe",
- "exe_sha256": "a4856079e2f0a7420cb5cfe6cdbe81ae567c7d885c0a6ced86751c55692b2ef7",
- "exe_size": 18371964,
- "notes": "حل خطأ التحميل E05، وخطوات واضحة بعد التثبيت، وألعاب جديدة.",
+ "version": "2.20",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.20/ArabicPatchInstaller.exe",
+ "exe_sha256": "6f4ac3e0de9e1eabb823c67769b60d0cef56d5afa6efc6c089b91047300d3c26",
+ "exe_size": 18371915,
+ "notes": "حل خطأ E14 بتعريبات فريق أسمر.",
  "catalog_sha256": "04c72e209a7537dd84f554b4f9f7848b68fa89d9e714db510c5b7aa75cc3e309",
  "catalog_path": "catalogs/04c72e209a7537dd.json",
  "games": 496,
- "published": "2026-12-23T12:07:33"
+ "published": "2026-12-23T12:25:31"
 }
