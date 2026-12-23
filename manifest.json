@@ -1,11 +1,11 @@
 {
- "version": "2.20",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.20/ArabicPatchInstaller.exe",
- "exe_sha256": "6f4ac3e0de9e1eabb823c67769b60d0cef56d5afa6efc6c089b91047300d3c26",
- "exe_size": 18371915,
- "notes": "حل خطأ E14 بتعريبات فريق أسمر.",
- "catalog_sha256": "04c72e209a7537dd84f554b4f9f7848b68fa89d9e714db510c5b7aa75cc3e309",
- "catalog_path": "catalogs/04c72e209a7537dd.json",
+ "version": "2.21",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.21/ArabicPatchInstaller.exe",
+ "exe_sha256": "37195c1c14e89e0093054b2479f59ef6d17e504c3e7c965632e1e052257b270b",
+ "exe_size": 18379464,
+ "notes": "تثبيت أأمن: اللعبة ترجع مثل ما چانت إذا انقطع التثبيت، وحل أعطال التحميل، وخطوات أوضح.",
+ "catalog_sha256": "1ca60f8ab65c2165142f548337c3e0af1433286d2a37c8a8a8104354974676c7",
+ "catalog_path": "catalogs/1ca60f8ab65c2165.json",
  "games": 496,
- "published": "2026-12-23T12:25:31"
+ "published": "2026-12-23T13:35:56"
 }

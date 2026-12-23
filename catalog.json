@@ -2020,7 +2020,8 @@
      "after_hint": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
   },
   {
    "id": "a-game-about-digging-a-hole",
@@ -2447,7 +2448,8 @@
      "after_hint": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
   },
   {
    "id": "atomic-heart",
@@ -6332,7 +6334,8 @@
      "silent_args": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
   },
   {
    "id": "grand-theft-auto-san-andreas",
@@ -6673,7 +6676,8 @@
      "after_hint": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
   },
   {
    "id": "hariti",
@@ -13736,7 +13740,8 @@
      "after_hint": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
   },
   {
    "id": "wasteland-2-director-s-cut",
