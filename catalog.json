@@ -29,7 +29,8 @@
   "etrdream": {
    "name": "الحلم المتجدد للتعريب",
    "site": "https://etrdream.com/",
-   "support": "https://discord.com/invite/EYm63fwn4B"
+   "support": "https://ko-fi.com/eternaldream",
+   "independent": true
   },
   "ters": {
    "name": "شبكة ترس",
@@ -80,16 +81,20 @@
     {
      "team": "etrdream",
      "page": "https://etrdream.com/game/ai-limit/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/AI%20LIMIT_AR.zip",
+     "download": "https://etrdream.com/game/ai-limit/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/AI%20LIMIT_AR.zip",
      "kind": "zip",
-     "tier": 1,
+     "tier": 3,
+     "manual": true,
      "version": null,
      "size_mb": 76.7,
      "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
+     "into": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "after_hint": "إذا ما طلع العربي: برنامج الحماية ممكن حذف ملف winhttp.dll من مجلد اللعبة. راسل المتجر قبل ما تطفّي الحماية.",
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -106,20 +111,6 @@
    ],
    "translations": [
     {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/amnesia-the-bunker/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Amnesia_etrdream.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 34.0,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
      "team": "keys25",
      "page": "https://keys25.com/t/amnesia-the-bunker/",
      "download": "https://keys25.com/ar-packs/downloads/AmnesiaTheBunker_Arabic_Setup.zip",
@@ -131,7 +122,25 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/amnesia-the-bunker/",
+     "download": "https://etrdream.com/game/amnesia-the-bunker/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Amnesia_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 34.0,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -157,7 +166,9 @@
      "size_mb": 0.8,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -176,16 +187,18 @@
     {
      "team": "etrdream",
      "page": "https://etrdream.com/game/bad-north/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/BadNorth_AR@etrdream.zip",
+     "download": "https://etrdream.com/game/bad-north/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/BadNorth_AR@etrdream.zip",
      "kind": "zip",
-     "tier": 1,
+     "tier": 3,
+     "manual": true,
      "version": null,
      "size_mb": 41.0,
      "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
+     "into": null,
+     "new_folders": [],
+     "after_hint": "من إعدادات اللعبة غيّر اللغة إلى العربية.",
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -211,7 +224,9 @@
      "size_mb": 1.3,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "إذا ما طلع العربي وحده: من الإعدادات اختر «العربية» من قائمة الترجمة."
     }
    ],
    "tier": 1
@@ -237,7 +252,9 @@
      "size_mb": 37.5,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة اختر خانة اللغة اللي چانت English، اسمها صار بالعربي."
     },
     {
      "team": "ta3reebat",
@@ -249,7 +266,9 @@
      "size_mb": 59.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 1
@@ -291,7 +310,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "arablocn",
@@ -328,7 +349,9 @@
      "size_mb": 2.1,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
     }
    ],
    "tier": 1
@@ -345,20 +368,6 @@
    ],
    "translations": [
     {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/cuphead/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Cuphead_AR_1.3.4%20.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 86.9,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/cuphead/",
      "download": "https://ta3reebat.net/Tarib_Cuphead_Installer.zip",
@@ -368,7 +377,9 @@
      "size_mb": 17.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "arabpatch",
@@ -384,6 +395,22 @@
      "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/cuphead/",
+     "download": "https://etrdream.com/game/cuphead/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Cuphead_AR_1.3.4%20.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 86.9,
+     "sha256": null,
+     "into": "Cuphead_Data",
+     "new_folders": [],
+     "after_hint": "من قائمة «الخيارات» باللعبة، خلّي «اللغة» على العربية (تتغيّر بالسهم الأيمن والأيسر).",
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -421,7 +448,9 @@
      "size_mb": 5.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -433,9 +462,10 @@
      "size_mb": 43.7,
      "sha256": "a4ab09cc3494cc164dc40e2d0c3ca991753d2e33765f57cc56de850be02ce940",
      "root": "Dishonored.2.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "من ستيم: زر يمين على اللعبة ← Properties ← Language، واختر Traditional Chinese (الصينية التقليدية). العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -461,7 +491,9 @@
      "size_mb": 5.8,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من الإعدادات ← إعدادات اللغة ← لغة النصوص، اختر «العربية» (أول خيار)."
     }
    ],
    "tier": 1
@@ -487,7 +519,9 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -605,7 +639,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من ستيم: زر يمين على اللعبة ← Properties ← Language، واختر English. العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -631,7 +667,9 @@
      "size_mb": 0.3,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -657,7 +695,9 @@
      "size_mb": 4.6,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
     },
     {
      "team": "ta3reebat",
@@ -669,7 +709,9 @@
      "size_mb": 4.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من Settings ← Languages اختر «العربية» (مكان الروسية)."
     },
     {
      "team": "keys25",
@@ -683,7 +725,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة اختر اللغة Русский (الروسية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -709,7 +753,9 @@
      "size_mb": 3.5,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
     },
     {
      "team": "ta3reebat",
@@ -723,7 +769,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 1
@@ -742,16 +790,26 @@
     {
      "team": "etrdream",
      "page": "https://etrdream.com/game/half-life/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/HLSubtitles-ar-1.0.2.zip",
+     "download": "https://etrdream.com/game/half-life/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/HLSubtitles-ar-1.0.2.zip",
      "kind": "zip",
-     "tier": 1,
+     "tier": 3,
+     "manual": true,
      "version": null,
      "size_mb": 66.3,
      "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
+     "into": null,
+     "new_folders": [
+      "HLSubtitles",
+      "HLSubtitles_addon",
+      "valve_hd"
+     ],
+     "after_hint": [
+      "سدّ ستيم كامل وافتحه من جديد.",
+      "تلگى لعبة جديدة بآخر مكتبتك اسمها «هاف-لايف» بالعربي. شغّلها هي، مو Half-Life الأصلية.",
+      "من داخلها: الخيارات ← المحتوى ← السماح بمحتوى الإضافات المخصصة."
+     ],
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -777,21 +835,9 @@
      "size_mb": 1.0,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/hollow-knight/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/HKEtr%201.1.0%20-%201.512620%20Windows%20BepInEx5.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 2.0,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     },
     {
      "team": "ta3reebat",
@@ -803,7 +849,9 @@
      "size_mb": 5.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "arablocn",
@@ -830,6 +878,22 @@
      "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/hollow-knight/",
+     "download": "https://etrdream.com/game/hollow-knight/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/HKEtr%201.1.0%20-%201.512620%20Windows%20BepInEx5.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 2.0,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -857,7 +921,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 1
@@ -883,7 +949,9 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
     }
    ],
    "tier": 1
@@ -902,16 +970,18 @@
     {
      "team": "etrdream",
      "page": "https://etrdream.com/game/junji-ito-maniac-an-infinite-gaol/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/JIM_AR_0.7.zip",
+     "download": "https://etrdream.com/game/junji-ito-maniac-an-infinite-gaol/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/JIM_AR_0.7.zip",
      "kind": "zip",
-     "tier": 1,
+     "tier": 3,
+     "manual": true,
      "version": null,
      "size_mb": 0.5,
      "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -937,7 +1007,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -966,20 +1038,6 @@
      "silent_args": null
     },
     {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/omori/",
-     "download": "https://github.com/YLBlack/omoriAR-website/releases/download/v1.0.8.1/Omori.AR.release.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 77.1,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/omori/",
      "download": "https://ta3reebat.net/Tarib_OMORI_Installer.zip",
@@ -989,7 +1047,9 @@
      "size_mb": 51.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 1
@@ -1015,7 +1075,9 @@
      "size_mb": 0.8,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -1041,7 +1103,9 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -1067,7 +1131,9 @@
      "size_mb": 0.8,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
     }
    ],
    "tier": 1
@@ -1086,16 +1152,20 @@
     {
      "team": "etrdream",
      "page": "https://etrdream.com/game/peak/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Peak%20ETRD%20v1.3.zip",
+     "download": "https://etrdream.com/game/peak/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Peak%20ETRD%20v1.3.zip",
      "kind": "zip",
-     "tier": 1,
+     "tier": 3,
+     "manual": true,
      "version": null,
      "size_mb": 2.3,
      "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
+     "into": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -1121,7 +1191,9 @@
      "size_mb": 0.2,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -1163,7 +1235,9 @@
      "size_mb": 88.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -1177,7 +1251,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من الإعدادات ← اللعبة ← لغة النصوص، اختر Русский (الروسية): العربي يطلع بمكانها."
     },
     {
      "team": "elite",
@@ -1188,9 +1264,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -1202,9 +1279,10 @@
      "size_mb": 169.5,
      "sha256": "52630e636d6c5ce12badb509f797b3c0609d7ba01038ee4ce48ff25471a28ff5",
      "root": "Phantom.Blade.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "arablocn",
@@ -1256,7 +1334,9 @@
      "size_mb": 0.4,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -1282,7 +1362,9 @@
      "size_mb": 207.2,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
     }
    ],
    "tier": 1
@@ -1308,7 +1390,9 @@
      "size_mb": 7.2,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
     }
    ],
    "tier": 1
@@ -1325,20 +1409,6 @@
    ],
    "translations": [
     {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/silent-hill-f/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Silent%20Hill%20f%20v11%20ETRD.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 0.9,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/silent-hill-f/",
      "download": "https://ta3reebat.net/Tarib_SilentHillF_Installer.zip",
@@ -1348,7 +1418,9 @@
      "size_mb": 1.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -1359,9 +1431,26 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/silent-hill-f/",
+     "download": "https://etrdream.com/game/silent-hill-f/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Silent%20Hill%20f%20v11%20ETRD.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.9,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -1387,7 +1476,9 @@
      "size_mb": 1.3,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     },
     {
      "team": "keys25",
@@ -1412,9 +1503,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -1426,9 +1518,10 @@
      "size_mb": 70.6,
      "sha256": "e7fc04c8f745d9cbf12abf29b8097fa77910219b125f3a7681fae4d364c37a1a",
      "root": "Silver.Pines.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "أول تشغيل ممكن ياخذ دقيقة أو أكثر، انتظره. العربي يطلع وحده.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -1466,7 +1559,9 @@
      "size_mb": 2.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 1
@@ -1485,16 +1580,20 @@
     {
      "team": "etrdream",
      "page": "https://etrdream.com/game/super-battle-golf/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Super%20Battle%20Golf%20ETRD.zip",
+     "download": "https://etrdream.com/game/super-battle-golf/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Super%20Battle%20Golf%20ETRD.zip",
      "kind": "zip",
-     "tier": 1,
+     "tier": 3,
+     "manual": true,
      "version": null,
      "size_mb": 1.7,
      "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
+     "into": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -1520,7 +1619,9 @@
      "size_mb": 7.2,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "إذا ما تحوّلت للعربي وحدها: من الإعدادات اختر اللغة «العربية»."
     }
    ],
    "tier": 1
@@ -1588,7 +1689,9 @@
      "size_mb": 9.1,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -1640,7 +1743,9 @@
      "size_mb": 22.5,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
     }
    ],
    "tier": 1
@@ -1666,7 +1771,9 @@
      "size_mb": 0.9,
      "sha256": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 1
@@ -1703,9 +1810,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من ستيم: زر يمين على اللعبة ← Properties ← Language، واختر 简体中文 (الصينية المبسطة). العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -1722,20 +1830,6 @@
    ],
    "translations": [
     {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/wuchang-fallen-feathers/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/Wuchang_etrdream_AR_1.0.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 5.5,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
      "team": "elite",
      "page": "https://tareeb-elite.com/games/wuchang.html",
      "download": "https://tareeb-elite.com/dl/Tareeb-Elite-wuchang.exe",
@@ -1744,9 +1838,26 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/wuchang-fallen-feathers/",
+     "download": "https://etrdream.com/game/wuchang-fallen-feathers/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Wuchang_etrdream_AR_1.0.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 5.5,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -1765,16 +1876,24 @@
     {
      "team": "etrdream",
      "page": "https://etrdream.com/game/yumenikki-dream-diary/",
-     "download": "https://file.garden/alC9qLnuWEQGo07K/DreamDiary_AR.zip",
+     "download": "https://etrdream.com/game/yumenikki-dream-diary/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/DreamDiary_AR.zip",
      "kind": "zip",
-     "tier": 1,
+     "tier": 3,
+     "manual": true,
      "version": null,
      "size_mb": 51.2,
      "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": null,
-     "silent_args": null
+     "into": null,
+     "new_folders": [
+      "AutoTranslator",
+      "MelonLoader",
+      "Mods",
+      "UserData",
+      "UserLibs"
+     ],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -1800,7 +1919,9 @@
      "size_mb": 51.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -1811,9 +1932,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -1825,9 +1947,10 @@
      "size_mb": 508.0,
      "sha256": "d7b2c69c4f4c426cec9e74c401d85e16c10324582146b8f3b8adf38bd40aa06a",
      "root": "007.First.Light.-.Asmar.Arabic.Launcher.v2026.12.12.2",
-     "after_hint": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "arablocn",
@@ -1892,7 +2015,9 @@
      "size_mb": 1.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -1917,9 +2042,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -1942,9 +2071,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من الإعدادات ← اللغة: لغة القائمة «العربية»، ولغة الترجمة «الإنجليزية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -1970,7 +2100,9 @@
      "size_mb": 2.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -2022,7 +2154,9 @@
      "size_mb": 1.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2048,7 +2182,9 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2100,7 +2236,9 @@
      "size_mb": 3.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2123,9 +2261,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من إعدادات اللعبة اختر اللغة Türkçe (التركية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -2177,7 +2316,9 @@
      "size_mb": 218.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2203,7 +2344,9 @@
      "size_mb": 4.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2229,7 +2372,9 @@
      "size_mb": 5.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -2241,9 +2386,10 @@
      "size_mb": 172.2,
      "sha256": "dcbcf73a704592cd8abf1b7e5bef4410e1099b1114f46154bce16c952f53447f",
      "root": "Aniimo.-.Asmar.Arabic.Launcher.v2026.12.20.3",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -2269,7 +2415,8 @@
      "root": "ANNO.Mutationem.-.Asmar.Arabic.Launcher.v2026.11.22.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -2295,7 +2442,9 @@
      "size_mb": 7.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2321,7 +2470,9 @@
      "size_mb": 3.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2349,7 +2500,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2377,7 +2530,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2405,7 +2560,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2431,7 +2588,9 @@
      "size_mb": 33.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -2443,9 +2602,10 @@
      "size_mb": 46.6,
      "sha256": "2bbf3a2c00fa213c2ea929170d2f31915ea9f342bbd52e7661c554d4bfd1b5cd",
      "root": "Baldurs.Gate.3.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -2471,7 +2631,9 @@
      "size_mb": 2.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2497,7 +2659,9 @@
      "size_mb": 5.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -2511,7 +2675,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     },
     {
      "team": "elite",
@@ -2522,9 +2688,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -2550,7 +2717,9 @@
      "size_mb": 13.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -2564,7 +2733,12 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": [
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
+      "من خيارات الصوت فعّل «الترجمة» حتى تطلع ترجمة الحوار."
+     ]
     },
     {
      "team": "elite",
@@ -2575,9 +2749,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -2603,7 +2778,9 @@
      "size_mb": 8.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -2617,7 +2794,12 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": [
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
+      "من خيارات الصوت فعّل «الترجمة» حتى تطلع ترجمة الحوار."
+     ]
     },
     {
      "team": "elite",
@@ -2628,9 +2810,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -2672,7 +2855,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -2695,9 +2880,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -2709,9 +2898,10 @@
      "size_mb": 68.2,
      "sha256": "77bbbfb86fb3c8b00a88ecc2af19e4b24393945d0706045c83f4638cfbb5c59a",
      "root": "Beast.of.Reincarnation.-.Asmar.Arabic.Launcher.v2026.12.06.2",
-     "after_hint": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "l10hub",
@@ -2750,9 +2940,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -2778,7 +2972,9 @@
      "size_mb": 410.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -2789,9 +2985,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -2817,7 +3014,9 @@
      "size_mb": 2.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2846,7 +3045,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2875,7 +3076,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2904,7 +3107,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -2930,7 +3135,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -2941,9 +3148,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     },
     {
      "team": "asmar",
@@ -2957,7 +3165,8 @@
      "root": "Black.Myth.Wukong.-.Asmar.Arabic.Launcher.v2026.12.10.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     },
     {
      "team": "arablocn",
@@ -2991,9 +3200,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -3045,7 +3255,9 @@
      "size_mb": 15.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3071,7 +3283,9 @@
      "size_mb": 5.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3097,7 +3311,9 @@
      "size_mb": 15.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3123,7 +3339,9 @@
      "size_mb": 25.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3149,7 +3367,9 @@
      "size_mb": 8.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3172,9 +3392,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -3202,7 +3426,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3228,7 +3454,9 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3254,7 +3482,9 @@
      "size_mb": 46.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3277,9 +3507,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من إعدادات اللعبة اختر اللغة Italiano (الإيطالية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -3305,7 +3536,9 @@
      "size_mb": 2.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3331,7 +3564,9 @@
      "size_mb": 1.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3359,7 +3594,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3385,7 +3622,9 @@
      "size_mb": 1.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3411,7 +3650,9 @@
      "size_mb": 6.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3437,7 +3678,9 @@
      "size_mb": 2.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -3448,9 +3691,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من الإعدادات ← الواجهة، اختر Polski (البولندية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -3462,9 +3706,10 @@
      "size_mb": 94.2,
      "sha256": "1c92f9e778e2c74c17ee942c5f64b1359c006589e0ad84693ec7f0994d29cb03",
      "root": "CONTROL.Resonant.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "من لغة النصوص اختر Polish (البولندية): العربي يطلع بمكانها. لا تغيّر اللغة من ستيم.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -3490,7 +3735,9 @@
      "size_mb": 6.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3516,7 +3763,9 @@
      "size_mb": 1.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3542,7 +3791,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3565,9 +3816,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من Language اختر Polski (البولندية)، ويطلع اسمها «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -3590,9 +3842,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -3618,7 +3874,9 @@
      "size_mb": 2.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3644,7 +3902,9 @@
      "size_mb": 11.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3670,7 +3930,9 @@
      "size_mb": 1.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3693,9 +3955,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من إعدادات اللعبة اختر اللغة Tiếng Việt (الفيتنامية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -3721,7 +3984,9 @@
      "size_mb": 24.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -3732,9 +3997,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -3760,7 +4026,9 @@
      "size_mb": 15.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -3774,7 +4042,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -3802,7 +4072,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -3830,7 +4102,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -3856,7 +4130,9 @@
      "size_mb": 3.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3882,7 +4158,9 @@
      "size_mb": 29.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3908,7 +4186,9 @@
      "size_mb": 3.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3931,9 +4211,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -3959,7 +4243,9 @@
      "size_mb": 1.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3982,9 +4268,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4010,7 +4300,9 @@
      "size_mb": 3.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4036,7 +4328,9 @@
      "size_mb": 2.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4090,7 +4384,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4118,7 +4414,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4158,7 +4456,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4212,7 +4512,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -4238,7 +4540,9 @@
      "size_mb": 19.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -4249,9 +4553,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4274,9 +4579,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من الإعدادات ← اللغة، اختر «العربية» (مكان Norsk)."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4299,9 +4608,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -4313,9 +4623,10 @@
      "size_mb": 46.1,
      "sha256": "f23840c95cd8827d54201766e8f946ddfac7c3abb2a1ff641471ff03ee484d94",
      "root": "Digimon.Story.Time.Stranger.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4395,7 +4706,9 @@
      "size_mb": 2.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4421,7 +4734,9 @@
      "size_mb": 12.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -4461,7 +4776,9 @@
      "size_mb": 15.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4485,9 +4802,10 @@
      "size_mb": 53.1,
      "sha256": "9feae3b36ead91bbf8e97ebbe045530a1ffd081395e330807d7786cc01b16e92",
      "root": "Dispatch.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4510,9 +4828,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4554,7 +4876,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4596,7 +4920,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4624,7 +4950,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "المثبّت يضبط اللغة وحده. إذا غيّرتها، اختر «عربي» من الإعدادات ← اللغة."
     }
    ],
    "tier": 2
@@ -4650,7 +4978,9 @@
      "size_mb": 2.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4674,9 +5004,10 @@
      "size_mb": 59.6,
      "sha256": "2609625a479d0ac0eee5daa8da3eee5d7df63bde6aa308ef3b66400499ab297d",
      "root": "Dragon.Age.II.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4729,9 +5060,10 @@
      "size_mb": 38.1,
      "sha256": "117d31cf1f7e0af06d41c7874a87d93e55cf44e54a7698b72380173ee2529d02",
      "root": "DRAGON.QUEST.VII.Reimagined.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4783,9 +5115,10 @@
      "size_mb": 39.5,
      "sha256": "38907760df20522bc75f1154fc1e3178c376202adab7f95ad8a4971587b5c1fc",
      "root": "DragonSword.Awakening.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4810,9 +5143,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4835,9 +5169,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4863,7 +5198,9 @@
      "size_mb": 5.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4889,7 +5226,9 @@
      "size_mb": 1.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -4915,7 +5254,8 @@
      "root": "Dumpster.Gang.-.Asmar.Arabic.Launcher.v2026.12.11.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -4938,9 +5278,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من ستيم: زر يمين على اللعبة ← Properties ← Language، واختر 日本語 (اليابانية). العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -4980,7 +5324,9 @@
      "size_mb": 3.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5004,9 +5350,10 @@
      "size_mb": 38.6,
      "sha256": "95962a804a29448b2457f3c2e81d1c61c9768b265eb1f52adb0e4436e16903d5",
      "root": "Echoes.of.the.End.Enhanced.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "من الإعدادات ← اللغة، اختر Íslenska (الآيسلندية)، ويطلع اسمها «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -5032,7 +5379,9 @@
      "size_mb": 8.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5058,7 +5407,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5081,9 +5432,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -5111,7 +5466,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -5137,7 +5494,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5163,7 +5522,9 @@
      "size_mb": 6.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -5203,7 +5564,9 @@
      "size_mb": 10.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -5217,7 +5580,8 @@
      "root": "Fallout.76.-.Asmar.Arabic.Launcher.v2026.12.07.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -5243,7 +5607,9 @@
      "size_mb": 5.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5271,7 +5637,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5297,7 +5665,9 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5323,7 +5693,9 @@
      "size_mb": 1.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5349,7 +5721,9 @@
      "size_mb": 8.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5375,7 +5749,9 @@
      "size_mb": 3.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5400,9 +5776,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -5428,7 +5808,9 @@
      "size_mb": 2.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5454,7 +5836,9 @@
      "size_mb": 57.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5480,7 +5864,9 @@
      "size_mb": 23.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -5520,7 +5906,9 @@
      "size_mb": 15.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -5532,9 +5920,10 @@
      "size_mb": 342.2,
      "sha256": "49144cbb954adf66974ac85b1f5bebae061b5175afc4e72cac0f95129ba642d0",
      "root": "FINAL.FANTASY.VII.REMAKE.INTERGRADE.-.Asmar.Arabic.Launcher.v2026.12.03.2",
-     "after_hint": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "arablocn",
@@ -5546,6 +5935,22 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/final-fantasy-vii-remake-intergrade/",
+     "download": "https://etrdream.com/game/final-fantasy-vii-remake-intergrade/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/zzzArabic_etrdream_P.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 12.6,
+     "sha256": null,
+     "into": "End/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -5571,9 +5976,10 @@
      "size_mb": 183.5,
      "sha256": "54ab13fd6e413b077f9ebb9c8046c4b2c1378896791ef30765607f461fd91d0a",
      "root": "FINAL.FANTASY.XV.WINDOWS.EDITION.-.Asmar.Arabic.Launcher.v2026.12.18.1",
-     "after_hint": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "arablocn",
@@ -5607,9 +6013,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من إعدادات اللعبة اختر اللغة Thai (التايلندية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -5635,7 +6045,9 @@
      "size_mb": 11.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -5649,7 +6061,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -5675,7 +6089,9 @@
      "size_mb": 7.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5701,7 +6117,9 @@
      "size_mb": 5.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5727,7 +6145,9 @@
      "size_mb": 3.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5751,9 +6171,10 @@
      "size_mb": 43.4,
      "sha256": "39e8949bebeed6849cbc21ff408780ecb8b6b935017b5e0b94f04413fec9a712",
      "root": "Gothic.1.Remake.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "اللغة تنضبط وحدها على Spanish (الإسبانية)، وهي خانة العربية. إذا غيّرتها، رجّعها إلى الإسبانية.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "l10hub",
@@ -5792,9 +6213,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -5818,9 +6243,10 @@
      "size_mb": 53.8,
      "sha256": "214cf141b7fcf3935ba49109ba31d540548b9f4806e43850633ba761f1cc0f69",
      "root": "Granblue.Fantasy.Relink.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -5846,7 +6272,9 @@
      "size_mb": 3.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -5857,9 +6285,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -5885,7 +6314,9 @@
      "size_mb": 8.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -5927,7 +6358,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5956,7 +6389,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -5982,7 +6417,9 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6008,7 +6445,9 @@
      "size_mb": 1.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6036,7 +6475,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "المثبّت يضبط اللغة وحده. إذا غيّرتها، اختر «العربية» من الإعدادات."
     }
    ],
    "tier": 2
@@ -6088,7 +6529,9 @@
      "size_mb": 1.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6114,7 +6557,9 @@
      "size_mb": 2.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6140,7 +6585,9 @@
      "size_mb": 4.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6163,9 +6610,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "من ستيم: زر يمين على اللعبة ← Properties ← Language، وخلّيها English.",
+      "من داخل اللعبة: الخيارات ← اللغة، اختر «العربية» للنصوص والترجمة."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6217,7 +6668,9 @@
      "size_mb": 36.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6240,9 +6693,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6268,7 +6722,9 @@
      "size_mb": 7.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6291,9 +6747,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -6305,9 +6762,10 @@
      "size_mb": 745.4,
      "sha256": "cd7d57d01e8b6f408b3a4c5018bb19aea25d303cb72e90fd9dcd6cdca32f2dd2",
      "root": "Hela.-.Asmar.Arabic.Launcher.v2026.12.14.1",
-     "after_hint": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6330,9 +6788,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6358,7 +6817,9 @@
      "size_mb": 69.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6384,7 +6845,9 @@
      "size_mb": 4.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -6395,9 +6858,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "arablocn",
@@ -6431,9 +6895,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6456,9 +6924,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من إعدادات اللعبة اختر اللغة Tiếng Việt (الفيتنامية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6484,7 +6953,9 @@
      "size_mb": 11.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "arablocn",
@@ -6554,7 +7025,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -6580,7 +7053,9 @@
      "size_mb": 54.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6603,9 +7078,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6631,7 +7110,9 @@
      "size_mb": 4.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6657,7 +7138,9 @@
      "size_mb": 6.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6683,7 +7166,9 @@
      "size_mb": 3.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6734,9 +7219,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6760,9 +7246,10 @@
      "size_mb": 142.8,
      "sha256": "b7088961fbbc2643af4ffec823104061025071a57c1425ac252d639f5e9130e2",
      "root": "inZOI.-.Asmar.Arabic.Launcher.v2026.12.21.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "ta3reebat",
@@ -6776,7 +7263,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6802,7 +7291,9 @@
      "size_mb": 1.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -6816,7 +7307,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     },
     {
      "team": "asmar",
@@ -6830,7 +7323,8 @@
      "root": "It.Takes.Two.-.Asmar.Arabic.Launcher.v2026.11.22.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -6856,7 +7350,9 @@
      "size_mb": 9.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6882,7 +7378,9 @@
      "size_mb": 5.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6908,7 +7406,9 @@
      "size_mb": 4.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -6931,9 +7431,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6956,9 +7457,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -6984,7 +7489,9 @@
      "size_mb": 27.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -6995,9 +7502,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -7009,9 +7520,10 @@
      "size_mb": 88.6,
      "sha256": "4d0892db924ec5e718e63d38fb11f2a1f36560e75d79dc38a3fd7188589eb4f6",
      "root": "Kingdom.Come.Deliverance.-.Asmar.Arabic.Launcher.v2026.12.13.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -7037,7 +7549,9 @@
      "size_mb": 16.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -7048,9 +7562,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -7064,7 +7582,8 @@
      "root": "Kingdom.Come.Deliverance.II.-.Asmar.Arabic.Launcher.v2026.11.22.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -7087,9 +7606,14 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من الإعدادات ← Mods فعّل «Elite Arabic» واضغط Apply Changes.",
+      "بعدها من Text Language اختر «العربية»."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -7141,7 +7665,9 @@
      "size_mb": 57.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7167,7 +7693,9 @@
      "size_mb": 2.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -7178,9 +7706,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "arablocn",
@@ -7219,7 +7748,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7243,9 +7774,10 @@
      "size_mb": 38.8,
      "sha256": "dd5dec838a59855aaf74d34e1a0052abbbb9cff195b123f330595d7b257cc1d4",
      "root": "Life.is.Strange.Reunion.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -7271,7 +7803,9 @@
      "size_mb": 227.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7299,7 +7833,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7325,7 +7861,9 @@
      "size_mb": 10.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7351,7 +7889,9 @@
      "size_mb": 190.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7377,7 +7917,9 @@
      "size_mb": 2.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7403,7 +7945,9 @@
      "size_mb": 52.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7426,9 +7970,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -7454,7 +8002,9 @@
      "size_mb": 57.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7477,9 +8027,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -7507,7 +8061,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -7533,7 +8089,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7559,7 +8117,9 @@
      "size_mb": 4.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7585,7 +8145,9 @@
      "size_mb": 8.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7611,7 +8173,9 @@
      "size_mb": 3.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -7622,9 +8186,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -7675,7 +8240,9 @@
      "size_mb": 5.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7701,7 +8268,9 @@
      "size_mb": 7.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7727,7 +8296,9 @@
      "size_mb": 5.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7781,7 +8352,9 @@
      "size_mb": 164.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -7821,7 +8394,9 @@
      "size_mb": 2.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7844,9 +8419,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -7872,7 +8451,9 @@
      "size_mb": 3.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7898,7 +8479,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7924,7 +8507,9 @@
      "size_mb": 2.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7950,7 +8535,9 @@
      "size_mb": 8.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -7976,7 +8563,9 @@
      "size_mb": 5.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -7987,9 +8576,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8015,7 +8605,9 @@
      "size_mb": 2.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8041,7 +8633,9 @@
      "size_mb": null,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -8064,9 +8658,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8118,7 +8713,9 @@
      "size_mb": 0.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8144,7 +8741,9 @@
      "size_mb": 3.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -8184,7 +8783,9 @@
      "size_mb": 2.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -8260,9 +8861,10 @@
      "size_mb": 106.3,
      "sha256": "4ded795e9a270ea10594994045e396a5eec09356f389b1b19e4e05645b9f1c3b",
      "root": "MY.HERO.ACADEMIA.Alls.Justice.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8288,7 +8890,9 @@
      "size_mb": 4.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8314,7 +8918,9 @@
      "size_mb": 1.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8340,9 +8946,10 @@
      "size_mb": 840.2,
      "sha256": "64a52a6827537fed8bc5c4140f5474e80ea056e14f4995dea5ef34162e6f23a5",
      "root": "Ni.no.Kuni.Wrath.of.the.White.Witch.Remastered.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8368,9 +8975,10 @@
      "size_mb": 201.2,
      "sha256": "facf26a1a7127d6466eac7a1447cee7625917eea6820fdac2358e12780d15af0",
      "root": "Ni.no.Kuni.II.Revenant.Kingdom.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8396,7 +9004,9 @@
      "size_mb": 7.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "arablocn",
@@ -8433,7 +9043,9 @@
      "size_mb": 49.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -8444,9 +9056,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "arablocn",
@@ -8480,9 +9096,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8510,7 +9130,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8536,7 +9158,9 @@
      "size_mb": 18.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8562,7 +9186,9 @@
      "size_mb": 7.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -8573,9 +9199,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8601,7 +9228,9 @@
      "size_mb": 70.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8653,7 +9282,9 @@
      "size_mb": 32.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8679,7 +9310,9 @@
      "size_mb": 35.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8703,9 +9336,10 @@
      "size_mb": 189.3,
      "sha256": "38ee9fab6ba4c90cb542659986891c9b5f39f099ff3222bc7738aeeecf2973de",
      "root": "ONE.PIECE.PIRATE.WARRIORS.4.-.Asmar.Arabic.Launcher.v2026.12.18.1",
-     "after_hint": null,
+     "after_hint": "أول تشغيل ممكن ياخذ دقيقة أو دقيقتين، انتظره. العربي يطلع وحده.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8731,7 +9365,9 @@
      "size_mb": 8.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8757,7 +9393,9 @@
      "size_mb": 3.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8780,9 +9418,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8808,7 +9447,9 @@
      "size_mb": 1.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -8819,9 +9460,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8847,7 +9489,9 @@
      "size_mb": 2.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -8858,9 +9502,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -8886,7 +9531,9 @@
      "size_mb": 2.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8912,7 +9559,9 @@
      "size_mb": 4.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8938,7 +9587,9 @@
      "size_mb": 11.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -8964,7 +9615,9 @@
      "size_mb": 3.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -8975,9 +9628,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9002,9 +9659,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9027,9 +9688,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9052,9 +9717,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9080,7 +9749,9 @@
      "size_mb": 7.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9134,7 +9805,8 @@
      "root": "Pathfinder.Wrath.of.the.Righteous.-.Asmar.Arabic.Launcher.v2026.11.22.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -9160,7 +9832,9 @@
      "size_mb": 13.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9186,7 +9860,9 @@
      "size_mb": 16.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -9224,9 +9900,10 @@
      "size_mb": 1388.1,
      "sha256": "3e4a6e59da3aeac43033f8a87bbf8d0bf92a53ae780beb1edc6f06d260b4bc76",
      "root": "Persona.4.Golden.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9252,7 +9929,9 @@
      "size_mb": 50.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -9264,9 +9943,10 @@
      "size_mb": 544.9,
      "sha256": "5e8158ac1be31bce39e4da1bb2e5c643b0931d959151e50ec31f0c1bdf23216b",
      "root": "Persona.5.Royal.-.Asmar.Arabic.Launcher.v2026.12.16.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9292,7 +9972,9 @@
      "size_mb": 4.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9318,7 +10000,9 @@
      "size_mb": 3.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9344,7 +10028,9 @@
      "size_mb": 1.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9370,7 +10056,9 @@
      "size_mb": 1.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9398,7 +10086,12 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": [
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
+      "من القائمة الرئيسية اضغط Mods وتأكد إن مود التعريب مفعّل."
+     ]
     }
    ],
    "tier": 2
@@ -9424,7 +10117,9 @@
      "size_mb": 90.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9450,7 +10145,9 @@
      "size_mb": 6.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9476,7 +10173,9 @@
      "size_mb": 5.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -9487,9 +10186,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9515,7 +10215,9 @@
      "size_mb": 2.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "arabpatch",
@@ -9556,7 +10258,9 @@
      "size_mb": 2.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -9567,9 +10271,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -9594,9 +10299,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -9622,7 +10328,9 @@
      "size_mb": 6.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9648,7 +10356,9 @@
      "size_mb": 8.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9674,7 +10384,9 @@
      "size_mb": 33.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9700,7 +10412,9 @@
      "size_mb": 10.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -9711,9 +10425,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9736,9 +10451,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9767,7 +10483,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9793,7 +10511,9 @@
      "size_mb": 27.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9819,7 +10539,9 @@
      "size_mb": 894.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9845,7 +10567,9 @@
      "size_mb": 14.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9871,7 +10595,9 @@
      "size_mb": 2.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9897,7 +10623,9 @@
      "size_mb": 19.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9920,9 +10648,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9948,7 +10680,9 @@
      "size_mb": 2.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -9971,9 +10705,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9996,9 +10734,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -10024,7 +10763,9 @@
      "size_mb": 2.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10050,7 +10791,9 @@
      "size_mb": 3.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10076,7 +10819,9 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10100,9 +10845,10 @@
      "size_mb": 93.0,
      "sha256": "c5796114ec2b65112e852ecfd99621cdc54d897e7c7bab4c7e98a07fd50bd410",
      "root": "Saints.Row.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -10130,7 +10876,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10156,7 +10904,9 @@
      "size_mb": 1.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10182,7 +10932,9 @@
      "size_mb": 7.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10208,7 +10960,9 @@
      "size_mb": 57.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10234,7 +10988,9 @@
      "size_mb": 1.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10259,9 +11015,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "ta3reebat",
@@ -10275,7 +11032,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "arablocn",
@@ -10340,7 +11099,9 @@
      "size_mb": 1.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -10366,7 +11127,9 @@
      "size_mb": 1.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من الإعدادات اختر لغة النص «العربية» (مكان الإنجليزية)."
     },
     {
      "team": "keys25",
@@ -10380,7 +11143,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من الإعدادات ← اللغات ← لغة النصوص، اختر «العربية» (مكان الروسية)."
     },
     {
      "team": "arabpatch",
@@ -10423,7 +11188,9 @@
      "size_mb": 1.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10449,7 +11216,9 @@
      "size_mb": 3.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10475,7 +11244,9 @@
      "size_mb": 3.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10501,7 +11272,9 @@
      "size_mb": 7.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -10512,9 +11285,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "من إعدادات اللعبة اختر اللغة Français (الفرنسية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -10540,7 +11317,9 @@
      "size_mb": 5.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -10551,9 +11330,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -10579,7 +11359,9 @@
      "size_mb": 12.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -10604,9 +11386,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "من قائمة Text Language اختر «العربية» (مكان Italiano).",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -10620,7 +11403,8 @@
      "root": "SILENT.HILL.Townfall.-.Asmar.Arabic.Launcher.v2026.12.20.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     },
     {
      "team": "arablocn",
@@ -10632,6 +11416,22 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/silent-hill-townfall/",
+     "download": "https://etrdream.com/game/silent-hill-townfall/",
+     "button": "https://file.garden/aoE1gRoByzwjLAHk/SHT_ETRD.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 5.7,
+     "sha256": null,
+     "into": "Townfall/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -10659,7 +11459,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10685,7 +11487,9 @@
      "size_mb": 1.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10711,7 +11515,9 @@
      "size_mb": 2.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10737,7 +11543,9 @@
      "size_mb": 1.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10763,7 +11571,9 @@
      "size_mb": 1.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10789,7 +11599,9 @@
      "size_mb": 1.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10815,7 +11627,9 @@
      "size_mb": 4.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10841,7 +11655,9 @@
      "size_mb": 4.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10867,7 +11683,9 @@
      "size_mb": 5.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -10893,7 +11711,9 @@
      "size_mb": 4.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -10932,7 +11752,8 @@
      "root": "SOULCALIBUR.VI.-.Asmar.Arabic.Launcher.v2026.11.22.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -10958,7 +11779,9 @@
      "size_mb": 1.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -10983,9 +11806,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -11027,7 +11854,8 @@
      "root": "STAR.WARS.Jedi.Survivor.-.Asmar.Arabic.Launcher.v2026.11.30.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -11053,7 +11881,9 @@
      "size_mb": 8.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11079,7 +11909,9 @@
      "size_mb": 15.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11105,7 +11937,9 @@
      "size_mb": 8.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11131,7 +11965,9 @@
      "size_mb": 16.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -11142,9 +11978,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -11170,7 +12010,9 @@
      "size_mb": 6.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11223,7 +12065,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -11249,7 +12093,9 @@
      "size_mb": 2.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11277,7 +12123,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "المثبّت يضبط اللغة وحده. إذا غيّرتها، اختر Українська (الأوكرانية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -11301,9 +12149,10 @@
      "size_mb": 59.7,
      "sha256": "6f676f57a3ac698165eace5462273dd86171ff3a67ca8f8cab841a0b48b924a8",
      "root": "Stupid.Never.Dies.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -11329,7 +12178,9 @@
      "size_mb": 3.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11355,7 +12206,9 @@
      "size_mb": 15.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11381,7 +12234,9 @@
      "size_mb": 2.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -11423,7 +12278,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -11449,7 +12306,9 @@
      "size_mb": 1.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11472,9 +12331,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -11500,7 +12360,9 @@
      "size_mb": 1.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
     }
    ],
    "tier": 2
@@ -11526,7 +12388,9 @@
      "size_mb": 3.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11552,7 +12416,9 @@
      "size_mb": 4.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -11563,9 +12429,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -11579,7 +12449,8 @@
      "root": "The.Blood.of.Dawnwalker.-.Asmar.Arabic.Launcher.v2026.11.23.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     },
     {
      "team": "arablocn",
@@ -11613,9 +12484,12 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -11641,7 +12515,9 @@
      "size_mb": 5.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11667,7 +12543,9 @@
      "size_mb": 6.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -11679,9 +12557,10 @@
      "size_mb": 43.9,
      "sha256": "2fd8b711477bb0f512f13f52e78eed8fb79477c1b42d8540e24415bce7a3ec9b",
      "root": "Skyrim.Special.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -11707,7 +12586,9 @@
      "size_mb": 44.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -11747,7 +12628,9 @@
      "size_mb": 4.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -11758,9 +12641,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -11797,9 +12681,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -11825,7 +12713,9 @@
      "size_mb": 2.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "elite",
@@ -11836,9 +12726,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -11850,9 +12741,10 @@
      "size_mb": 65.0,
      "sha256": "14ea3e0b6e111a1c8393c229b133ce07c5011d60446363b96eb6970d01282916",
      "root": "The.Last.of.Us.Part.I.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -11877,9 +12769,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "asmar",
@@ -11893,7 +12786,8 @@
      "root": "The.Last.of.Us.Part.II.Remastered.-.Asmar.Arabic.Launcher.v2026.11.28.2",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     },
     {
      "team": "ta3reebat",
@@ -11907,7 +12801,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -11933,7 +12829,8 @@
      "root": "The.Legend.of.Heroes.Trails.from.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -11985,7 +12882,9 @@
      "size_mb": 180.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12065,7 +12964,9 @@
      "size_mb": 13.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12091,7 +12992,9 @@
      "size_mb": 6.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12117,7 +13020,9 @@
      "size_mb": 11.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12143,7 +13048,9 @@
      "size_mb": 8.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12169,7 +13076,9 @@
      "size_mb": 4.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12193,9 +13102,10 @@
      "size_mb": 742.6,
      "sha256": "466e603b0cd143938b1d1452fc0e6d6cbf21160fae742a2d4cb7497b130e20df",
      "root": "Thronebreaker.The.Witcher.Tales.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "من إعدادات اللعبة اختر لغة النص Russian (الروسية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -12221,7 +13131,8 @@
      "root": "Total.Conflict.Resistance.-.Asmar.Arabic.Launcher.v2026.11.22.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -12247,7 +13158,9 @@
      "size_mb": 25.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12273,7 +13186,9 @@
      "size_mb": 8.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "arabpatch",
@@ -12314,7 +13229,9 @@
      "size_mb": 20.1,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12340,7 +13257,9 @@
      "size_mb": 1.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12366,7 +13285,9 @@
      "size_mb": 10.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -12406,7 +13327,9 @@
      "size_mb": 10.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -12446,7 +13369,9 @@
      "size_mb": 12.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12472,7 +13397,9 @@
      "size_mb": 8.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12498,7 +13425,9 @@
      "size_mb": 4.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "ta3reebat",
@@ -12510,7 +13439,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12536,7 +13467,9 @@
      "size_mb": 68.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12559,9 +13492,13 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": [
+      "قبل ما تشغّل اللعبة، حوّل لغة الكيبورد بويندوز إلى English.",
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+     ],
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -12587,7 +13524,9 @@
      "size_mb": 1.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12613,7 +13552,9 @@
      "size_mb": 4.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12639,7 +13580,9 @@
      "size_mb": 4.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12719,7 +13662,9 @@
      "size_mb": 8.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -12733,7 +13678,8 @@
      "root": "Warhammer.40.000.Dawn.of.War.IV.-.Asmar.Arabic.Launcher.v2026.12.12.1",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -12785,7 +13731,9 @@
      "size_mb": 3.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12865,7 +13813,9 @@
      "size_mb": 4.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -12891,7 +13841,8 @@
      "root": "We.Happy.Few.-.Asmar.Arabic.Launcher.v2026.12.10.3",
      "after_hint": null,
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none"
     }
    ],
    "tier": 2
@@ -12929,7 +13880,9 @@
      "size_mb": 1.8,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "keys25",
@@ -12943,7 +13896,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من الإعدادات اختر اللغة «العربية» (مكان الصينية المبسطة)."
     }
    ],
    "tier": 2
@@ -12969,7 +13924,9 @@
      "size_mb": 72.4,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13047,7 +14004,9 @@
      "size_mb": 6.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13073,7 +14032,9 @@
      "size_mb": 113.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13099,7 +14060,9 @@
      "size_mb": 120.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13125,7 +14088,9 @@
      "size_mb": 4.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13177,7 +14142,9 @@
      "size_mb": 2.3,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13205,7 +14172,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13231,7 +14200,9 @@
      "size_mb": 11.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -13271,7 +14242,9 @@
      "size_mb": 7.6,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -13283,9 +14256,10 @@
      "size_mb": 64.2,
      "sha256": "2166ad14350a94daa79bead43cabd0f9d44d0c0e58353666563c1cc471a034b8",
      "root": "Yakuza.3.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -13311,7 +14285,9 @@
      "size_mb": 34.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -13323,9 +14299,10 @@
      "size_mb": 53.3,
      "sha256": "ac5dc5937c3fc3f392100e23882f8333fcd5a0eb58318c45e6bd3b65ab74ed07",
      "root": "Yakuza.4.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -13351,7 +14328,9 @@
      "size_mb": 28.9,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -13363,9 +14342,10 @@
      "size_mb": 119.2,
      "sha256": "364982ac663b94fd171f491b729de2a1d666b125c93ccc70206df5c386b6ad76",
      "root": "Yakuza.5.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.3",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -13391,7 +14371,9 @@
      "size_mb": 61.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -13403,9 +14385,10 @@
      "size_mb": 993.9,
      "sha256": "f444814a585d48e770b60eed116438b742b6c720f79f3332c3efdb924087fb28",
      "root": "Yakuza.6.The.Song.of.Life.-.Asmar.Arabic.Launcher.v2026.11.22.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -13431,7 +14414,9 @@
      "size_mb": 7.7,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13457,7 +14442,9 @@
      "size_mb": 209.0,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     },
     {
      "team": "asmar",
@@ -13469,9 +14456,10 @@
      "size_mb": 62.2,
      "sha256": "5c94af49dd470b90b0931d9c92b7597ee1195a0a3971bb718643166c7d951910",
      "root": "Yakuza.Kiwami.2.-.Asmar.Arabic.Launcher.v2026.11.23.1",
-     "after_hint": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -13497,7 +14485,9 @@
      "size_mb": 175.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13523,7 +14513,9 @@
      "size_mb": 28.2,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13549,7 +14541,9 @@
      "size_mb": 84.5,
      "sha256": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13577,7 +14571,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -13605,7 +14601,12 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": [
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
+      "من خيارات الصوت فعّل «الترجمة» حتى تطلع ترجمة الحوار."
+     ]
     },
     {
      "team": "elite",
@@ -13616,9 +14617,10 @@
      "version": null,
      "size_mb": 0.0,
      "sha256": null,
-     "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null
     },
     {
      "team": "ta3reebat",
@@ -13632,7 +14634,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -13660,7 +14664,9 @@
      "root": null,
      "new_folders": null,
      "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من ستيم: زر يمين على اللعبة ← Properties ← Language، واختر English. العربي يطلع بمكانها."
     }
    ],
    "tier": 2
@@ -13741,7 +14747,9 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "after_kind": null,
+     "after_hint": "من الإعدادات اختر لغة النصوص Polish (البولندية): العربي يطلع بمكانها."
     }
    ],
    "tier": 3
@@ -14913,6 +15921,306 @@
     }
    ],
    "tier": 4
+  },
+  {
+   "id": "clair-obscur-expedition-33",
+   "name": "Clair Obscur: Expedition 33",
+   "aliases": [
+    "Clair Obscur: Expedition 33"
+   ],
+   "steam_appid": 1903340,
+   "folder_names": [
+    "Clair Obscur: Expedition 33"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/clair-obscur-expedition-33/",
+     "download": "https://etrdream.com/game/clair-obscur-expedition-33/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Expedition_33_ETRD_v2.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 9.2,
+     "sha256": null,
+     "into": "Sandfall/Content/Paks",
+     "new_folders": [],
+     "after_hint": "من إعدادات اللعبة غيّر اللغة إلى العربية.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "code-vein-ii",
+   "name": "CODE VEIN II",
+   "aliases": [
+    "CODE VEIN II"
+   ],
+   "steam_appid": 2362060,
+   "folder_names": [
+    "CODE VEIN II"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/code-vein-ii/",
+     "download": "https://etrdream.com/game/code-vein-ii/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/CVII_AR@etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 2.4,
+     "sha256": null,
+     "into": "CodeVein2/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "crymachina",
+   "name": "CRYMACHINA",
+   "aliases": [
+    "CRYMACHINA"
+   ],
+   "steam_appid": 2258500,
+   "folder_names": [
+    "CRYMACHINA"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/crymachina/",
+     "download": "https://etrdream.com/game/crymachina/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/CRYMACHINA_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 1.5,
+     "sha256": null,
+     "into": "machina/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "dolls-nest",
+   "name": "Dolls Nest",
+   "aliases": [
+    "Dolls Nest"
+   ],
+   "steam_appid": 1839430,
+   "folder_names": [
+    "Dolls Nest"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/dolls-nest/",
+     "download": "https://etrdream.com/game/dolls-nest/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/DollsNest_etrdream_AR.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 1.4,
+     "sha256": null,
+     "into": "DollsNest/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "fez",
+   "name": "FEZ",
+   "aliases": [
+    "FEZ"
+   ],
+   "steam_appid": 224760,
+   "folder_names": [
+    "FEZ"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/fez/",
+     "download": "https://etrdream.com/game/fez/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/FEZ_AR.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 13.1,
+     "sha256": null,
+     "into": "Content",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "motorslice",
+   "name": "MOTORSLICE",
+   "aliases": [
+    "MOTORSLICE"
+   ],
+   "steam_appid": 2830030,
+   "folder_names": [
+    "MOTORSLICE"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/motorslice/",
+     "download": "https://etrdream.com/game/motorslice/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/MOTORSLICE_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.1,
+     "sha256": null,
+     "into": "MotorSlice/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "soulstice",
+   "name": "Soulstice",
+   "aliases": [
+    "Soulstice"
+   ],
+   "steam_appid": 1602080,
+   "folder_names": [
+    "Soulstice"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/soulstice/",
+     "download": "https://etrdream.com/game/soulstice/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Soulstice_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 3.7,
+     "sha256": null,
+     "into": "Soulstice/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "stellar-blade",
+   "name": "Stellar Blade",
+   "aliases": [
+    "Stellar Blade"
+   ],
+   "steam_appid": 3489700,
+   "folder_names": [
+    "Stellar Blade"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/stellar-blade/",
+     "download": "https://etrdream.com/game/stellar-blade/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/SB_AR_ETRD.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 2.1,
+     "sha256": null,
+     "into": "SB/Content/Paks",
+     "new_folders": [],
+     "after_hint": "من إعدادات اللعبة غيّر اللغة إلى العربية.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "the-first-berserker-khazan",
+   "name": "The First Berserker: Khazan",
+   "aliases": [
+    "The First Berserker: Khazan"
+   ],
+   "steam_appid": 2680010,
+   "folder_names": [
+    "The First Berserker: Khazan"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/the-first-berserker-khazan/",
+     "download": "https://etrdream.com/game/the-first-berserker-khazan/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/etrdream_Khazan.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 3.5,
+     "sha256": null,
+     "into": "BBQ/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "ultra-age",
+   "name": "Ultra Age",
+   "aliases": [
+    "Ultra Age"
+   ],
+   "steam_appid": 1683100,
+   "folder_names": [
+    "Ultra Age"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/ultra-age/",
+     "download": "https://etrdream.com/game/ultra-age/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/UltraAge_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 18.0,
+     "sha256": null,
+     "into": "PU/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
   }
  ],
  "allow_installers": false,

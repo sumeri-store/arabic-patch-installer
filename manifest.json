@@ -1,11 +1,11 @@
 {
- "version": "2.18",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.18/ArabicPatchInstaller.exe",
- "exe_sha256": "40c9cbb157504ed3e85c36d06ef1383eba08bba7a6c2cc2ab42ce10ff7b59c9a",
- "exe_size": 18238142,
- "notes": "البرنامج يلگي ألعاب Game Pass على الكمبيوتر وحده.",
- "catalog_sha256": "daa65075de9778ad3f78130c2f6b187bfdcf1748be24f2374f5a681c6755c16a",
- "catalog_path": "catalogs/daa65075de9778ad.json",
- "games": 486,
- "published": "2026-12-22T21:38:22"
+ "version": "2.19",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.19/ArabicPatchInstaller.exe",
+ "exe_sha256": "a4856079e2f0a7420cb5cfe6cdbe81ae567c7d885c0a6ced86751c55692b2ef7",
+ "exe_size": 18371964,
+ "notes": "حل خطأ التحميل E05، وخطوات واضحة بعد التثبيت، وألعاب جديدة.",
+ "catalog_sha256": "04c72e209a7537dd84f554b4f9f7848b68fa89d9e714db510c5b7aa75cc3e309",
+ "catalog_path": "catalogs/04c72e209a7537dd.json",
+ "games": 496,
+ "published": "2026-12-23T12:07:33"
 }
