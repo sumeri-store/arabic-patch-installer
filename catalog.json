@@ -64,6 +64,36 @@
    "site": "https://arabpatch.com/",
    "support": "https://creators.sa/arabpatch",
    "independent": true
+  },
+  "enma": {
+   "name": "إنْما Enma World",
+   "site": "https://enmaworld.com/",
+   "support": "https://ko-fi.com/kindiboy",
+   "independent": true
+  },
+  "iosamai": {
+   "name": "iOsamai",
+   "site": "https://iosamai.com/",
+   "support": "https://iosamai.com/contact/",
+   "independent": true
+  },
+  "shyizer": {
+   "name": "شيزر",
+   "site": "https://smh.sa/",
+   "support": "https://smh.sa/#support",
+   "independent": true
+  },
+  "argus": {
+   "name": "ArgusArGames",
+   "site": "https://argusargames.com/",
+   "support": "https://t.me/ar4us",
+   "independent": true
+  },
+  "afaq": {
+   "name": "آفاق التعريب",
+   "site": "https://www.arhorizons.com/",
+   "support": "https://x.com/ArabizaHorizons",
+   "independent": true
   }
  },
  "games": [
@@ -216,6 +246,39 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/castlevania-belmont-s-curse/",
+     "download": "https://argusargames.com/ar/games/castlevania-belmont-s-curse/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/castlevania-belmonts-curse/",
+     "download": "https://www.nexusmods.com/castlevaniabelmontscurse/mods/14",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة (أول تشغيل يستغرق دقيقة أو دقيقتين ويحتاج اتصالًا بالإنترنت مرة واحدة، وقد لا تظهر نافذة اللعبة خلالها فلا توقفها من Steam)، ومن الإعدادات ← اللغة اختر «العربية».",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/castlevaniabelmontscurse/mods/14?tab=files"
     }
    ],
    "tier": 1
@@ -1177,6 +1240,21 @@
      "after_kind": null
     },
     {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/phantom-blade-zero/",
+     "download": "https://github.com/faisalkindi/PhantomBladeZero-Arabic/releases/download/v1.0.7/PhantomBladeZero-Arabic-v1.0.7.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.0.7",
+     "size_mb": 69.3,
+     "sha256": "874351a2b48a690a4b75c2fe8835f506fc47d63409aec2f3f05420166cd2b7b5",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة، ومن الإعدادات ← اللغة اختر «العربية».",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
      "team": "arabpatch",
      "page": "https://arabpatch.com/games/phantom-blade-zero/",
      "download": "https://arabpatch.com/download/phantom-blade-zero-v3.1.0#/phantom-blade-zero-v3.1.0.zip",
@@ -1201,6 +1279,22 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/pbz",
+     "download": "https://smh.sa/pbz",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 1
@@ -1356,6 +1450,22 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/silver-pines/",
+     "download": "https://argusargames.com/ar/games/silver-pines/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 1
@@ -1424,6 +1534,22 @@
      "silent_args": null,
      "after_kind": null,
      "after_hint": "إذا ما تحوّلت للعربي وحدها: من الإعدادات اختر اللغة «العربية»."
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/the-drifter/",
+     "download": "https://argusargames.com/ar/games/the-drifter/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 1
@@ -1740,6 +1866,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/7dtd",
+     "download": "https://smh.sa/7dtd",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2,
@@ -1966,6 +2108,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/aoe2",
+     "download": "https://smh.sa/aoe2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -2450,6 +2608,22 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/bg3",
+     "download": "https://smh.sa/bg3",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -2924,6 +3098,23 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/bigambitions",
+     "download": "https://smh.sa/bigambitions",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
     }
    ],
    "tier": 2
@@ -2986,6 +3177,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/bioshock-infinite/",
+     "download": "https://argusargames.com/ar/games/bioshock-infinite/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -3165,6 +3372,21 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/borderlands-2/",
+     "download": "https://github.com/OSAMAxALHARBI/Borderlands2-Arabic/releases/download/v1.1/Borderlands2-Arabic-1.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.1",
+     "size_mb": 16.3,
+     "sha256": "e924e5133cef3bd7e7077fb90d29176b472a416bd398692294e9508561ab5467",
+     "root": "BL2-Arabic",
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -3249,6 +3471,21 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/borderlands-goty-enhanced/",
+     "download": "https://github.com/OSAMAxALHARBI/BorderlandsGOTY-Arabic/releases/download/v1.0/BorderlandsGOTY-Arabic-1.0.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.0",
+     "size_mb": 759.4,
+     "sha256": "3ce6f14fc4d57edd7b8a826fcb13f6655b699f619d643390963c9ba2182d114b",
+     "root": "BorderlandsGOTY-Arabic",
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -3672,6 +3909,23 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/control-resonant/",
+     "download": "https://www.nexusmods.com/controlresonant/mods/159",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة: الخيارات ← الواجهة ← لغة النصوص ← «العربية».",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/controlresonant/mods/159?tab=files"
     }
    ],
    "tier": 2
@@ -3728,6 +3982,23 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/core-keeper/",
+     "download": "https://www.nexusmods.com/corekeeper/mods/6",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "من إعدادات اللعبة اختار اللغة التايلاندية (ไทย)، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/corekeeper/mods/6?tab=files"
     }
    ],
    "tier": 2
@@ -3867,6 +4138,23 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/ck3",
+     "download": "https://smh.sa/ck3",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
     }
    ],
    "tier": 2
@@ -4756,6 +5044,23 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/digimon-story-time-stranger/",
+     "download": "https://www.nexusmods.com/digimonstorytimestranger/mods/172",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة: الخيارات ← لغة اللعبة ← «العربية».",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/digimonstorytimestranger/mods/172?tab=files"
     }
    ],
    "tier": 2
@@ -4935,6 +5240,21 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/dispatch/",
+     "download": "https://github.com/faisalkindi/Dispatch-Arabic/releases/download/v1.1.1/Dispatch-Arabic-v1.1.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.1.1",
+     "size_mb": 59.8,
+     "sha256": "7a9c7bd82b0e376cf371c6a9862ed0564366cd1d6051f5fe89e009870839a85c",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة فتظهر بالعربية. إن بقيت بلغة أخرى فاجعل «اللغة» في الإعدادات على «System».",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -5386,6 +5706,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/dreadmoor/",
+     "download": "https://argusargames.com/ar/games/dreadmoor/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -5625,6 +5961,39 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/enshrouded",
+     "download": "https://smh.sa/enshrouded",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/enshrouded/",
+     "download": "https://www.nexusmods.com/enshrouded/mods/156",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/enshrouded/mods/156?tab=files"
     }
    ],
    "tier": 2
@@ -6096,6 +6465,21 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/final-fantasy-resonance/",
+     "download": "https://github.com/faisalkindi/FFResonance-Arabic/releases/download/v1.0.10/FFResonance-Arabic-v1.0.10.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": "v1.0.10",
+     "size_mb": 75.1,
+     "sha256": "2d86b1f2d9c9358649e7fc50e39e24c165cd576b2f56381c829593ce3cc1d595",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة، ومن الإعدادات ← اللغة اختر «العربية».",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2,
@@ -6155,6 +6539,23 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/final-fantasy-vii-rebirth/",
+     "download": "https://www.nexusmods.com/finalfantasy7rebirth/mods/2185",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "من إعدادات اللعبة، اضبط لغة النصوص على English — التعريب يحلّ محل النص الإنجليزي.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/finalfantasy7rebirth/mods/2185?tab=files"
     }
    ],
    "tier": 2
@@ -7049,6 +7450,23 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/hoi4",
+     "download": "https://smh.sa/hoi4",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
     }
    ],
    "tier": 2
@@ -7225,6 +7643,22 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/hitman",
+     "download": "https://smh.sa/hitman",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -7697,6 +8131,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/jwe2",
+     "download": "https://smh.sa/jwe2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -7725,6 +8175,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/jwe3",
+     "download": "https://smh.sa/jwe3",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -7900,6 +8366,22 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": "none"
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/kcd2",
+     "download": "https://smh.sa/kcd2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -7930,6 +8412,22 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/koh2",
+     "download": "https://smh.sa/koh2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -8559,6 +9057,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/manorlords",
+     "download": "https://smh.sa/manorlords",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -8924,6 +9438,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/mordor",
+     "download": "https://smh.sa/mordor",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -8978,6 +9508,21 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/minemogul/",
+     "download": "https://github.com/OSAMAxALHARBI/MineMogul-Arabic/releases/download/v1.1/MineMogul-Arabic-1.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.1",
+     "size_mb": 0.9,
+     "sha256": "98eeccd3b472751896c2870a1148d7336d80116c4e87b68a37b3c715e49b000b",
+     "root": "MineMogul-Arabic",
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -9048,6 +9593,23 @@
    ],
    "translations": [
     {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/mortal-shell-ii/",
+     "download": "https://github.com/faisalkindi/MortalShell2-Arabic/releases/download/v1.7/MortalShell2_Arabic_Manual.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": "v1.7",
+     "size_mb": 1.9,
+     "sha256": "6ad5218b95d940181aab1c01608dce5436f994c9c03d1414bacde87dd0cff81e",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة: الإعدادات ← اللعبة ← اللغة ← «العربية».",
+     "steps_hint": null,
+     "silent_args": null,
+     "into": "MortalShell2/Content/Paks",
+     "plain": true
+    },
+    {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/mortal-shell-ii/",
      "download": "https://ta3reebat.net/Tarib_MortalShell2_Installer.zip",
@@ -9076,7 +9638,7 @@
      "silent_args": null
     }
    ],
-   "tier": 2
+   "tier": 1
   },
   {
    "id": "mount-blade-ii-bannerlord",
@@ -9115,6 +9677,22 @@
      "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/bannerlord",
+     "download": "https://smh.sa/bannerlord",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -9826,6 +10404,22 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/out-of-sight/",
+     "download": "https://argusargames.com/ar/games/out-of-sight/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -10259,6 +10853,23 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/permafrost/",
+     "download": "https://www.nexusmods.com/permafrost/mods/30",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "none",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/permafrost/mods/30?tab=files"
     }
    ],
    "tier": 2
@@ -10371,6 +10982,21 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/persona-5-royal/",
+     "download": "https://github.com/faisalkindi/Persona5Royal-Arabic/releases/download/v1.0.0-beta/Persona5Royal-Arabic-v1.0.0-beta.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.0.0-beta",
+     "size_mb": 312.6,
+     "sha256": "cf6ecab7524fc511b477eb84e0bf0b77cbb61759b880829949804216782ab24e",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "أبقِ لغة اللعبة في Steam على «الإنجليزية»، ثم شغّل اللعبة من Steam كالمعتاد. أول تشغيل أبطأ قليلًا.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -10657,6 +11283,22 @@
      "after_hint": "مهم: من إعدادات اللعبة اختر اللغة «العربية».",
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/queen-s-domain/",
+     "download": "https://argusargames.com/ar/games/queen-s-domain/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -10811,6 +11453,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "afaq",
+     "page": "https://www.arhorizons.com/Projects/red-dead-redemption-1",
+     "download": "https://www.arhorizons.com/Projects/red-dead-redemption-1",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "page_only": true
     }
    ],
    "tier": 2
@@ -10853,6 +11511,22 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/rdr2",
+     "download": "https://smh.sa/rdr2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -12008,6 +12682,22 @@
      "new_folders": [],
      "after_hint": null,
      "after_kind": null
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/silent-hill-townfall/",
+     "download": "https://argusargames.com/ar/games/silent-hill-townfall/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -12358,6 +13048,21 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/solo-leveling-arise-overdrive/",
+     "download": "https://github.com/faisalkindi/SoloLevelingOverdrive-Arabic/releases/download/v1.0.0/SoloLevelingOverdrive-Arabic-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.0.0",
+     "size_mb": 94.1,
+     "sha256": "8ebc6fa9706df0627c558528910b25f81a30bb6ac6a77aa2c87ccacd83635925",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة، ومن إعدادات اللغة اختر «English»، فتظهر العربية مكانها.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2,
@@ -12405,6 +13110,22 @@
      "after_hint": "بعد التثبيت افتح إعدادات اللعبة واختار اللغة المكتوبة بنافذة Elite.",
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/sotf",
+     "download": "https://smh.sa/sotf",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -12590,6 +13311,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/stardew",
+     "download": "https://smh.sa/stardew",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -12705,6 +13442,23 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/stellaris",
+     "download": "https://smh.sa/stellaris",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
     }
    ],
    "tier": 2
@@ -13111,6 +13865,21 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/the-adventures-of-elliot/",
+     "download": "https://github.com/faisalkindi/Elliot-Arabic/releases/download/v1.0/Elliot_Arabic_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.0",
+     "size_mb": 60.4,
+     "sha256": "87ec8748abb88ae911d2e7bc9255ac1aa6acd98c64cea464b4749124bf8ab420",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة: الإعدادات ← اللغة ← اختر «العربية» (تظهر مكان «Italiano»).",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -13182,6 +13951,23 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/the-blood-of-dawnwalker/",
+     "download": "https://www.nexusmods.com/thebloodofdawnwalker/mods/62",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة: الإعدادات ← اللغة ← اختر «العربية» ← تطبيق.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/thebloodofdawnwalker/mods/62?tab=files"
     }
    ],
    "tier": 2
@@ -13281,6 +14067,22 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/skyrim",
+     "download": "https://smh.sa/skyrim",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -13465,6 +14267,22 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/tlou",
+     "download": "https://smh.sa/tlou",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -13524,6 +14342,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/tlou2",
+     "download": "https://smh.sa/tlou2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -13721,6 +14555,23 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/sims4",
+     "download": "https://smh.sa/sims4",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
     }
    ],
    "tier": 2
@@ -13915,6 +14766,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/pharaoh",
+     "download": "https://smh.sa/pharaoh",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -13958,6 +14825,22 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/shogun2",
+     "download": "https://smh.sa/shogun2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -13986,6 +14869,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/3k",
+     "download": "https://smh.sa/3k",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -14056,6 +14955,21 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/trails-in-the-sky-1st-chapter/",
+     "download": "https://github.com/faisalkindi/TrailsInTheSky1st-Arabic/releases/download/v1.1.6/TrailsInTheSky1st_Arabic_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.1.6",
+     "size_mb": 243.1,
+     "sha256": "0c37dc8a410aae9370a17115a32d699a2534c3202fac5ac61016a342562b8245",
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -14098,6 +15012,23 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/trails-in-the-sky-2nd-chapter/",
+     "download": "https://www.nexusmods.com/trailsintheskysecondchapter/mods/25",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة اضبط لغة النصوص على «English» لتظهر النصوص بالعربية.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/trailsintheskysecondchapter/mods/25?tab=files"
     }
    ],
    "tier": 2
@@ -14281,6 +15212,21 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/valheim/",
+     "download": "https://github.com/OSAMAxALHARBI/Valheim-Arabic/releases/download/v1.1/Valheim-Arabic-1.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.1",
+     "size_mb": 18.2,
+     "sha256": "ca03cb21bc2b0b781342776d40ddceb0de5363b43620ed13086d33065f75ca62",
+     "root": "Valheim-Arabic",
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -14309,6 +15255,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/valor-mortis/",
+     "download": "https://argusargames.com/ar/games/valor-mortis/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -14337,6 +15299,23 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/vic3",
+     "download": "https://smh.sa/vic3",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
     }
    ],
    "tier": 2
@@ -14440,6 +15419,22 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": "none"
+    },
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/dow4",
+     "download": "https://smh.sa/dow4",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 2
@@ -16192,6 +17187,23 @@
      ],
      "after_hint": null,
      "after_kind": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/peak/",
+     "download": "https://www.nexusmods.com/peak/mods/244",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/peak/mods/244?tab=files"
     }
    ],
    "tier": 3
@@ -16222,6 +17234,23 @@
      "new_folders": [],
      "after_hint": null,
      "after_kind": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/repo/",
+     "download": "https://www.nexusmods.com/repo/mods/368",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/repo/mods/368?tab=files"
     }
    ],
    "tier": 3
@@ -17020,6 +18049,23 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/grounded-2/",
+     "download": "https://www.nexusmods.com/grounded2/mods/258",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/grounded2/mods/258?tab=files"
     }
    ],
    "tier": 4
@@ -17445,6 +18491,26 @@
      "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/sea-of-stars/",
+     "download": "https://www.nexusmods.com/seaofstars/mods/26",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": [
+      "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+      "أول تشغيل ياخذ من دقيقة إلى 3 دقايق، انتظره."
+     ],
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/seaofstars/mods/26?tab=files"
     }
    ],
    "tier": 4
@@ -17747,9 +18813,3018 @@
      "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/voidwrought/",
+     "download": "https://argusargames.com/ar/games/voidwrought/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
     }
    ],
    "tier": 4
+  },
+  {
+   "id": "wandersong",
+   "name": "Wandersong",
+   "aliases": [
+    "Wandersong"
+   ],
+   "steam_appid": 530320,
+   "folder_names": [
+    "Wandersong"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/wandersong/",
+     "download": "https://argusargames.com/ar/games/wandersong/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "death-s-gambit-afterlife",
+   "name": "Death's Gambit: Afterlife",
+   "aliases": [
+    "Death's Gambit: Afterlife"
+   ],
+   "steam_appid": 356650,
+   "folder_names": [
+    "Death's Gambit Afterlife"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/death-s-gambit-afterlife/",
+     "download": "https://argusargames.com/ar/games/death-s-gambit-afterlife/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "berserk-and-the-band-of-the-hawk",
+   "name": "BERSERK and the Band of the Hawk",
+   "aliases": [
+    "BERSERK and the Band of the Hawk"
+   ],
+   "steam_appid": 502280,
+   "folder_names": [
+    "BERSERK and the Band of the Hawk"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/berserk-and-the-band-of-the-hawk/",
+     "download": "https://argusargames.com/ar/games/berserk-and-the-band-of-the-hawk/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "system-shock",
+   "name": "System Shock",
+   "aliases": [
+    "System Shock"
+   ],
+   "steam_appid": 482400,
+   "folder_names": [
+    "System Shock"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/system-shock/",
+     "download": "https://argusargames.com/ar/games/system-shock/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "darkwood",
+   "name": "Darkwood",
+   "aliases": [
+    "Darkwood"
+   ],
+   "steam_appid": 274520,
+   "folder_names": [
+    "Darkwood"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/darkwood/",
+     "download": "https://argusargames.com/ar/games/darkwood/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "rage-2",
+   "name": "RAGE 2",
+   "aliases": [
+    "RAGE 2"
+   ],
+   "steam_appid": 548570,
+   "folder_names": [
+    "RAGE 2"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/rage-2/",
+     "download": "https://argusargames.com/ar/games/rage-2/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "the-wrong-way",
+   "name": "The Wrong Way",
+   "aliases": [
+    "The Wrong Way"
+   ],
+   "steam_appid": 5341070,
+   "folder_names": [
+    "The Wrong Way"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/the-wrong-way/",
+     "download": "https://argusargames.com/ar/games/the-wrong-way/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "sunset-overdrive",
+   "name": "Sunset Overdrive",
+   "aliases": [
+    "Sunset Overdrive"
+   ],
+   "steam_appid": 847370,
+   "folder_names": [
+    "Sunset Overdrive"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/sunset-overdrive/",
+     "download": "https://argusargames.com/ar/games/sunset-overdrive/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "young-souls",
+   "name": "Young Souls",
+   "aliases": [
+    "Young Souls"
+   ],
+   "steam_appid": 985900,
+   "folder_names": [
+    "Young Souls"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/young-souls/",
+     "download": "https://argusargames.com/ar/games/young-souls/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "soma",
+   "name": "SOMA",
+   "aliases": [
+    "SOMA"
+   ],
+   "steam_appid": 282140,
+   "folder_names": [
+    "SOMA"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/soma/",
+     "download": "https://argusargames.com/ar/games/soma/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "rage",
+   "name": "RAGE",
+   "aliases": [
+    "RAGE"
+   ],
+   "steam_appid": 9200,
+   "folder_names": [
+    "RAGE"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/rage/",
+     "download": "https://argusargames.com/ar/games/rage/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "asleep-act-1",
+   "name": "Asleep: Act 1",
+   "aliases": [
+    "Asleep: Act 1"
+   ],
+   "steam_appid": 1583850,
+   "folder_names": [
+    "Asleep Act 1"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/asleep-act-1/",
+     "download": "https://argusargames.com/ar/games/asleep-act-1/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "yooka-replaylee",
+   "name": "Yooka-Replaylee",
+   "aliases": [
+    "Yooka-Replaylee"
+   ],
+   "steam_appid": 2448020,
+   "folder_names": [
+    "Yooka-Replaylee"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/yooka-replaylee/",
+     "download": "https://argusargames.com/ar/games/yooka-replaylee/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "brno-transit",
+   "name": "Brno Transit",
+   "aliases": [
+    "Brno Transit"
+   ],
+   "steam_appid": 3476880,
+   "folder_names": [
+    "Brno Transit"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/brno-transit/",
+     "download": "https://argusargames.com/ar/games/brno-transit/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "trine-2-complete-story",
+   "name": "Trine 2: Complete Story",
+   "aliases": [
+    "Trine 2: Complete Story"
+   ],
+   "steam_appid": 35720,
+   "folder_names": [
+    "Trine 2 Complete Story"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/trine-2-complete-story/",
+     "download": "https://argusargames.com/ar/games/trine-2-complete-story/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "en-garde",
+   "name": "En Garde!",
+   "aliases": [
+    "En Garde!"
+   ],
+   "steam_appid": 1654660,
+   "folder_names": [
+    "En Garde!"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/en-garde/",
+     "download": "https://argusargames.com/ar/games/en-garde/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "kunai",
+   "name": "KUNAI",
+   "aliases": [
+    "KUNAI"
+   ],
+   "steam_appid": 1001800,
+   "folder_names": [
+    "KUNAI"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/kunai/",
+     "download": "https://argusargames.com/ar/games/kunai/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "uncanny-tales-1992",
+   "name": "Uncanny Tales: 1992",
+   "aliases": [
+    "Uncanny Tales: 1992"
+   ],
+   "steam_appid": 3686940,
+   "folder_names": [
+    "Uncanny Tales 1992"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/uncanny-tales-1992/",
+     "download": "https://argusargames.com/ar/games/uncanny-tales-1992/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "uncanny-tales-cold-road",
+   "name": "Uncanny Tales: Cold Road",
+   "aliases": [
+    "Uncanny Tales: Cold Road"
+   ],
+   "steam_appid": 3534240,
+   "folder_names": [
+    "Uncanny Tales Cold Road"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/uncanny-tales-cold-road/",
+     "download": "https://argusargames.com/ar/games/uncanny-tales-cold-road/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "trine-5-a-clockwork-conspiracy",
+   "name": "Trine 5: A Clockwork Conspiracy",
+   "aliases": [
+    "Trine 5: A Clockwork Conspiracy"
+   ],
+   "steam_appid": 1436700,
+   "folder_names": [
+    "Trine 5 A Clockwork Conspiracy"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/trine-5-a-clockwork-conspiracy/",
+     "download": "https://argusargames.com/ar/games/trine-5-a-clockwork-conspiracy/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "the-pale-mimic",
+   "name": "The Pale Mimic",
+   "aliases": [
+    "The Pale Mimic"
+   ],
+   "steam_appid": 4415740,
+   "folder_names": [
+    "The Pale Mimic"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/the-pale-mimic/",
+     "download": "https://argusargames.com/ar/games/the-pale-mimic/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "steamworld-dig-2",
+   "name": "SteamWorld Dig 2",
+   "aliases": [
+    "SteamWorld Dig 2"
+   ],
+   "steam_appid": 571310,
+   "folder_names": [
+    "SteamWorld Dig 2"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/steamworld-dig-2/",
+     "download": "https://argusargames.com/ar/games/steamworld-dig-2/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "transistor",
+   "name": "Transistor",
+   "aliases": [
+    "Transistor"
+   ],
+   "steam_appid": 237930,
+   "folder_names": [
+    "Transistor"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/transistor/",
+     "download": "https://argusargames.com/ar/games/transistor/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "trine-3-the-artifacts-of-power",
+   "name": "Trine 3: The Artifacts of Power",
+   "aliases": [
+    "Trine 3: The Artifacts of Power"
+   ],
+   "steam_appid": 319910,
+   "folder_names": [
+    "Trine 3 The Artifacts of Power"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/trine-3-the-artifacts-of-power/",
+     "download": "https://argusargames.com/ar/games/trine-3-the-artifacts-of-power/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "penny-s-big-breakaway",
+   "name": "Penny’s Big Breakaway",
+   "aliases": [
+    "Penny’s Big Breakaway"
+   ],
+   "steam_appid": 1955230,
+   "folder_names": [
+    "Penny’s Big Breakaway"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/penny-s-big-breakaway/",
+     "download": "https://argusargames.com/ar/games/penny-s-big-breakaway/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "uncanny-tales-the-watcher",
+   "name": "Uncanny Tales: The Watcher",
+   "aliases": [
+    "Uncanny Tales: The Watcher"
+   ],
+   "steam_appid": 4217690,
+   "folder_names": [
+    "Uncanny Tales The Watcher"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/uncanny-tales-the-watcher/",
+     "download": "https://argusargames.com/ar/games/uncanny-tales-the-watcher/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "trine-4-the-nightmare-prince",
+   "name": "Trine 4: The Nightmare Prince",
+   "aliases": [
+    "Trine 4: The Nightmare Prince"
+   ],
+   "steam_appid": 690640,
+   "folder_names": [
+    "Trine 4 The Nightmare Prince"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/trine-4-the-nightmare-prince/",
+     "download": "https://argusargames.com/ar/games/trine-4-the-nightmare-prince/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "battle-chef-brigade-deluxe",
+   "name": "Battle Chef Brigade Deluxe",
+   "aliases": [
+    "Battle Chef Brigade Deluxe"
+   ],
+   "steam_appid": 452570,
+   "folder_names": [
+    "Battle Chef Brigade Deluxe"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/battle-chef-brigade-deluxe/",
+     "download": "https://argusargames.com/ar/games/battle-chef-brigade-deluxe/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "marsupilami-2-salsa-palombia",
+   "name": "Marsupilami 2 - Salsa Palombia",
+   "aliases": [
+    "Marsupilami 2 - Salsa Palombia"
+   ],
+   "steam_appid": 3650170,
+   "folder_names": [
+    "Marsupilami 2 - Salsa Palombia"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/marsupilami-2-salsa-palombia/",
+     "download": "https://argusargames.com/ar/games/marsupilami-2-salsa-palombia/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "the-spirit-and-the-mouse",
+   "name": "The Spirit and the Mouse",
+   "aliases": [
+    "The Spirit and the Mouse"
+   ],
+   "steam_appid": 1679210,
+   "folder_names": [
+    "The Spirit and the Mouse"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/the-spirit-and-the-mouse/",
+     "download": "https://argusargames.com/ar/games/the-spirit-and-the-mouse/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "dome-keeper",
+   "name": "Dome Keeper",
+   "aliases": [
+    "Dome Keeper"
+   ],
+   "steam_appid": 1637320,
+   "folder_names": [
+    "Dome Keeper"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/dome-keeper/",
+     "download": "https://argusargames.com/ar/games/dome-keeper/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "fear-the-timeloop",
+   "name": "Fear The Timeloop",
+   "aliases": [
+    "Fear The Timeloop"
+   ],
+   "steam_appid": 2918090,
+   "folder_names": [
+    "Fear The Timeloop"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/fear-the-timeloop/",
+     "download": "https://argusargames.com/ar/games/fear-the-timeloop/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "over-the-hill",
+   "name": "over the hill",
+   "aliases": [
+    "over the hill"
+   ],
+   "steam_appid": 2929250,
+   "folder_names": [
+    "over the hill"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/over-the-hill/",
+     "download": "https://argusargames.com/ar/games/over-the-hill/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    },
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/over-the-hill/",
+     "download": "https://www.nexusmods.com/overthehill/mods/54",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/overthehill/mods/54?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "i-have-no-mouth-and-i-must-scream",
+   "name": "I Have No Mouth, and I Must Scream",
+   "aliases": [
+    "I Have No Mouth, and I Must Scream"
+   ],
+   "steam_appid": 245390,
+   "folder_names": [
+    "I Have No Mouth, and I Must Scream"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/i-have-no-mouth-and-i-must-scream/",
+     "download": "https://argusargames.com/ar/games/i-have-no-mouth-and-i-must-scream/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "rain-world",
+   "name": "Rain World",
+   "aliases": [
+    "Rain World"
+   ],
+   "steam_appid": 312520,
+   "folder_names": [
+    "Rain World"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/rain-world/",
+     "download": "https://argusargames.com/ar/games/rain-world/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "islets",
+   "name": "Islets",
+   "aliases": [
+    "Islets"
+   ],
+   "steam_appid": 1669420,
+   "folder_names": [
+    "Islets"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/%D8%A7%D9%84%D8%AC%D8%B2%D8%B1-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9/",
+     "download": "https://argusargames.com/ar/games/%D8%A7%D9%84%D8%AC%D8%B2%D8%B1-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "among-the-trolls",
+   "name": "Among the Trolls",
+   "aliases": [
+    "Among the Trolls"
+   ],
+   "steam_appid": 1675260,
+   "folder_names": [
+    "Among the Trolls"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/among-the-trolls/",
+     "download": "https://argusargames.com/ar/games/among-the-trolls/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "nikoderiko-the-magical-world-director-s-cut",
+   "name": "Nikoderiko: The Magical World — Director’s Cut",
+   "aliases": [
+    "Nikoderiko: The Magical World — Director’s Cut"
+   ],
+   "steam_appid": 2374190,
+   "folder_names": [
+    "Nikoderiko The Magical World — Director’s Cut"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/nikoderiko-the-magical-world/",
+     "download": "https://argusargames.com/ar/games/nikoderiko-the-magical-world/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "the-s-ance-of-blake-manor",
+   "name": "The Séance of Blake Manor",
+   "aliases": [
+    "The Séance of Blake Manor"
+   ],
+   "steam_appid": 1395520,
+   "folder_names": [
+    "The Séance of Blake Manor"
+   ],
+   "translations": [
+    {
+     "team": "argus",
+     "page": "https://argusargames.com/ar/games/the-seance-of-blake-manor/",
+     "download": "https://argusargames.com/ar/games/the-seance-of-blake-manor/",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "metro-2033-redux",
+   "name": "METRO 2033 Redux",
+   "aliases": [
+    "METRO 2033 Redux"
+   ],
+   "steam_appid": 286690,
+   "folder_names": [
+    "METRO 2033 Redux"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/metro2033",
+     "download": "https://smh.sa/metro2033",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "sid-meier-s-civilization-vi",
+   "name": "Sid Meier’s Civilization® VI",
+   "aliases": [
+    "Sid Meier’s Civilization VI"
+   ],
+   "steam_appid": 289070,
+   "folder_names": [
+    "Sid Meier’s Civilization VI"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/civ6",
+     "download": "https://smh.sa/civ6",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "ark-survival-ascended",
+   "name": "ARK: Survival Ascended",
+   "aliases": [
+    "ARK: Survival Ascended"
+   ],
+   "steam_appid": 2399830,
+   "folder_names": [
+    "ARK Survival Ascended"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/ark",
+     "download": "https://smh.sa/ark",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5,
+   "offline": [
+    "قبل ما تشغّل اللعبة طفّي النت، ومن ستيم اختار التشغيل بدون BattlEye (No BattlEye).",
+    "قبل ما ترجع للأونلاين: اضغط «إلغاء التعريب»، وبعدها من ستيم سوّي «التحقق من سلامة الملفات»."
+   ],
+   "block_reason": "online play (offline only, 24 Dec 2026)"
+  },
+  {
+   "id": "soulmask",
+   "name": "Soulmask",
+   "aliases": [
+    "Soulmask"
+   ],
+   "steam_appid": 2646460,
+   "folder_names": [
+    "Soulmask"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/soulmask",
+     "download": "https://smh.sa/soulmask",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5,
+   "offline": [
+    "طفّي النت قبل ما تشغّل اللعبة، ولا تدخل سيرفرات والتعريب مثبّت.",
+    "قبل ما ترجع للأونلاين: اضغط «إلغاء التعريب»، وبعدها من ستيم سوّي «التحقق من سلامة الملفات»."
+   ],
+   "block_reason": "online play (offline only, 24 Dec 2026)"
+  },
+  {
+   "id": "total-war-napoleon-definitive-edition",
+   "name": "Total War: NAPOLEON – Definitive Edition",
+   "aliases": [
+    "Total War: NAPOLEON – Definitive Edition"
+   ],
+   "steam_appid": 34030,
+   "folder_names": [
+    "Total War NAPOLEON – Definitive Edition"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/napoleon",
+     "download": "https://smh.sa/napoleon",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "empire-of-sin",
+   "name": "Empire of Sin",
+   "aliases": [
+    "Empire of Sin"
+   ],
+   "steam_appid": 604540,
+   "folder_names": [
+    "Empire of Sin"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/eos",
+     "download": "https://smh.sa/eos",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "total-war-rome-remastered",
+   "name": "Total War: ROME REMASTERED",
+   "aliases": [
+    "Total War: ROME REMASTERED"
+   ],
+   "steam_appid": 885970,
+   "folder_names": [
+    "Total War ROME REMASTERED"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/romer",
+     "download": "https://smh.sa/romer",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "stranded-deep",
+   "name": "Stranded Deep",
+   "aliases": [
+    "Stranded Deep"
+   ],
+   "steam_appid": 313120,
+   "folder_names": [
+    "Stranded Deep"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/strandeddeep",
+     "download": "https://smh.sa/strandeddeep",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "total-war-warhammer-ii",
+   "name": "Total War: WARHAMMER II",
+   "aliases": [
+    "Total War: WARHAMMER II"
+   ],
+   "steam_appid": 594570,
+   "folder_names": [
+    "Total War WARHAMMER II"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/twwh2",
+     "download": "https://smh.sa/twwh2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "a-total-war-saga-troy",
+   "name": "A Total War Saga: TROY",
+   "aliases": [
+    "A Total War Saga: TROY"
+   ],
+   "steam_appid": 1099410,
+   "folder_names": [
+    "A Total War Saga TROY"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/troy",
+     "download": "https://smh.sa/troy",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "contraband-police",
+   "name": "Contraband Police",
+   "aliases": [
+    "Contraband Police"
+   ],
+   "steam_appid": 756800,
+   "folder_names": [
+    "Contraband Police"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/contraband",
+     "download": "https://smh.sa/contraband",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "suzerain",
+   "name": "Suzerain",
+   "aliases": [
+    "Suzerain"
+   ],
+   "steam_appid": 1207650,
+   "folder_names": [
+    "Suzerain"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/suzerain",
+     "download": "https://smh.sa/suzerain",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "arma-2",
+   "name": "Arma 2",
+   "aliases": [
+    "Arma 2"
+   ],
+   "steam_appid": 33900,
+   "folder_names": [
+    "Arma 2"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/arma2",
+     "download": "https://smh.sa/arma2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5,
+   "offline": [
+    "طفّي النت قبل ما تشغّل اللعبة، ولا تدخل سيرفرات والتعريب مثبّت.",
+    "قبل ما ترجع للأونلاين: اضغط «إلغاء التعريب»، وبعدها من ستيم سوّي «التحقق من سلامة الملفات»."
+   ],
+   "block_reason": "online play (offline only, 24 Dec 2026)"
+  },
+  {
+   "id": "arma-3",
+   "name": "Arma 3",
+   "aliases": [
+    "Arma 3"
+   ],
+   "steam_appid": 107410,
+   "folder_names": [
+    "Arma 3"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/arma3",
+     "download": "https://smh.sa/arma3",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5,
+   "offline": [
+    "من مشغّل Arma 3 طفّي خيار BattlEye، وطفّي النت، ولا تدخل سيرفرات والتعريب مثبّت.",
+    "قبل ما ترجع للأونلاين: اضغط «إلغاء التعريب»، وبعدها من ستيم سوّي «التحقق من سلامة الملفات»."
+   ],
+   "block_reason": "online play (offline only, 24 Dec 2026)"
+  },
+  {
+   "id": "imperator-rome",
+   "name": "Imperator: Rome",
+   "aliases": [
+    "Imperator: Rome"
+   ],
+   "steam_appid": 859580,
+   "folder_names": [
+    "Imperator Rome"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/imperator",
+     "download": "https://smh.sa/imperator",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "the-forest",
+   "name": "The Forest",
+   "aliases": [
+    "The Forest"
+   ],
+   "steam_appid": 242760,
+   "folder_names": [
+    "The Forest"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/theforest",
+     "download": "https://smh.sa/theforest",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "prototype",
+   "name": "Prototype™",
+   "aliases": [
+    "Prototype"
+   ],
+   "steam_appid": 10150,
+   "folder_names": [
+    "Prototype"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/prototype",
+     "download": "https://smh.sa/prototype",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "anno-1800",
+   "name": "Anno 1800",
+   "aliases": [
+    "Anno 1800"
+   ],
+   "steam_appid": 916440,
+   "folder_names": [
+    "Anno 1800"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/anno1800",
+     "download": "https://smh.sa/anno1800",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "anno-117-pax-romana",
+   "name": "Anno 117: Pax Romana",
+   "aliases": [
+    "Anno 117: Pax Romana"
+   ],
+   "steam_appid": 3274580,
+   "folder_names": [
+    "Anno 117 Pax Romana"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/anno117",
+     "download": "https://smh.sa/anno117",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "mount-blade-warband",
+   "name": "Mount & Blade: Warband",
+   "aliases": [
+    "Mount & Blade: Warband"
+   ],
+   "steam_appid": 48700,
+   "folder_names": [
+    "Mount & Blade Warband"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/warband",
+     "download": "https://smh.sa/warband",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "the-operator",
+   "name": "The Operator",
+   "aliases": [
+    "The Operator"
+   ],
+   "steam_appid": 1771980,
+   "folder_names": [
+    "The Operator"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/operator",
+     "download": "https://smh.sa/operator",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "total-war-medieval-ii-definitive-edition",
+   "name": "Total War: MEDIEVAL II – Definitive Edition",
+   "aliases": [
+    "Total War: MEDIEVAL II – Definitive Edition"
+   ],
+   "steam_appid": 4700,
+   "folder_names": [
+    "Total War MEDIEVAL II – Definitive Edition"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/medieval2",
+     "download": "https://smh.sa/medieval2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "europa-universalis-v",
+   "name": "Europa Universalis V",
+   "aliases": [
+    "Europa Universalis V"
+   ],
+   "steam_appid": 3450310,
+   "folder_names": [
+    "Europa Universalis V"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/eu5",
+     "download": "https://smh.sa/eu5",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "crusader-kings-ii",
+   "name": "Crusader Kings II",
+   "aliases": [
+    "Crusader Kings II"
+   ],
+   "steam_appid": 203770,
+   "folder_names": [
+    "Crusader Kings II"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/ck2",
+     "download": "https://smh.sa/ck2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "total-war-empire-definitive-edition",
+   "name": "Total War: EMPIRE – Definitive Edition",
+   "aliases": [
+    "Total War: EMPIRE – Definitive Edition"
+   ],
+   "steam_appid": 10500,
+   "folder_names": [
+    "Total War EMPIRE – Definitive Edition"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/empire",
+     "download": "https://smh.sa/empire",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "total-war-attila",
+   "name": "Total War: ATTILA",
+   "aliases": [
+    "Total War: ATTILA"
+   ],
+   "steam_appid": 325610,
+   "folder_names": [
+    "Total War ATTILA"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/attila",
+     "download": "https://smh.sa/attila",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "project-zomboid",
+   "name": "Project Zomboid",
+   "aliases": [
+    "Project Zomboid"
+   ],
+   "steam_appid": 108600,
+   "folder_names": [
+    "Project Zomboid"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/zomboid",
+     "download": "https://smh.sa/zomboid",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "europa-universalis-iv",
+   "name": "Europa Universalis IV",
+   "aliases": [
+    "Europa Universalis IV"
+   ],
+   "steam_appid": 236850,
+   "folder_names": [
+    "Europa Universalis IV"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/eu4",
+     "download": "https://smh.sa/eu4",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "outside_game": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "total-war-rome-ii-emperor-edition",
+   "name": "Total War: ROME II - Emperor Edition",
+   "aliases": [
+    "Total War: ROME II - Emperor Edition"
+   ],
+   "steam_appid": 214950,
+   "folder_names": [
+    "Total War ROME II - Emperor Edition"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/rome2",
+     "download": "https://smh.sa/rome2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "prototype-2",
+   "name": "Prototype 2",
+   "aliases": [
+    "Prototype 2"
+   ],
+   "steam_appid": 115320,
+   "folder_names": [
+    "Prototype 2"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/prototype2",
+     "download": "https://smh.sa/prototype2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "breathedge",
+   "name": "Breathedge",
+   "aliases": [
+    "Breathedge"
+   ],
+   "steam_appid": 738520,
+   "folder_names": [
+    "Breathedge"
+   ],
+   "translations": [
+    {
+     "team": "shyizer",
+     "page": "https://smh.sa/breathedge",
+     "download": "https://smh.sa/breathedge",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "ace-combat-8-wings-of-theve",
+   "name": "ACE COMBAT 8: WINGS OF THEVE",
+   "aliases": [
+    "ACE COMBAT 8: WINGS OF THEVE"
+   ],
+   "steam_appid": 2288340,
+   "folder_names": [
+    "ACE COMBAT 8 WINGS OF THEVE"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/ace-combat-8-wings-of-theve/",
+     "download": "https://github.com/faisalkindi/AceCombat8-Arabic/releases/download/v1.0.3/AceCombat8-Arabic-v1.0.3.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.0.3",
+     "size_mb": 68.0,
+     "sha256": "385901bc0f08d63e1aa535200983f3eb00b4a12a24d84945ec2c74fa88a89db2",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة من زر Play في Steam كالمعتاد، وستبدأ بالعربية.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "ale-abbey-monastery-brewery-tycoon",
+   "name": "Ale Abbey - Monastery Brewery Tycoon",
+   "aliases": [
+    "Ale Abbey - Monastery Brewery Tycoon"
+   ],
+   "steam_appid": 2789460,
+   "folder_names": [
+    "Ale Abbey - Monastery Brewery Tycoon"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/ale-abbey/",
+     "download": "https://github.com/faisalkindi/AleAbbey-Arabic/releases/download/v1.0.0-beta/Ale.Abbey.-.Arabic.v1.0.0-beta.Manual.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": "v1.0.0-beta",
+     "size_mb": 32.9,
+     "sha256": "fefd995900922e1fb1c97b62f9d4ea659dba36341a87290ae7da06631b72f755",
+     "root": null,
+     "new_folders": [
+      "dotnet",
+      "BepInEx"
+     ],
+     "after_hint": "شغّل اللعبة (أول تشغيل يستغرق دقيقة أو دقيقتين ويحتاج اتصالًا بالإنترنت مرة واحدة، وقد لا تظهر نافذة اللعبة خلالها فلا توقفها من Steam)، ومن الإعدادات ← اللغة اختر «العربية».",
+     "steps_hint": null,
+     "silent_args": null,
+     "plain": true
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "crimson-moon",
+   "name": "Crimson Moon",
+   "aliases": [
+    "Crimson Moon"
+   ],
+   "steam_appid": 4317690,
+   "folder_names": [
+    "Crimson Moon"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/crimson-moon/",
+     "download": "https://github.com/faisalkindi/CrimsonMoon-Arabic/releases/download/v0.2/CrimsonMoon_Arabic_Manual.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": "v0.2",
+     "size_mb": 2.9,
+     "sha256": "214cada61c0ac4bfbf735f9dd532f8189a27d5ab46338677c5fc0028173ede7f",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة: الإعدادات ← إمكانية الوصول ← تغيير اللغة ← «Arabic» ← تطبيق، ثم أعد تشغيل اللعبة.",
+     "steps_hint": null,
+     "silent_args": null,
+     "plain": true
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "dominus-gladiatus",
+   "name": "Dominus Gladiatus",
+   "aliases": [
+    "Dominus Gladiatus"
+   ],
+   "steam_appid": 3572090,
+   "folder_names": [
+    "Dominus Gladiatus"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/dominus-gladiatus/",
+     "download": "https://github.com/faisalkindi/DominusGladiatus-Arabic/releases/download/v1.0.1/DominusGladiatus-Arabic-v1.0.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.0.1",
+     "size_mb": 58.5,
+     "sha256": "81d9414a35b0c4618a0c9d0f4685affdd4e81821c720b77b02e358c27c58b8ae",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة وستبدأ بالعربية. لتغيير اللغة: الخيارات ثم اللغة، و«العربية» آخر لغة في القائمة.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition",
+   "name": "DRAGON QUEST® XI S: Echoes of an Elusive Age™ - Definitive Edition",
+   "aliases": [
+    "DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition"
+   ],
+   "steam_appid": 1295510,
+   "folder_names": [
+    "DRAGON QUEST XI S Echoes of an Elusive Age - Definitive Edition"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/dragon-quest-xi-s/",
+     "download": "https://www.nexusmods.com/dragonquestxisdefinitiveedition/mods/316",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "أبقِ لغة اللعبة في Steam على English.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/dragonquestxisdefinitiveedition/mods/316?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "engagement",
+   "name": "Engagement",
+   "aliases": [
+    "Engagement"
+   ],
+   "steam_appid": 5195200,
+   "folder_names": [
+    "Engagement"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/engagement/",
+     "download": "https://github.com/faisalkindi/Engagement-Arabic/releases/download/v1.0.0-beta/Engagement.-.Arabic.v1.0.0-beta.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": "v1.0.0-beta",
+     "size_mb": 63.9,
+     "sha256": "f250d5269b3240bbe1b8b701d2207027a57de86444fd70338d901f3a15294d68",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة واختر «العربية» من خيار اللغة.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "fatal-claw",
+   "name": "Fatal Claw",
+   "aliases": [
+    "Fatal Claw"
+   ],
+   "steam_appid": 2827750,
+   "folder_names": [
+    "Fatal Claw"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/fatal-claw/",
+     "download": "https://github.com/faisalkindi/FatalClaw-Arabic/releases/download/v1.0/FatalClaw_Arabic_v1.0_Manual.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": "v1.0",
+     "size_mb": 0.3,
+     "sha256": "09a32e1716490070766ddd18529e58109e63d85d53410ec392cc1bc276af129e",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة: الإعدادات ← اللغة ← «العربية».",
+     "steps_hint": null,
+     "silent_args": null,
+     "into": "FatalClaw/Content/Paks",
+     "plain": true
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-tactics-the-ivalice-chronicles",
+   "name": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+   "aliases": [
+    "FINAL FANTASY TACTICS - The Ivalice Chronicles"
+   ],
+   "steam_appid": 1004640,
+   "folder_names": [
+    "FINAL FANTASY TACTICS - The Ivalice Chronicles"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/final-fantasy-tactics-the-ivalice-chronicles/",
+     "download": "https://github.com/faisalkindi/FFT-Arabic/releases/download/v1.0/FFT_Arabic_Manual.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": "v1.0",
+     "size_mb": 155.6,
+     "sha256": "762d03b7064aab72bf157f48348d9248ec8c069584b68158ea485fdf74c01c06",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة: اضبط Text Language (Enhanced) على English، واختر لغة الصوت التي تريد.",
+     "steps_hint": null,
+     "silent_args": null,
+     "plain": true
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "final-fantasy-x-x-2-hd-remaster",
+   "name": "FINAL FANTASY X/X-2 HD Remaster",
+   "aliases": [
+    "FINAL FANTASY X/X-2 HD Remaster"
+   ],
+   "steam_appid": 359870,
+   "folder_names": [
+    "FINAL FANTASY XX-2 HD Remaster"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/final-fantasy-x/",
+     "download": "https://www.nexusmods.com/finalfantasyxx2hdremaster/mods/366",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "في مشغّل اللعبة اختر اللغة اليابانية (日本語) واحفظ، ثم شغّل اللعبة.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/finalfantasyxx2hdremaster/mods/366?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "final-fantasy-xii-the-zodiac-age",
+   "name": "FINAL FANTASY XII THE ZODIAC AGE",
+   "aliases": [
+    "FINAL FANTASY XII THE ZODIAC AGE"
+   ],
+   "steam_appid": 595520,
+   "folder_names": [
+    "FINAL FANTASY XII THE ZODIAC AGE"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/final-fantasy-xii-the-zodiac-age/",
+     "download": "https://www.nexusmods.com/finalfantasy12/mods/556",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة ولغة نصوصها الإنجليزية، فتظهر العربية مكان الإنجليزية.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/finalfantasy12/mods/556?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "metaphor-refantazio",
+   "name": "Metaphor: ReFantazio",
+   "aliases": [
+    "Metaphor: ReFantazio"
+   ],
+   "steam_appid": 2679460,
+   "folder_names": [
+    "Metaphor ReFantazio"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/metaphor-refantazio/",
+     "download": "https://www.nexusmods.com/metaphorrefantazio/mods/90",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة، ومن الإعدادات ← اللغة اختر لغة النصوص «العربية» (مكان الإسبانية - أمريكا اللاتينية).",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/metaphorrefantazio/mods/90?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "octopath-traveler-0",
+   "name": "OCTOPATH TRAVELER 0",
+   "aliases": [
+    "OCTOPATH TRAVELER 0"
+   ],
+   "steam_appid": 3014320,
+   "folder_names": [
+    "OCTOPATH TRAVELER 0"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/octopath-traveler-0/",
+     "download": "https://github.com/faisalkindi/OctopathTraveler0-Arabic/releases/download/v1.0/OctopathTraveler0_Arabic_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.0",
+     "size_mb": 67.8,
+     "sha256": "2340e210347dca9d7534bc49808bd2e296c8bb67a7e466c832e25c32fec791fc",
+     "root": null,
+     "new_folders": null,
+     "after_hint": "داخل اللعبة: الإعدادات ← اللغة ← اختر «English» (تظهر العربية مكان النص الإنجليزي).",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "shin-megami-tensei-v-vengeance",
+   "name": "Shin Megami Tensei V: Vengeance",
+   "aliases": [
+    "Shin Megami Tensei V: Vengeance"
+   ],
+   "steam_appid": 1875830,
+   "folder_names": [
+    "Shin Megami Tensei V Vengeance"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/shin-megami-tensei-v-vengeance/",
+     "download": "https://www.nexusmods.com/shinmegamitenseivengeance/mods/50",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "في Steam اجعل لغة اللعبة English (انقر بزر الفأرة الأيمن على اللعبة ← الخصائص ← عام ← اللغة)، فتظهر العربية مكان الإنجليزية.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/shinmegamitenseivengeance/mods/50?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "suikoden-i-ii-hd-remaster-gate-rune-and-dunan-unification-wars",
+   "name": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars",
+   "aliases": [
+    "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars"
+   ],
+   "steam_appid": 1932640,
+   "folder_names": [
+    "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/suikoden-i-ii-hd-remaster/",
+     "download": "https://www.nexusmods.com/suikoden1and2hdremaster/mods/45",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغّل اللعبة (أول تشغيل يستغرق دقيقة أو دقيقتين ويحتاج اتصالًا بالإنترنت مرة واحدة)، واختر «العربية» من قائمة اللغة في شاشة البداية.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/suikoden1and2hdremaster/mods/45?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "tales-of-arise",
+   "name": "Tales of ARISE",
+   "aliases": [
+    "Tales of ARISE"
+   ],
+   "steam_appid": 740130,
+   "folder_names": [
+    "Tales of ARISE"
+   ],
+   "translations": [
+    {
+     "team": "enma",
+     "page": "https://enmaworld.com/translations/tales-of-arise/",
+     "download": "https://www.nexusmods.com/talesofarise/mods/417",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "شغِّل اللعبة، واضبط لغة النصّ على الإنجليزية (English) من إعدادات اللعبة — وسيظهر كل النصّ بالعربية.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/talesofarise/mods/417?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "a-quiet-place-the-road-ahead",
+   "name": "A Quiet Place: The Road Ahead",
+   "aliases": [
+    "A Quiet Place: The Road Ahead"
+   ],
+   "steam_appid": 2233120,
+   "folder_names": [
+    "A Quiet Place The Road Ahead"
+   ],
+   "translations": [
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/a-quiet-place-the-road-ahead/",
+     "download": "https://www.nexusmods.com/aquietplacetheroadahead/mods/25",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/aquietplacetheroadahead/mods/25?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "ground-zero",
+   "name": "Ground Zero",
+   "aliases": [
+    "Ground Zero"
+   ],
+   "steam_appid": 2340130,
+   "folder_names": [
+    "Ground Zero"
+   ],
+   "translations": [
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/ground-zero/",
+     "download": "https://www.nexusmods.com/groundzero/mods/4",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/groundzero/mods/4?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "megabonk",
+   "name": "Megabonk",
+   "aliases": [
+    "Megabonk"
+   ],
+   "steam_appid": 3405340,
+   "folder_names": [
+    "Megabonk"
+   ],
+   "translations": [
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/megabonk/",
+     "download": "https://github.com/OSAMAxALHARBI/Megabonk-Arabic/releases/download/v1.0/Megabonk-Arabic-1.0.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "v1.0",
+     "size_mb": 32.4,
+     "sha256": "41c38df59a9553affe2053690a2a78697ccb7987c19f98223137db34e607dbf8",
+     "root": "Megabonk-Arabic",
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "minecraft-dungeons-ii",
+   "name": "Minecraft Dungeons II",
+   "aliases": [
+    "Minecraft Dungeons II"
+   ],
+   "steam_appid": 1912410,
+   "folder_names": [
+    "Minecraft Dungeons II"
+   ],
+   "translations": [
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/minecraft-dungeons-2/",
+     "download": "https://www.nexusmods.com/minecraftdungeons2/mods/178",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/minecraftdungeons2/mods/178?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "minecraft-dungeons",
+   "name": "Minecraft Dungeons",
+   "aliases": [
+    "Minecraft Dungeons"
+   ],
+   "steam_appid": 1672970,
+   "folder_names": [
+    "Minecraft Dungeons"
+   ],
+   "translations": [
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/minecraft-dungeons/",
+     "download": "https://www.nexusmods.com/minecraftdungeons/mods/256",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/minecraftdungeons/mods/256?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "overcooked-all-you-can-eat",
+   "name": "Overcooked! All You Can Eat",
+   "aliases": [
+    "Overcooked! All You Can Eat"
+   ],
+   "steam_appid": 1243830,
+   "folder_names": [
+    "Overcooked! All You Can Eat"
+   ],
+   "translations": [
+    {
+     "team": "iosamai",
+     "page": "https://iosamai.com/overcooked-all-you-can-eat/",
+     "download": "https://www.nexusmods.com/overcookedallyoucaneat/mods/5",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": "خلي لغة اللعبة English، والعربي يطلع مكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "account": true,
+     "open": "https://www.nexusmods.com/overcookedallyoucaneat/mods/5?tab=files"
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "bully-scholarship-edition",
+   "name": "Bully: Scholarship Edition",
+   "aliases": [
+    "Bully: Scholarship Edition"
+   ],
+   "steam_appid": 12200,
+   "folder_names": [
+    "Bully Scholarship Edition"
+   ],
+   "translations": [
+    {
+     "team": "afaq",
+     "page": "https://www.arhorizons.com/Projects/bully-scholarship-edition",
+     "download": "https://www.arhorizons.com/Projects/bully-scholarship-edition",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "page_only": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "devil-may-cry-hd-collection",
+   "name": "Devil May Cry HD Collection",
+   "aliases": [
+    "Devil May Cry HD Collection"
+   ],
+   "steam_appid": 631510,
+   "folder_names": [
+    "Devil May Cry HD Collection"
+   ],
+   "translations": [
+    {
+     "team": "afaq",
+     "page": "https://www.arhorizons.com/Projects/devil-may-cry-1-hd-collection",
+     "download": "https://www.arhorizons.com/Projects/devil-may-cry-1-hd-collection",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "page_only": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "hotline-miami",
+   "name": "Hotline Miami",
+   "aliases": [
+    "Hotline Miami"
+   ],
+   "steam_appid": 219150,
+   "folder_names": [
+    "Hotline Miami"
+   ],
+   "translations": [
+    {
+     "team": "afaq",
+     "page": "https://www.arhorizons.com/Projects/hotline-miami-1",
+     "download": "https://www.arhorizons.com/Projects/hotline-miami-1",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "page_only": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "hotline-miami-2-wrong-number",
+   "name": "Hotline Miami 2: Wrong Number",
+   "aliases": [
+    "Hotline Miami 2: Wrong Number"
+   ],
+   "steam_appid": 274170,
+   "folder_names": [
+    "Hotline Miami 2 Wrong Number"
+   ],
+   "translations": [
+    {
+     "team": "afaq",
+     "page": "https://www.arhorizons.com/Projects/hotline-miami-2",
+     "download": "https://www.arhorizons.com/Projects/hotline-miami-2",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "page_only": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "katana-zero",
+   "name": "Katana ZERO",
+   "aliases": [
+    "Katana ZERO"
+   ],
+   "steam_appid": 460950,
+   "folder_names": [
+    "Katana ZERO"
+   ],
+   "translations": [
+    {
+     "team": "afaq",
+     "page": "https://www.arhorizons.com/Projects/katana-zero",
+     "download": "https://www.arhorizons.com/Projects/katana-zero",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "page_only": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "plants-vs-zombies-goty-edition",
+   "name": "Plants vs. Zombies GOTY Edition",
+   "aliases": [
+    "Plants vs. Zombies GOTY Edition"
+   ],
+   "steam_appid": 3590,
+   "folder_names": [
+    "Plants vs. Zombies GOTY Edition"
+   ],
+   "translations": [
+    {
+     "team": "afaq",
+     "page": "https://www.arhorizons.com/Projects/plants-vs-zombies",
+     "download": "https://www.arhorizons.com/Projects/plants-vs-zombies",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "page_only": true
+    }
+   ],
+   "tier": 5
+  },
+  {
+   "id": "supraland",
+   "name": "Supraland",
+   "aliases": [
+    "Supraland"
+   ],
+   "steam_appid": 813630,
+   "folder_names": [
+    "Supraland"
+   ],
+   "translations": [
+    {
+     "team": "afaq",
+     "page": "https://www.arhorizons.com/Projects/supraland-complete-edition",
+     "download": "https://www.arhorizons.com/Projects/supraland-complete-edition",
+     "kind": "zip",
+     "tier": 5,
+     "version": null,
+     "size_mb": null,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "page_only": true
+    }
+   ],
+   "tier": 5
   }
  ],
  "allow_installers": false,

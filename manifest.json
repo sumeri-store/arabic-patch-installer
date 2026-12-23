@@ -1,11 +1,11 @@
 {
- "version": "2.23",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.23/ArabicPatchInstaller.exe",
- "exe_sha256": "cb7890b981e03748d200351328becb8bb7cb468f60a6d799b1c81b93ee0ff8a0",
- "exe_size": 18390190,
- "notes": "ألعاب جديدة، وتحذير واضح قبل تثبيت تعريب ألعاب الأونلاين.",
- "catalog_sha256": "0c3134cd49f2fe3101f42d864e29f6a4d037fe619e4c285f816966fd92e13e35",
- "catalog_path": "catalogs/0c3134cd49f2fe31.json",
- "games": 532,
- "published": "2026-12-24T00:37:18"
+ "version": "2.24",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.24/ArabicPatchInstaller.exe",
+ "exe_sha256": "a1b2b425b7302f979f4e6376bc7e354fb4e85137e77bea0d8cc6f6b2c4b13c6a",
+ "exe_size": 18408265,
+ "notes": "ألعاب وفرق جديدة، والتعريبات مرتبة من الأسهل.",
+ "catalog_sha256": "4386c63a4a990e7ae8fa4c44ae4264d18623d8a1b57cbd62c80b54db992a5c93",
+ "catalog_path": "catalogs/4386c63a4a990e7a.json",
+ "games": 630,
+ "published": "2026-12-24T01:09:28"
 }
