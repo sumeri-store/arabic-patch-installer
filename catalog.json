@@ -19125,10 +19125,11 @@
      "sha256": null,
      "root": null,
      "new_folders": null,
-     "after_hint": null,
+     "after_hint": "إذا طلعت اللعبة بالإنكليزي: Options ← Language ← Arabic",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "after_kind": null
     }
    ],
    "tier": 5
@@ -19274,11 +19275,14 @@
      "size_mb": null,
      "sha256": null,
      "root": null,
-     "new_folders": null,
+     "new_folders": [
+      "data"
+     ],
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "loose_ok": true
     }
    ],
    "tier": 5
