@@ -1743,7 +1743,11 @@
     }
    ],
    "tier": 2,
-   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)",
+   "offline": [
+    "من تشغّلها من ستيم اختار الخيار اللي مكتوب بي AntiCheat disabled، والعب لوحدك.",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ]
   },
   {
    "id": "a-game-about-digging-a-hole",
@@ -2191,6 +2195,40 @@
    "tier": 2
   },
   {
+   "id": "arknights-endfield",
+   "name": "Arknights: Endfield",
+   "aliases": [
+    "Arknights: Endfield"
+   ],
+   "steam_appid": 4732690,
+   "folder_names": [
+    "Arknights: Endfield"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/arknights-endfield/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Arknights.Endfield.-.Asmar.Arabic.Launcher.v2026.12.02.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.02.1",
+     "size_mb": 84.4,
+     "sha256": "e325e740d840c327a9661a9882d77c96ae34f1823e0161a0109ccd5003175940",
+     "root": "Arknights.Endfield.-.Asmar.Arabic.Launcher.v2026.12.02.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
+  },
+  {
    "id": "armored-core-vi-fires-of-rubicon",
    "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
    "aliases": [
@@ -2214,10 +2252,32 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/armored-core-vi-fires-of-rubicon/",
+     "download": "https://etrdream.com/game/armored-core-vi-fires-of-rubicon/",
+     "button": "https://files.catbox.moe/fwgwdr.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 55.5,
+     "sha256": null,
+     "into": "Game",
+     "new_folders": [
+      "ETRD"
+     ],
+     "after_hint": "شغّل اللعبة دائماً من ملف Armored_Core_6_ETRD.exe داخل مجلد Game، مو من ستيم.",
+     "after_kind": null
     }
    ],
    "tier": 2,
-   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)",
+   "offline": [
+    "قبل ما تشغّل اللعبة: من ستيم اضغط Steam ثم Go Offline، أو افصل النت.",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ]
   },
   {
    "id": "atomic-heart",
@@ -2476,6 +2536,69 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "batman-arkham-city",
+   "name": "Batman: Arkham City",
+   "aliases": [
+    "Batman: Arkham City"
+   ],
+   "steam_appid": 200260,
+   "folder_names": [
+    "Batman: Arkham City"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/batman-arkham-city/",
+     "download": "https://keys25.com/ar-packs/downloads/BatmanArkhamCity_Arabic_Setup.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 15.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": [
+      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
+      "من خيارات الصوت فعّل «الترجمة» حتى تطلع ترجمة الحوار."
+     ]
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/bmc.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-bmc.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
+     "steps_hint": null,
+     "silent_args": null,
+     "after_kind": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/batman-arkham-city-game-of-the-year-edition/",
+     "download": "https://ta3reebat.net/Tarib_BatmanArkhamCity_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 6.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
     }
    ],
    "tier": 2
@@ -3862,6 +3985,57 @@
    "tier": 2
   },
   {
+   "id": "2-dark-souls-ii",
+   "name": "DARK SOULS II: Scholar of the First Sin",
+   "aliases": [
+    "DARK SOULS II",
+    "Dark Souls 2"
+   ],
+   "steam_appid": 335300,
+   "folder_names": [
+    "Dark Souls II Scholar of the First Sin"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/dark-souls-2/",
+     "download": "https://keys25.com/ar-packs/downloads/DarkSouls2_Arabic_Setup_V2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 2.6,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "من ستيم: زر يمين على اللعبة ← Properties ← Language، واختر English. العربي يطلع بمكانها."
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/dark-souls-ii/",
+     "download": "https://etrdream.com/game/dark-souls-ii/",
+     "button": "https://files.catbox.moe/6l8dtl.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 11.4,
+     "sha256": null,
+     "into": "Game",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "قبل ما تشغّل اللعبة: من ستيم اضغط Steam ثم Go Offline، أو افصل النت.",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ]
+  },
+  {
    "id": "dark-souls-iii",
    "name": "DARK SOULS™ III",
    "aliases": [
@@ -3899,9 +4073,29 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": "none"
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/dark-souls-iii/",
+     "download": "https://etrdream.com/game/dark-souls-iii/",
+     "button": "https://files.catbox.moe/3plsct.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 16.8,
+     "sha256": null,
+     "into": "Game",
+     "new_folders": [],
+     "after_hint": "شغّل اللعبة دائماً من ملف DarkSoulsIII Arabic - Eternal Dream.exe داخل مجلد Game، مو من ستيم.",
+     "after_kind": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "offline": [
+    "قبل ما تشغّل اللعبة: من ستيم اضغط Steam ثم Go Offline، أو افصل النت.",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ]
   },
   {
    "id": "dark-souls-remastered",
@@ -3943,9 +4137,30 @@
      "silent_args": null,
      "after_kind": null,
      "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/dark-souls-remastered/",
+     "download": "https://etrdream.com/game/dark-souls-remastered/",
+     "button": "https://files.catbox.moe/onnvze.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 9.3,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null,
+     "root": "Dark Souls Remastered ETRD"
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "offline": [
+    "قبل ما تشغّل اللعبة: من ستيم اضغط Steam ثم Go Offline، أو افصل النت.",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ]
   },
   {
    "id": "darq",
@@ -5357,6 +5572,36 @@
    "tier": 2
   },
   {
+   "id": "echoes-of-the-living",
+   "name": "Echoes of the Living",
+   "aliases": [
+    "Echoes of the Living"
+   ],
+   "steam_appid": 2173460,
+   "folder_names": [
+    "Echoes of the Living"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/echoes-of-the-living/",
+     "download": "https://keys25.com/ar-packs/downloads/EchoesOfTheLiving_Arabic_Setup_V3.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 50.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "enshrouded",
    "name": "Enshrouded",
    "aliases": [
@@ -5837,9 +6082,29 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/final-fantasy-resonance/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/FINAL.FANTASY.RESONANCE.-.Asmar.Arabic.Launcher.v2026.12.18.8.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.18.8",
+     "size_mb": 97.1,
+     "sha256": "43e4b0ea34bb69d6abb71778838f47112caf2082a3e9e219bbb082bcc9ee5351",
+     "root": "FINAL.FANTASY.RESONANCE.-.Asmar.Arabic.Launcher.v2026.12.18.8",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "final-fantasy-vii-rebirth",
@@ -6034,6 +6299,39 @@
    "tier": 2
   },
   {
+   "id": "forza-horizon-6",
+   "name": "Forza Horizon 6",
+   "aliases": [
+    "Forza Horizon 6"
+   ],
+   "steam_appid": 2483190,
+   "folder_names": [
+    "Forza Horizon 6"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/forza-horizon-6/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Forza.Horizon.6.Asmar.Arabic.Launcher.v2026.11.26.1.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": "2026.11.26.1",
+     "size_mb": null,
+     "sha256": "01411df9665f08a6215bd88edc98ebb5dc46c6278d2e7641a9e5f29da04e1f08",
+     "root": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "قبل ما تشغّل اللعبة: من ستيم اضغط Steam ثم Go Offline، أو افصل النت.",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ],
+   "block_reason": "always online (24 Dec 2026)"
+  },
+  {
    "id": "frostpunk",
    "name": "Frostpunk",
    "aliases": [
@@ -6104,6 +6402,40 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "genshin-impact",
+   "name": "Genshin Impact",
+   "aliases": [
+    "Genshin Impact"
+   ],
+   "steam_appid": null,
+   "folder_names": [
+    "Genshin Impact"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/genshin-impact/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Genshin.Impact.-.Asmar.Arabic.Launcher.v2026.12.17.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.17.1",
+     "size_mb": 156.5,
+     "sha256": "da9444e8701ab80c03100c63da14254715ddc9982d14ce376fd8f4d63d21bb3e",
+     "root": "Genshin.Impact.-.Asmar.Arabic.Launcher.v2026.12.17.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "goat-simulator-3",
@@ -6314,7 +6646,12 @@
     }
    ],
    "tier": 2,
-   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)",
+   "offline": [
+    "من برنامج Rockstar Games Launcher: ادخل Settings وطفّي BattlEye.",
+    "العب طور القصة بس، ولا تدخل GTA Online.",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ]
   },
   {
    "id": "grand-theft-auto-san-andreas",
@@ -6656,7 +6993,11 @@
     }
    ],
    "tier": 2,
-   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)",
+   "offline": [
+    "من تشغّلها من ستيم اختار: Anti-Cheat Disabled (Mods and Limited Services).",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ]
   },
   {
    "id": "hariti",
@@ -6775,6 +7116,34 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "hero-s-adventure-road-to-passion",
+   "name": "Hero's Adventure: Road to Passion",
+   "aliases": [
+    "Hero's Adventure: Road to Passion"
+   ],
+   "steam_appid": 1948980,
+   "folder_names": [
+    "Hero's Adventure: Road to Passion"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/heros-adventure/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Heros.Adventure.Road.to.Passion.-.Asmar.Arabic.Launcher.v2026.12.23.3.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.23.3",
+     "size_mb": 97.2,
+     "sha256": "611c6f8c5926bcc3e3b0ffaebf6739345b70f0b685b11957f49d3b382bf8dd54",
+     "root": "Hero's.Adventure.Road.to.Passion.-.Asmar.Arabic.Launcher.v2026.12.23.3",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -6944,6 +7313,40 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "honkai-star-rail",
+   "name": "Honkai: Star Rail",
+   "aliases": [
+    "Honkai: Star Rail"
+   ],
+   "steam_appid": null,
+   "folder_names": [
+    "Honkai: Star Rail"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/honkai-star-rail/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Honkai.Star.Rail.-.Asmar.Arabic.Launcher.v2026.12.23.3.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.23.3",
+     "size_mb": 248.7,
+     "sha256": "d0952fc62dd30f3fd2210495ad78d1cfc39da224b22b63029fed7ab93d590a77",
+     "root": "Honkai.Star.Rail.-.Asmar.Arabic.Launcher.v2026.12.23.3",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "horses-of-hoofprint-bay",
@@ -9026,6 +9429,34 @@
    "tier": 2
   },
   {
+   "id": "nine-sols",
+   "name": "Nine Sols",
+   "aliases": [
+    "Nine Sols"
+   ],
+   "steam_appid": 1809540,
+   "folder_names": [
+    "Nine Sols"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/nine-sols/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Nine.Sols.-.Asmar.Arabic.Launcher.v2026.11.24.1.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": "2026.11.24.1",
+     "size_mb": null,
+     "sha256": "88e477c45d76f3cbba55f210bbb0c7f8749b39e2c2e1fdb802c14fc18b8e674b",
+     "root": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "ninja-gaiden-4",
    "name": "NINJA GAIDEN 4",
    "aliases": [],
@@ -9206,7 +9637,13 @@
      "silent_args": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "octopath-traveler",
@@ -9260,9 +9697,29 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/once-human/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Once.Human.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 75.1,
+     "sha256": "4652b596f1fe1135984c50a736d01baebecc90f4c31d8048d3f1b231806e1a22",
+     "root": "Once.Human.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "one-piece-pirate-warriors-4",
@@ -9699,9 +10156,29 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/poe2/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.23.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.23.1",
+     "size_mb": 107.3,
+     "sha256": "3367d5e0ecb14d9f7100983ccf088ba80d3586dfd57cb99b5127cb45566b1e23",
+     "root": "Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.23.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "pathfinder-kingmaker-enhanced-plus-edition",
@@ -10461,6 +10938,62 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "2-resident-evil-2-1998",
+   "name": "Resident Evil 2 (1998)",
+   "aliases": [
+    "Resident Evil 2 (1998)"
+   ],
+   "steam_appid": 4249110,
+   "folder_names": [
+    "Resident Evil 2 (1998)"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/resident-evil-2/",
+     "download": "https://keys25.com/ar-packs/downloads/ResidentEvil2_Arabic_Setup_V2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "3-resident-evil-3-nemesis-1999",
+   "name": "Resident Evil 3 Nemesis (1999)",
+   "aliases": [
+    "Resident Evil 3 Nemesis (1999)"
+   ],
+   "steam_appid": 4249120,
+   "folder_names": [
+    "Resident Evil 3 Nemesis (1999)"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/resident-evil-3/",
+     "download": "https://keys25.com/ar-packs/downloads/ResidentEvil3_Arabic_Setup.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 9.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -11480,6 +12013,40 @@
    "tier": 2
   },
   {
+   "id": "silver-palace",
+   "name": "Silver Palace",
+   "aliases": [
+    "Silver Palace"
+   ],
+   "steam_appid": null,
+   "folder_names": [
+    "Silver Palace"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/silver_palace/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Silver.Palace.-.Asmar.Arabic.Launcher.v2026.12.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.22.1",
+     "size_mb": 37.0,
+     "sha256": "ba6042924d9ce2e10521f19adc99d3bcf384c894fee683f4cafa1a86418dd360",
+     "root": "Silver.Palace.-.Asmar.Arabic.Launcher.v2026.12.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
+  },
+  {
    "id": "slay-the-princess-the-pristine-cut",
    "name": "Slay the Princess — The Pristine Cut",
    "aliases": [
@@ -11732,6 +12299,74 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "solo-leveling-arise",
+   "name": "Solo Leveling: ARISE",
+   "aliases": [
+    "Solo Leveling: ARISE"
+   ],
+   "steam_appid": null,
+   "folder_names": [
+    "Solo Leveling: ARISE"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/solo-leveling-arise/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Solo.Leveling.ARISE.-.Asmar.Arabic.Launcher.v2026.12.05.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.05.1",
+     "size_mb": 125.0,
+     "sha256": "c5dac72131ea1d0a90941ce5140888db2aa8a38a40429aeeeecb5b8cec69b836",
+     "root": "Solo.Leveling.ARISE.-.Asmar.Arabic.Launcher.v2026.12.05.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
+  },
+  {
+   "id": "solo-leveling-arise-overdrive",
+   "name": "Solo Leveling: ARISE OVERDRIVE",
+   "aliases": [
+    "Solo Leveling: ARISE OVERDRIVE"
+   ],
+   "steam_appid": 2373990,
+   "folder_names": [
+    "Solo Leveling: ARISE OVERDRIVE"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/solo-leveling-arise-overdrive/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Solo.Leveling.ARISE.OVERDRIVE.-.Asmar.Arabic.Launcher.v2026.12.05.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.05.1",
+     "size_mb": 126.6,
+     "sha256": "eb57a3b0a25780f417c46e7070e8a0f89cbaa76134b28139f71cc6122d35a0ed",
+     "root": "Solo.Leveling.ARISE.OVERDRIVE.-.Asmar.Arabic.Launcher.v2026.12.05.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "sons-of-the-forest",
@@ -13029,6 +13664,40 @@
    "tier": 2
   },
   {
+   "id": "the-seven-deadly-sins-origin",
+   "name": "The Seven Deadly Sins: Origin",
+   "aliases": [
+    "The Seven Deadly Sins: Origin"
+   ],
+   "steam_appid": 3679080,
+   "folder_names": [
+    "The Seven Deadly Sins: Origin"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/sds-origin/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Seven.Deadly.Sins.Origin.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.11.22.1",
+     "size_mb": 42.4,
+     "sha256": "e9fa96be63755ff83badbf83ac7a4257576de44e0024eef3112332512e4503c7",
+     "root": "The.Seven.Deadly.Sins.Origin.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
+  },
+  {
    "id": "the-sims-4",
    "name": "The Sims™ 4",
    "aliases": [
@@ -13724,7 +14393,13 @@
      "silent_args": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "warhammer-40-000-dawn-of-war-iv",
@@ -13822,7 +14497,11 @@
     }
    ],
    "tier": 2,
-   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)"
+   "block_reason": "anti-cheat (Steam page, 23 Dec 2026)",
+   "offline": [
+    "قبل ما تشغّل اللعبة: من ستيم اضغط Steam ثم Go Offline، أو افصل النت.",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ]
   },
   {
    "id": "wasteland-2-director-s-cut",
@@ -14013,9 +14692,29 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/where-winds-meet/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.11.2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.11.2",
+     "size_mb": 192.3,
+     "sha256": "d73f0408084683562bb81be54ade4fe36815dc3ee3e6758a933a13ea3a5149fd",
+     "root": "Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.11.2",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
-   "tier": 2
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "windrose",
@@ -14250,6 +14949,40 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "wuthering-waves",
+   "name": "Wuthering Waves",
+   "aliases": [
+    "Wuthering Waves"
+   ],
+   "steam_appid": 3513350,
+   "folder_names": [
+    "Wuthering Waves"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/wuthering-waves/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Wuthering.Waves.-.Asmar.Arabic.Launcher.v2026.12.22.5.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.22.5",
+     "size_mb": 41.3,
+     "sha256": "ae7c963aff146a9fe74884328de8bc670e6e82378f8abf9177f8433ce9712e37",
+     "root": "Wuthering.Waves.-.Asmar.Arabic.Launcher.v2026.12.22.5",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
+   ],
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "xcom-2",
@@ -14679,183 +15412,38 @@
    "tier": 2
   },
   {
-   "id": "echoes-of-the-living",
-   "name": "تعريب إيكوز أوف ذا ليفينغ — Echoes of the Living | أبو يزن",
+   "id": "zenless-zone-zero",
+   "name": "Zenless Zone Zero",
    "aliases": [
-    "تعريب إيكوز أوف ذا ليفينغ — Echoes of the Living | أبو يزن"
+    "Zenless Zone Zero"
    ],
-   "steam_appid": 2173460,
+   "steam_appid": 4162040,
    "folder_names": [
-    "تعريب إيكوز أوف ذا ليفينغ — Echoes of the Living | أبو يزن"
+    "Zenless Zone Zero"
    ],
    "translations": [
     {
-     "team": "keys25",
-     "page": "https://keys25.com/t/echoes-of-the-living/",
-     "download": "https://keys25.com/ar-packs/downloads/EchoesOfTheLiving_Arabic_Setup_V3.zip",
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/zenless-zone-zero/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Zenless.Zone.Zero.-.Asmar.Arabic.Launcher.v2026.12.20.2.zip",
      "kind": "zip",
      "tier": 2,
-     "version": null,
-     "size_mb": 50.9,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "after_kind": null,
-     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "id": "batman-arkham-city",
-   "name": "تعريب باتمان: مدينة أركام — Batman: Arkham City | أبو يزن",
-   "aliases": [
-    "تعريب باتمان: مدينة أركام — Batman: Arkham City | أبو يزن"
-   ],
-   "steam_appid": 200260,
-   "folder_names": [
-    "تعريب باتمان: مدينة أركام — Batman: Arkham City | أبو يزن"
-   ],
-   "translations": [
-    {
-     "team": "keys25",
-     "page": "https://keys25.com/t/batman-arkham-city/",
-     "download": "https://keys25.com/ar-packs/downloads/BatmanArkhamCity_Arabic_Setup.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 15.2,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "after_kind": null,
-     "after_hint": [
-      "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
-      "من خيارات الصوت فعّل «الترجمة» حتى تطلع ترجمة الحوار."
-     ]
-    },
-    {
-     "team": "elite",
-     "page": "https://tareeb-elite.com/games/bmc.html",
-     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-bmc.exe",
-     "kind": "exe",
-     "tier": 2,
-     "version": null,
-     "size_mb": 0.0,
-     "sha256": null,
-     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
+     "version": "2026.12.20.2",
+     "size_mb": 256.3,
+     "sha256": "b7f547fafcc09424ba0ef791d90c59978a2c258359ffa4675ef4b2afff5cfcbb",
+     "root": "Zenless.Zone.Zero.-.Asmar.Arabic.Launcher.v2026.12.20.2",
+     "after_hint": null,
      "steps_hint": null,
-     "silent_args": null,
-     "after_kind": null
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/batman-arkham-city-game-of-the-year-edition/",
-     "download": "https://ta3reebat.net/Tarib_BatmanArkhamCity_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 6.7,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "after_kind": "none",
-     "after_hint": null
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "id": "2-dark-souls-ii",
-   "name": "تعريب دارك سولز 2 — DARK SOULS II | أبو يزن",
-   "aliases": [
-    "تعريب دارك سولز 2 — DARK SOULS II | أبو يزن"
-   ],
-   "steam_appid": 335300,
-   "folder_names": [
-    "تعريب دارك سولز 2 — DARK SOULS II | أبو يزن"
-   ],
-   "translations": [
-    {
-     "team": "keys25",
-     "page": "https://keys25.com/t/dark-souls-2/",
-     "download": "https://keys25.com/ar-packs/downloads/DarkSouls2_Arabic_Setup_V2.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 2.6,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "after_kind": null,
-     "after_hint": "من ستيم: زر يمين على اللعبة ← Properties ← Language، واختر English. العربي يطلع بمكانها."
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "id": "2-resident-evil-2-1998",
-   "name": "تعريب ريزدنت إيفل 2 — Resident Evil 2 (1998) | أبو يزن",
-   "aliases": [
-    "تعريب ريزدنت إيفل 2 — Resident Evil 2 (1998) | أبو يزن"
-   ],
-   "steam_appid": 4249110,
-   "folder_names": [
-    "تعريب ريزدنت إيفل 2 — Resident Evil 2 (1998) | أبو يزن"
-   ],
-   "translations": [
-    {
-     "team": "keys25",
-     "page": "https://keys25.com/t/resident-evil-2/",
-     "download": "https://keys25.com/ar-packs/downloads/ResidentEvil2_Arabic_Setup_V2.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 0.7,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
      "silent_args": null
     }
    ],
-   "tier": 2
-  },
-  {
-   "id": "3-resident-evil-3-nemesis-1999",
-   "name": "تعريب ريزدنت إيفل 3 — Resident Evil 3 Nemesis (1999)",
-   "aliases": [
-    "تعريب ريزدنت إيفل 3 — Resident Evil 3 Nemesis (1999)"
+   "tier": 2,
+   "offline": [
+    "اللعب ويا التعريب بي خطر حظر كل الوقت. إذا حسابك غالي عليك، ألغِ التعريب.",
+    "إذا طلعت رسالة من حماية اللعبة: سدّها، واضغط «إلغاء التعريب»، وبعدها صلّح ملفاتها من ستيم أو من مشغّلها."
    ],
-   "steam_appid": 4249120,
-   "folder_names": [
-    "تعريب ريزدنت إيفل 3 — Resident Evil 3 Nemesis (1999)"
-   ],
-   "translations": [
-    {
-     "team": "keys25",
-     "page": "https://keys25.com/t/resident-evil-3/",
-     "download": "https://keys25.com/ar-packs/downloads/ResidentEvil3_Arabic_Setup.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 9.2,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null
-    }
-   ],
-   "tier": 2
+   "always_online": true,
+   "block_reason": "always online (24 Dec 2026)"
   },
   {
    "id": "afterimage",
@@ -15214,6 +15802,41 @@
     }
    ],
    "tier": 3
+  },
+  {
+   "id": "elden-ring",
+   "name": "ELDEN RING",
+   "aliases": [
+    "ELDEN RING"
+   ],
+   "steam_appid": 1245620,
+   "folder_names": [
+    "ELDEN RING"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/elden-ring/",
+     "download": "https://etrdream.com/game/elden-ring/",
+     "button": "https://files.catbox.moe/cbvk8d.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 120.0,
+     "sha256": null,
+     "into": "Game",
+     "new_folders": [],
+     "after_hint": "شغّل اللعبة دائماً من ملف modengine2_launcher.exe داخل مجلد Game، مو من ستيم.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3,
+   "offline": [
+    "قبل ما تشغّل اللعبة: من ستيم اضغط Steam ثم Go Offline، أو افصل النت.",
+    "قبل ما ترجع للأونلاين: ألغِ التعريب، وسوّي «التحقق من سلامة الملفات» من ستيم."
+   ],
+   "block_reason": "online play (offline only, 24 Dec 2026)"
   },
   {
    "id": "end-of-abyss",

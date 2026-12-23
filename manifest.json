@@ -1,11 +1,11 @@
 {
- "version": "2.22",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.22/ArabicPatchInstaller.exe",
- "exe_sha256": "ed04cb518df0e4dc77e0db37e92be076d07bd539eb383242021e1b7209628dc3",
- "exe_size": 18381016,
- "notes": "البرنامج يجيب آخر التعريبات وحده قبل ما يعرضها، ورسائل أوضح إذا الحماية منعت ملف.",
- "catalog_sha256": "2ff825524da6bcab1d0abe63127b9b171f72ac1645be7120aa78e4a75e863c97",
- "catalog_path": "catalogs/2ff825524da6bcab.json",
- "games": 519,
- "published": "2026-12-24T00:23:56"
+ "version": "2.23",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.23/ArabicPatchInstaller.exe",
+ "exe_sha256": "cb7890b981e03748d200351328becb8bb7cb468f60a6d799b1c81b93ee0ff8a0",
+ "exe_size": 18390190,
+ "notes": "ألعاب جديدة، وتحذير واضح قبل تثبيت تعريب ألعاب الأونلاين.",
+ "catalog_sha256": "0c3134cd49f2fe3101f42d864e29f6a4d037fe619e4c285f816966fd92e13e35",
+ "catalog_path": "catalogs/0c3134cd49f2fe31.json",
+ "games": 532,
+ "published": "2026-12-24T00:37:18"
 }
