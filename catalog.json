@@ -6130,13 +6130,28 @@
    "id": "god-of-war",
    "name": "God of War",
    "aliases": [
-    "God of War"
+    "God of War",
+    "God of War 2018"
    ],
    "steam_appid": 1593500,
    "folder_names": [
     "God of War"
    ],
    "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/god-of-war",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_God_of_War.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 47.4,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English، والعربي يطلع مكانها."
+    },
     {
      "team": "ta3reebat",
      "page": "https://ta3reebat.com/translations/god-of-war/",
@@ -6152,7 +6167,7 @@
      "after_hint": null
     }
    ],
-   "tier": 2
+   "tier": 1
   },
   {
    "id": "gothic-1-remake",
