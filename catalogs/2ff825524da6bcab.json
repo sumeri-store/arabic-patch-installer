@@ -68,84 +68,6 @@
  },
  "games": [
   {
-   "id": "ai-limit",
-   "name": "AI LIMIT",
-   "aliases": [
-    "AI LIMIT"
-   ],
-   "steam_appid": 2407270,
-   "folder_names": [
-    "AI LIMIT"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/ai-limit/",
-     "download": "https://etrdream.com/game/ai-limit/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/AI%20LIMIT_AR.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 76.7,
-     "sha256": null,
-     "into": null,
-     "new_folders": [
-      "dotnet"
-     ],
-     "after_hint": "إذا ما طلع العربي: برنامج الحماية ممكن حذف ملف winhttp.dll من مجلد اللعبة. راسل المتجر قبل ما تطفّي الحماية.",
-     "after_kind": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "amnesia-the-bunker",
-   "name": "Amnesia: The Bunker",
-   "aliases": [
-    "Amnesia: The Bunker"
-   ],
-   "steam_appid": 1944430,
-   "folder_names": [
-    "Amnesia: The Bunker"
-   ],
-   "translations": [
-    {
-     "team": "keys25",
-     "page": "https://keys25.com/t/amnesia-the-bunker/",
-     "download": "https://keys25.com/ar-packs/downloads/AmnesiaTheBunker_Arabic_Setup.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 3.8,
-     "sha256": null,
-     "root": null,
-     "new_folders": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "after_kind": null,
-     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
-    },
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/amnesia-the-bunker/",
-     "download": "https://etrdream.com/game/amnesia-the-bunker/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/Amnesia_etrdream.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 34.0,
-     "sha256": null,
-     "into": null,
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 1
-  },
-  {
    "id": "animal-well",
    "name": "ANIMAL WELL",
    "aliases": [
@@ -169,36 +91,6 @@
      "silent_args": null,
      "after_kind": null,
      "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "bad-north",
-   "name": "Bad North",
-   "aliases": [
-    "Bad North"
-   ],
-   "steam_appid": 688420,
-   "folder_names": [
-    "Bad North"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/bad-north/",
-     "download": "https://etrdream.com/game/bad-north/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/BadNorth_AR@etrdream.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 41.0,
-     "sha256": null,
-     "into": null,
-     "new_folders": [],
-     "after_hint": "من إعدادات اللعبة غيّر اللغة إلى العربية.",
-     "after_kind": null
     }
    ],
    "tier": 1
@@ -352,64 +244,21 @@
      "silent_args": null,
      "after_kind": null,
      "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "cuphead",
-   "name": "Cuphead",
-   "aliases": [
-    "Cuphead"
-   ],
-   "steam_appid": 268910,
-   "folder_names": [
-    "Cuphead"
-   ],
-   "translations": [
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/cuphead/",
-     "download": "https://ta3reebat.net/Tarib_Cuphead_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 17.9,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "after_kind": "none",
-     "after_hint": null
-    },
-    {
-     "team": "arabpatch",
-     "page": "https://arabpatch.com/games/cuphead/",
-     "download": "https://arabpatch.com/download/cuphead-v0.1.7#/cuphead-v0.1.7.zip",
-     "kind": "zip",
-     "tier": 4,
-     "version": "0.1.7",
-     "size_mb": 8.0,
-     "sha256": null,
-     "root": null,
-     "new_folders": [],
-     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
-     "steps_hint": null,
-     "silent_args": null
     },
     {
      "team": "etrdream",
-     "page": "https://etrdream.com/game/cuphead/",
-     "download": "https://etrdream.com/game/cuphead/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/Cuphead_AR_1.3.4%20.zip",
+     "page": "https://etrdream.com/game/celeste/",
+     "download": "https://etrdream.com/game/celeste/",
+     "button": "https://files.catbox.moe/uu72ma.zip",
      "kind": "zip",
      "tier": 3,
      "manual": true,
      "version": null,
-     "size_mb": 86.9,
+     "size_mb": 0.1,
      "sha256": null,
-     "into": "Cuphead_Data",
+     "into": null,
      "new_folders": [],
-     "after_hint": "من قائمة «الخيارات» باللعبة، خلّي «اللغة» على العربية (تتغيّر بالسهم الأيمن والأيسر).",
+     "after_hint": null,
      "after_kind": null
     }
    ],
@@ -455,7 +304,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dishonored-2/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dishonored.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dishonored.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -647,6 +496,49 @@
    "tier": 1
   },
   {
+   "id": "god-of-war",
+   "name": "God of War",
+   "aliases": [
+    "God of War",
+    "God of War 2018"
+   ],
+   "steam_appid": 1593500,
+   "folder_names": [
+    "God of War"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/god-of-war",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_God_of_War.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 47.4,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English، والعربي يطلع مكانها."
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/god-of-war/",
+     "download": "https://ta3reebat.net/Tarib_God_of_War_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 3.9,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
+    }
+   ],
+   "tier": 1
+  },
+  {
    "id": "goodnight-universe",
    "name": "Goodnight Universe",
    "aliases": [
@@ -777,44 +669,6 @@
    "tier": 1
   },
   {
-   "id": "half-life",
-   "name": "Half-Life",
-   "aliases": [
-    "Half-Life"
-   ],
-   "steam_appid": 70,
-   "folder_names": [
-    "Half-Life"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/half-life/",
-     "download": "https://etrdream.com/game/half-life/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/HLSubtitles-ar-1.0.2.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 66.3,
-     "sha256": null,
-     "into": null,
-     "new_folders": [
-      "HLSubtitles",
-      "HLSubtitles_addon",
-      "valve_hd"
-     ],
-     "after_hint": [
-      "سدّ ستيم كامل وافتحه من جديد.",
-      "تلگى لعبة جديدة بآخر مكتبتك اسمها «هاف-لايف» بالعربي. شغّلها هي، مو Half-Life الأصلية.",
-      "من داخلها: الخيارات ← المحتوى ← السماح بمحتوى الإضافات المخصصة."
-     ],
-     "after_kind": null
-    }
-   ],
-   "tier": 1
-  },
-  {
    "id": "hollow-knight",
    "name": "Hollow Knight",
    "aliases": [
@@ -854,17 +708,6 @@
      "after_hint": null
     },
     {
-     "team": "arablocn",
-     "page": "https://arablocn.com/hollow-knight/",
-     "download": "https://arablocn.com/hollow-knight/",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": null,
-     "sha256": null
-    },
-    {
      "team": "arabpatch",
      "page": "https://arabpatch.com/games/hollow-knight/",
      "download": "https://arabpatch.com/download/hollow-knight-v2.0.1#/hollow-knight-v2.0.1.zip",
@@ -878,6 +721,17 @@
      "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/hollow-knight/",
+     "download": "https://arablocn.com/hollow-knight/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     },
     {
      "team": "etrdream",
@@ -894,6 +748,90 @@
      "new_folders": [],
      "after_hint": null,
      "after_kind": null
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "id": "hollow-knight-silksong",
+   "name": "Hollow Knight: Silksong",
+   "aliases": [
+    "Hollow Knight Silksong"
+   ],
+   "steam_appid": 1030300,
+   "folder_names": [
+    "Hollow Knight: Silksong"
+   ],
+   "translations": [
+    {
+     "team": "hesham",
+     "page": "https://arabichesham.com/games/hollow-knight-silksong",
+     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_Hollow_Knight__Silksong.zip",
+     "kind": "zip",
+     "tier": 1,
+     "version": null,
+     "size_mb": 6.9,
+     "sha256": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/hollow-knight-silksong/",
+     "download": "https://ta3reebat.net/Tarib_Silksong_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 11.1,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
+    },
+    {
+     "team": "l10hub",
+     "translator": "علي العجيلي",
+     "page": "https://arabic-l10-hub.pages.dev/translations/hollow-knight-silksong/",
+     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/hollow-knight-silksong-ar-v1.7/Hollow.Knight.Silksong.v1.7.1.Ali.Al-ojeely.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.7",
+     "size_mb": 3.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/hollow-knight-silksong/",
+     "download": "https://arabpatch.com/download/hollow-knight-silksong-v3.0.2#/hollow-knight-silksong-v3.0.2.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "3.0.2",
+     "size_mb": 32.7,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/hollow-knight-silksong-2/",
+     "download": "https://arablocn.com/hollow-knight-silksong-2/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 1
@@ -924,6 +862,22 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/hue/",
+     "download": "https://etrdream.com/game/hue/",
+     "button": "https://files.catbox.moe/09y09c.7z",
+     "kind": "7z",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 1.2,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 1
@@ -952,36 +906,6 @@
      "silent_args": null,
      "after_kind": null,
      "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية»."
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "junji-ito-maniac-an-infinite-gaol",
-   "name": "Junji Ito Maniac: An Infinite Gaol",
-   "aliases": [
-    "Junji Ito Maniac: An Infinite Gaol"
-   ],
-   "steam_appid": 3633250,
-   "folder_names": [
-    "Junji Ito Maniac: An Infinite Gaol"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/junji-ito-maniac-an-infinite-gaol/",
-     "download": "https://etrdream.com/game/junji-ito-maniac-an-infinite-gaol/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/JIM_AR_0.7.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 0.5,
-     "sha256": null,
-     "into": null,
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
     }
    ],
    "tier": 1
@@ -1139,38 +1063,6 @@
    "tier": 1
   },
   {
-   "id": "peak",
-   "name": "PEAK",
-   "aliases": [
-    "PEAK"
-   ],
-   "steam_appid": 3527290,
-   "folder_names": [
-    "PEAK"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/peak/",
-     "download": "https://etrdream.com/game/peak/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/Peak%20ETRD%20v1.3.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 2.3,
-     "sha256": null,
-     "into": null,
-     "new_folders": [
-      "dotnet"
-     ],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 1
-  },
-  {
    "id": "peppered",
    "name": "Peppered",
    "aliases": [
@@ -1272,7 +1164,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/phantom-blade-zero/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Phantom.Blade.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Phantom.Blade.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -1283,17 +1175,6 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
-    },
-    {
-     "team": "arablocn",
-     "page": "https://arablocn.com/phantom-blade-zero/",
-     "download": "https://arablocn.com/phantom-blade-zero/",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": null,
-     "sha256": null
     },
     {
      "team": "arabpatch",
@@ -1309,6 +1190,17 @@
      "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/phantom-blade-zero/",
+     "download": "https://arablocn.com/phantom-blade-zero/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 1
@@ -1398,64 +1290,6 @@
    "tier": 1
   },
   {
-   "id": "silent-hill-f",
-   "name": "SILENT HILL f",
-   "aliases": [
-    "SILENT HILL f"
-   ],
-   "steam_appid": 2947440,
-   "folder_names": [
-    "SILENT HILL f"
-   ],
-   "translations": [
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/silent-hill-f/",
-     "download": "https://ta3reebat.net/Tarib_SilentHillF_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 1.4,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "after_kind": "none",
-     "after_hint": null
-    },
-    {
-     "team": "elite",
-     "page": "https://tareeb-elite.com/games/silenthillf.html",
-     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-silenthillf.exe",
-     "kind": "exe",
-     "tier": 2,
-     "version": null,
-     "size_mb": 0.0,
-     "sha256": null,
-     "after_hint": null,
-     "steps_hint": null,
-     "silent_args": null,
-     "after_kind": "none"
-    },
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/silent-hill-f/",
-     "download": "https://etrdream.com/game/silent-hill-f/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/Silent%20Hill%20f%20v11%20ETRD.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 0.9,
-     "sha256": null,
-     "into": null,
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 1
-  },
-  {
    "id": "silver-pines",
    "name": "Silver Pines",
    "aliases": [
@@ -1511,7 +1345,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/silverpines/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Silver.Pines.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Silver.Pines.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -1562,38 +1396,6 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "super-battle-golf",
-   "name": "Super Battle Golf",
-   "aliases": [
-    "Super Battle Golf"
-   ],
-   "steam_appid": 4069520,
-   "folder_names": [
-    "Super Battle Golf"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/super-battle-golf/",
-     "download": "https://etrdream.com/game/super-battle-golf/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/Super%20Battle%20Golf%20ETRD.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 1.7,
-     "sha256": null,
-     "into": null,
-     "new_folders": [
-      "dotnet"
-     ],
-     "after_hint": null,
-     "after_kind": null
     }
    ],
    "tier": 1
@@ -1654,7 +1456,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/the-outer-worlds-2/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Outer.Worlds.2.-.Asmar.Arabic.Launcher.v2026.12.03.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Outer.Worlds.2.-.Asmar.Arabic.Launcher.v2026.12.03.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.03.1",
@@ -1819,86 +1621,6 @@
    "tier": 1
   },
   {
-   "id": "wuchang-fallen-feathers",
-   "name": "WUCHANG: Fallen Feathers",
-   "aliases": [
-    "Wuchang: Fallen Feathers"
-   ],
-   "steam_appid": 2277560,
-   "folder_names": [
-    "WUCHANG: Fallen Feathers"
-   ],
-   "translations": [
-    {
-     "team": "elite",
-     "page": "https://tareeb-elite.com/games/wuchang.html",
-     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-wuchang.exe",
-     "kind": "exe",
-     "tier": 2,
-     "version": null,
-     "size_mb": 0.0,
-     "sha256": null,
-     "after_hint": null,
-     "steps_hint": null,
-     "silent_args": null,
-     "after_kind": "none"
-    },
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/wuchang-fallen-feathers/",
-     "download": "https://etrdream.com/game/wuchang-fallen-feathers/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/Wuchang_etrdream_AR_1.0.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 5.5,
-     "sha256": null,
-     "into": null,
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "id": "yumenikki-dream-diary",
-   "name": "YUMENIKKI -DREAM DIARY-",
-   "aliases": [
-    "YUMENIKKI -DREAM DIARY"
-   ],
-   "steam_appid": 774811,
-   "folder_names": [
-    "YUMENIKKI -DREAM DIARY-"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/yumenikki-dream-diary/",
-     "download": "https://etrdream.com/game/yumenikki-dream-diary/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/DreamDiary_AR.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 51.2,
-     "sha256": null,
-     "into": null,
-     "new_folders": [
-      "AutoTranslator",
-      "MelonLoader",
-      "Mods",
-      "UserData",
-      "UserLibs"
-     ],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 1
-  },
-  {
    "id": "007-first-light",
    "name": "007 First Light",
    "aliases": [
@@ -1940,7 +1662,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/007-first-light/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/007.First.Light.-.Asmar.Arabic.Launcher.v2026.12.12.2.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/007.First.Light.-.Asmar.Arabic.Launcher.v2026.12.12.2.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.12.2",
@@ -2108,7 +1830,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/a-way-out/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/A.Way.Out.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/A.Way.Out.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -2202,7 +1924,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/against-the-storm/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Against.the.Storm.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Against.the.Storm.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.18.1",
@@ -2282,7 +2004,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/alabaster/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Alabaster.Dawn.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Alabaster.Dawn.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -2353,6 +2075,52 @@
    "tier": 2
   },
   {
+   "id": "amnesia-the-bunker",
+   "name": "Amnesia: The Bunker",
+   "aliases": [
+    "Amnesia: The Bunker"
+   ],
+   "steam_appid": 1944430,
+   "folder_names": [
+    "Amnesia: The Bunker"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/amnesia-the-bunker/",
+     "download": "https://keys25.com/ar-packs/downloads/AmnesiaTheBunker_Arabic_Setup.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 3.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null,
+     "after_kind": null,
+     "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/amnesia-the-bunker/",
+     "download": "https://etrdream.com/game/amnesia-the-bunker/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Amnesia_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 34.0,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "aniimo",
    "name": "Aniimo",
    "aliases": [
@@ -2380,7 +2148,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/aniimo/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Aniimo.-.Asmar.Arabic.Launcher.v2026.12.20.3.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Aniimo.-.Asmar.Arabic.Launcher.v2026.12.20.3.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.20.3",
@@ -2407,7 +2175,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/anno-mutationem/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/ANNO.Mutationem.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/ANNO.Mutationem.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -2565,6 +2333,20 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/attack-on-titan-3/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Attack.on.Titan.3.-.Asmar.Arabic.Launcher.v2026.12.11.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.11.1",
+     "size_mb": 588.7,
+     "sha256": "9b7e446664908ed9396e7e6e264ce54f5e4b5465c32d70af8a9005c0ac0b8f8d",
+     "root": "Attack.on.Titan.3.-.Asmar.Arabic.Launcher.v2026.12.11.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -2597,7 +2379,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/baldurs-gate-3/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Baldurs.Gate.3.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Baldurs.Gate.3.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -2820,7 +2602,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/batman-arkham-origins/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Batman.Arkham.Origins.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Batman.Arkham.Origins.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -2893,7 +2675,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/beast-of-reincarnation/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Beast.of.Reincarnation.-.Asmar.Arabic.Launcher.v2026.12.06.2.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Beast.of.Reincarnation.-.Asmar.Arabic.Launcher.v2026.12.06.2.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.06.2",
@@ -3158,7 +2940,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/black-myth-wukong/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Black.Myth.Wukong.-.Asmar.Arabic.Launcher.v2026.12.10.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Black.Myth.Wukong.-.Asmar.Arabic.Launcher.v2026.12.10.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.10.1",
@@ -3222,7 +3004,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/blades-of-fire/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Blades.of.Fire.-.Asmar.Arabic.Launcher.v2026.11.30.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Blades.of.Fire.-.Asmar.Arabic.Launcher.v2026.11.30.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.30.1",
@@ -3604,6 +3386,50 @@
    "tier": 2
   },
   {
+   "id": "code-vein-ii",
+   "name": "CODE VEIN II",
+   "aliases": [
+    "CODE VEIN II"
+   ],
+   "steam_appid": 2362060,
+   "folder_names": [
+    "CODE VEIN II"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/code-vein-ii/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/CODE.VEIN.II.-.Asmar.Arabic.Launcher.v2026.12.21.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.21.1",
+     "size_mb": 31.5,
+     "sha256": "3d78f8d234c8dbee5e141de5b8049e015df886234c65e05053f3ef1d3040793b",
+     "root": "CODE.VEIN.II.-.Asmar.Arabic.Launcher.v2026.12.21.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/code-vein-ii/",
+     "download": "https://etrdream.com/game/code-vein-ii/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/CVII_AR@etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 2.4,
+     "sha256": null,
+     "into": "CodeVein2/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "command-conquer-red-alert-2-and-yuri-s-revenge",
    "name": "Command & Conquer Red Alert™ 2 and Yuri’s Revenge™",
    "aliases": [
@@ -3701,7 +3527,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/control-resonant/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/CONTROL.Resonant.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/CONTROL.Resonant.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -3712,6 +3538,17 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/control-resonant/",
+     "download": "https://arablocn.com/control-resonant/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -3966,6 +3803,65 @@
    "tier": 2
   },
   {
+   "id": "cuphead",
+   "name": "Cuphead",
+   "aliases": [
+    "Cuphead"
+   ],
+   "steam_appid": 268910,
+   "folder_names": [
+    "Cuphead"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/cuphead/",
+     "download": "https://ta3reebat.net/Tarib_Cuphead_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 17.9,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/cuphead/",
+     "download": "https://arabpatch.com/download/cuphead-v0.1.7#/cuphead-v0.1.7.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "0.1.7",
+     "size_mb": 8.0,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/cuphead/",
+     "download": "https://etrdream.com/game/cuphead/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Cuphead_AR_1.3.4%20.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 86.9,
+     "sha256": null,
+     "into": "Cuphead_Data",
+     "new_folders": [],
+     "after_hint": "من قائمة «الخيارات» باللعبة، خلّي «اللغة» على العربية (تتغيّر بالسهم الأيمن والأيسر).",
+     "after_kind": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "dark-souls-iii",
    "name": "DARK SOULS™ III",
    "aliases": [
@@ -4077,6 +3973,22 @@
      "silent_args": null,
      "after_kind": null,
      "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها."
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/darq-complete-edition/",
+     "download": "https://etrdream.com/game/darq-complete-edition/",
+     "button": "https://files.catbox.moe/ln6hod.7z",
+     "kind": "7z",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 57.7,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": "خلّي لغة اللعبة English.",
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -4435,7 +4347,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/deus-ex-human-revolution-dc/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Deus.Ex.Human.Revolution.Director.s.Cut.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Deus.Ex.Human.Revolution.Director.s.Cut.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -4477,7 +4389,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/deus-ex-mankind-divided/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Deus.Ex.Mankind.Divided.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Deus.Ex.Mankind.Divided.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -4618,7 +4530,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/digimon-time-stranger/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Digimon.Story.Time.Stranger.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Digimon.Story.Time.Stranger.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -4673,7 +4585,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/directive-8020/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Directive.8020.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Directive.8020.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -4743,7 +4655,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dishonored/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dishonored.-.Asmar.Arabic.Launcher.v2026.11.26.4.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dishonored.-.Asmar.Arabic.Launcher.v2026.11.26.4.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.26.4",
@@ -4797,7 +4709,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dispatch/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dispatch.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dispatch.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -4855,7 +4767,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/divinity-original-sin-ee/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Divinity.Original.Sin.Enhanced.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Divinity.Original.Sin.Enhanced.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -4899,7 +4811,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/divinity-original-sin-2/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Divinity.Original.Sin.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Divinity.Original.Sin.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -4999,7 +4911,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dragon-age-ii/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dragon.Age.II.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dragon.Age.II.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -5029,13 +4941,69 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dragon-age-origins/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dragon.Age.Origins.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dragon.Age.Origins.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
      "size_mb": 68.4,
      "sha256": "3b1fcdf34e46d01677cf30490b13b1c4c1ead33845c7b8c98ad27b74991927af",
      "root": "Dragon.Age.Origins.Ultimate.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dragon-quest-i-ii-hd-2d-remake",
+   "name": "DRAGON QUEST I & II HD-2D Remake",
+   "aliases": [
+    "DRAGON QUEST I & II HD-2D Remake"
+   ],
+   "steam_appid": 2893570,
+   "folder_names": [
+    "DRAGON QUEST I & II HD-2D Remake"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dragon-quest-i-ii-hd-2d-remake/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/DRAGON.QUEST.I.and.II.HD-2D.Remake.-.Asmar.Arabic.Launcher.v2026.12.21.2.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.21.2",
+     "size_mb": 122.8,
+     "sha256": "d96156b7f1b881b3e0ad18fd9d13888a2342181491b4f01bfef2c686016fb57a",
+     "root": "DRAGON.QUEST.I.&.II.HD-2D.Remake.-.Asmar.Arabic.Launcher.v2026.12.21.2",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "dragon-quest-iii-hd-2d-remake",
+   "name": "DRAGON QUEST III HD-2D Remake",
+   "aliases": [
+    "DRAGON QUEST III HD-2D Remake"
+   ],
+   "steam_appid": 2701660,
+   "folder_names": [
+    "DRAGON QUEST III HD-2D Remake"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/dragon-quest-iii-hd-2d-remake/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/DRAGON.QUEST.III.HD-2D.Remake.-.Asmar.Arabic.Launcher.v2026.12.20.3.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.20.3",
+     "size_mb": 30.1,
+     "sha256": "0ecf8c27ff29febb68eb7c00884a183ccd16538f62b219c15380473aba94ecc3",
+     "root": "DRAGON.QUEST.III.HD-2D.Remake.-.Asmar.Arabic.Launcher.v2026.12.20.3",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -5055,7 +5023,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dragon-quest-vii-reimagined/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/DRAGON.QUEST.VII.Reimagined.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/DRAGON.QUEST.VII.Reimagined.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -5082,7 +5050,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dragons-dogma-dark-arisen/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dragons.Dogma.Dark.Arisen.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dragons.Dogma.Dark.Arisen.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -5110,7 +5078,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dragonsword-awakening/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/DragonSword.Awakening.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/DragonSword.Awakening.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -5247,7 +5215,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dumpster-gang/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dumpster.Gang.-.Asmar.Arabic.Launcher.v2026.12.11.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dumpster.Gang.-.Asmar.Arabic.Launcher.v2026.12.11.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.11.1",
@@ -5258,6 +5226,34 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": "none"
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "duskfade",
+   "name": "Duskfade",
+   "aliases": [
+    "Duskfade"
+   ],
+   "steam_appid": 2542020,
+   "folder_names": [
+    "Duskfade"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/duskfade/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Duskfade.-.Asmar.Arabic.Launcher.v2026.12.17.3.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.17.3",
+     "size_mb": 40.1,
+     "sha256": "f680186789f354c722c3a027701c870ba33857fdc8368d1160f7e4e9a1157fd1",
+     "root": "Duskfade.-.Asmar.Arabic.Launcher.v2026.12.17.3",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -5291,7 +5287,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dying-light/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Dying.Light.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dying.Light.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.18.1",
@@ -5345,7 +5341,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/echoes-of-the-end-enhanced-edition/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Echoes.of.the.End.Enhanced.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Echoes.of.the.End.Enhanced.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -5531,7 +5527,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/fallout-4/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Fallout.4.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Fallout.4.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -5573,7 +5569,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/fallout-76/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Fallout.76.-.Asmar.Arabic.Launcher.v2026.12.07.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Fallout.76.-.Asmar.Arabic.Launcher.v2026.12.07.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.07.1",
@@ -5873,7 +5869,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/final-fantasy-vii-rebirth/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/FINAL.FANTASY.VII.REBIRTH.-.Asmar.Arabic.Launcher.v2026.11.28.6.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/FINAL.FANTASY.VII.REBIRTH.-.Asmar.Arabic.Launcher.v2026.11.28.6.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.28.6",
@@ -5883,6 +5879,17 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/final-fantasy-vii-rebirth/",
+     "download": "https://arablocn.com/final-fantasy-vii-rebirth/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -5915,7 +5922,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/final-fantasy-vii-remake-intergrade/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/FINAL.FANTASY.VII.REMAKE.INTERGRADE.-.Asmar.Arabic.Launcher.v2026.12.03.2.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/FINAL.FANTASY.VII.REMAKE.INTERGRADE.-.Asmar.Arabic.Launcher.v2026.12.03.2.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.03.2",
@@ -5971,7 +5978,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/ffxv-windows-edition/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/FINAL.FANTASY.XV.WINDOWS.EDITION.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/FINAL.FANTASY.XV.WINDOWS.EDITION.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.18.1",
@@ -6127,49 +6134,6 @@
    "tier": 2
   },
   {
-   "id": "god-of-war",
-   "name": "God of War",
-   "aliases": [
-    "God of War",
-    "God of War 2018"
-   ],
-   "steam_appid": 1593500,
-   "folder_names": [
-    "God of War"
-   ],
-   "translations": [
-    {
-     "team": "hesham",
-     "page": "https://arabichesham.com/games/god-of-war",
-     "download": "https://github.com/7akeem0/Arabic_Hesham-Downloads/releases/download/localizations-2026-09/Arabic_Hesham_God_of_War.zip",
-     "kind": "zip",
-     "tier": 1,
-     "version": null,
-     "size_mb": 47.4,
-     "sha256": null,
-     "steps_hint": null,
-     "silent_args": null,
-     "after_kind": null,
-     "after_hint": "خلّي لغة اللعبة English، والعربي يطلع مكانها."
-    },
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/god-of-war/",
-     "download": "https://ta3reebat.net/Tarib_God_of_War_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 3.9,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "after_kind": "none",
-     "after_hint": null
-    }
-   ],
-   "tier": 1
-  },
-  {
    "id": "gothic-1-remake",
    "name": "Gothic 1 Remake",
    "aliases": [],
@@ -6181,7 +6145,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/gothic-1-remake/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Gothic.1.Remake.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Gothic.1.Remake.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -6253,7 +6217,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/granblue-fantasy-relink/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Granblue.Fantasy.Relink.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Granblue.Fantasy.Relink.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -6512,7 +6476,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/greedfall/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/GreedFall.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/GreedFall.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -6774,7 +6738,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/hela/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Hela.-.Asmar.Arabic.Launcher.v2026.12.14.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Hela.-.Asmar.Arabic.Launcher.v2026.12.14.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.14.1",
@@ -6947,76 +6911,6 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "id": "hollow-knight-silksong",
-   "name": "Hollow Knight: Silksong",
-   "aliases": [
-    "Hollow Knight Silksong"
-   ],
-   "steam_appid": 1030300,
-   "folder_names": [
-    "Hollow Knight: Silksong"
-   ],
-   "translations": [
-    {
-     "team": "ta3reebat",
-     "page": "https://ta3reebat.com/translations/hollow-knight-silksong/",
-     "download": "https://ta3reebat.net/Tarib_Silksong_Installer.zip",
-     "kind": "zip",
-     "tier": 2,
-     "version": null,
-     "size_mb": 11.1,
-     "sha256": null,
-     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
-     "silent_args": null,
-     "after_kind": "none",
-     "after_hint": null
-    },
-    {
-     "team": "arablocn",
-     "page": "https://arablocn.com/hollow-knight-silksong-2/",
-     "download": "https://arablocn.com/hollow-knight-silksong-2/",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": null,
-     "sha256": null
-    },
-    {
-     "team": "l10hub",
-     "translator": "علي العجيلي",
-     "page": "https://arabic-l10-hub.pages.dev/translations/hollow-knight-silksong/",
-     "download": "https://github.com/AliAl-ojeely/Arabic-L10-Hub/releases/download/hollow-knight-silksong-ar-v1.7/Hollow.Knight.Silksong.v1.7.1.Ali.Al-ojeely.zip",
-     "kind": "zip",
-     "tier": 4,
-     "version": "1.7",
-     "size_mb": 3.5,
-     "sha256": null,
-     "root": null,
-     "new_folders": [],
-     "after_hint": null,
-     "steps_hint": null,
-     "silent_args": null
-    },
-    {
-     "team": "arabpatch",
-     "page": "https://arabpatch.com/games/hollow-knight-silksong/",
-     "download": "https://arabpatch.com/download/hollow-knight-silksong-v3.0.2#/hollow-knight-silksong-v3.0.2.zip",
-     "kind": "zip",
-     "tier": 4,
-     "version": "3.0.2",
-     "size_mb": 32.7,
-     "sha256": null,
-     "root": null,
-     "new_folders": [],
-     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
-     "steps_hint": null,
-     "silent_args": null
     }
    ],
    "tier": 2
@@ -7206,7 +7100,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/inazuma/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/INAZUMA.ELEVEN.Victory.Road.-.Asmar.Arabic.Launcher.v2026.12.10.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/INAZUMA.ELEVEN.Victory.Road.-.Asmar.Arabic.Launcher.v2026.12.10.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.10.1",
@@ -7258,7 +7152,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/inzoi/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/inZOI.-.Asmar.Arabic.Launcher.v2026.12.21.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/inZOI.-.Asmar.Arabic.Launcher.v2026.12.21.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.21.1",
@@ -7333,7 +7227,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/it-takes-two/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/It.Takes.Two.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/It.Takes.Two.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -7532,7 +7426,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/kingdom-come-deliverance/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Kingdom.Come.Deliverance.-.Asmar.Arabic.Launcher.v2026.12.13.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Kingdom.Come.Deliverance.-.Asmar.Arabic.Launcher.v2026.12.13.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.13.1",
@@ -7592,7 +7486,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/kingdom-come-deliverance-ii/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Kingdom.Come.Deliverance.II.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Kingdom.Come.Deliverance.II.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -7649,7 +7543,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/layers-of-fear/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Layers.of.Fear.-.Asmar.Arabic.Launcher.v2026.12.03.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Layers.of.Fear.-.Asmar.Arabic.Launcher.v2026.12.03.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.03.1",
@@ -7786,7 +7680,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/life-is-strange-reunion/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Life.is.Strange.Reunion.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Life.is.Strange.Reunion.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -8213,7 +8107,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/mafia-the-old-country/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Mafia.The.Old.Country.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Mafia.The.Old.Country.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -8336,7 +8230,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/mass-effect-andromeda/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Mass.Effect.Andromeda.-.Asmar.Arabic.Launcher.v2026.12.09.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Mass.Effect.Andromeda.-.Asmar.Arabic.Launcher.v2026.12.09.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.09.1",
@@ -8378,7 +8272,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/mass-effect-legendary-edition/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Mass.Effect.Legendary.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Mass.Effect.Legendary.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -8697,7 +8591,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/moomintroll/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Moomintroll.Winter.s.Warmth.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Moomintroll.Winter.s.Warmth.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -8767,7 +8661,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/mortal-shell-ii/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Mortal.Shell.II.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Mortal.Shell.II.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -8873,7 +8767,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/my-hero-academia-alls-justice/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/MY.HERO.ACADEMIA.Alls.Justice.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/MY.HERO.ACADEMIA.Alls.Justice.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -8958,7 +8852,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/ni-no-kuni-remastered/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Ni.no.Kuni.Wrath.of.the.White.Witch.Remastered.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Ni.no.Kuni.Wrath.of.the.White.Witch.Remastered.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -8987,7 +8881,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/ni-no-kuni-ii-revenant-kingdom/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Ni.no.Kuni.II.Revenant.Kingdom.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Ni.no.Kuni.II.Revenant.Kingdom.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -9037,6 +8931,24 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/nier-replicant-ver-1-22474487139/",
+     "download": "https://etrdream.com/game/nier-replicant-ver-1-22474487139/",
+     "button": "https://files.catbox.moe/7fdfjl.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 27.1,
+     "sha256": null,
+     "into": null,
+     "new_folders": [
+      "SK_Res"
+     ],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9093,6 +9005,22 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/nier-automata/",
+     "download": "https://etrdream.com/game/nier-automata/",
+     "button": "https://files.catbox.moe/e5cl64.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 68.4,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -9266,7 +9194,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/neverness-to-everness/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/NTE.Neverness.to.Everness.-.Asmar.Arabic.Launcher.v2026.12.17.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/NTE.Neverness.to.Everness.-.Asmar.Arabic.Launcher.v2026.12.17.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.17.1",
@@ -9348,7 +9276,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/one-piece-pirate-warriors-4/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/ONE.PIECE.PIRATE.WARRIORS.4.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/ONE.PIECE.PIRATE.WARRIORS.4.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.18.1",
@@ -9789,7 +9717,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/pathfinder-kingmaker/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Pathfinder.Kingmaker.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Pathfinder.Kingmaker.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -9815,7 +9743,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/pathfinder-wotr-ee/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Pathfinder.Wrath.of.the.Righteous.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Pathfinder.Wrath.of.the.Righteous.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -9886,7 +9814,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/persona-3-reload/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Persona.3.Reload.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Persona.3.Reload.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -9912,7 +9840,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/persona-4-golden/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Persona.4.Golden.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Persona.4.Golden.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -9955,7 +9883,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/persona-5-royal/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Persona.5.Royal.-.Asmar.Arabic.Launcher.v2026.12.16.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Persona.5.Royal.-.Asmar.Arabic.Launcher.v2026.12.16.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.16.1",
@@ -10857,7 +10785,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/saints-row/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Saints.Row.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Saints.Row.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -11353,6 +11281,102 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": "none"
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/silent-hill-2-remake/",
+     "download": "https://arablocn.com/silent-hill-2-remake/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/silent-hill-2-2024/",
+     "download": "https://etrdream.com/game/silent-hill-2-2024/",
+     "button": "https://files.catbox.moe/8ki7hb.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 4.9,
+     "sha256": null,
+     "into": "SHProto/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "silent-hill-f",
+   "name": "SILENT HILL f",
+   "aliases": [
+    "SILENT HILL f"
+   ],
+   "steam_appid": 2947440,
+   "folder_names": [
+    "SILENT HILL f"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/silent-hill-f/",
+     "download": "https://ta3reebat.net/Tarib_SilentHillF_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 1.4,
+     "sha256": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null,
+     "after_kind": "none",
+     "after_hint": null
+    },
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/silenthillf.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-silenthillf.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "after_kind": "none"
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/silent-hill-f/",
+     "download": "https://etrdream.com/game/silent-hill-f/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Silent%20Hill%20f%20v11%20ETRD.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.9,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    },
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/silent-hill-f/",
+     "download": "https://arablocn.com/silent-hill-f/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
     }
    ],
    "tier": 2
@@ -11413,7 +11437,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/silent-hill-townfall/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/SILENT.HILL.Townfall.-.Asmar.Arabic.Launcher.v2026.12.20.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/SILENT.HILL.Townfall.-.Asmar.Arabic.Launcher.v2026.12.20.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.20.1",
@@ -11762,7 +11786,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/soulcalibur6/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/SOULCALIBUR.VI.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/SOULCALIBUR.VI.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -11836,7 +11860,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/split-fiction/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Split.Fiction.-.Asmar.Arabic.Launcher.v2026.11.27.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Split.Fiction.-.Asmar.Arabic.Launcher.v2026.11.27.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.27.1",
@@ -11864,7 +11888,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/star-wars-jedi-survivor/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/STAR.WARS.Jedi.Survivor.-.Asmar.Arabic.Launcher.v2026.11.30.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/STAR.WARS.Jedi.Survivor.-.Asmar.Arabic.Launcher.v2026.11.30.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.30.1",
@@ -11959,6 +11983,20 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    },
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/starfield/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Starfield.-.Asmar.Arabic.Launcher.v2026.12.22.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.22.1",
+     "size_mb": 135.8,
+     "sha256": "72c19e7d9d8b32dea368233d7cf64e0d460e41cbd318618a6e47fde33678efd4",
+     "root": "Starfield.-.Asmar.Arabic.Launcher.v2026.12.22.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -12161,7 +12199,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/stupid-never-dies/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Stupid.Never.Dies.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Stupid.Never.Dies.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -12260,7 +12298,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/subnautica2/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Subnautica.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Subnautica.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -12415,6 +12453,34 @@
    "tier": 2
   },
   {
+   "id": "the-adventures-of-elliot-the-millennium-tales",
+   "name": "The Adventures of Elliot: The Millennium Tales",
+   "aliases": [
+    "The Adventures of Elliot: The Millennium Tales"
+   ],
+   "steam_appid": 3483510,
+   "folder_names": [
+    "The Adventures of Elliot: The Millennium Tales"
+   ],
+   "translations": [
+    {
+     "team": "asmar",
+     "page": "https://asmar-ar.com/games/elliot/",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Adventures.of.Elliot.The.Millennium.Tales.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": "2026.12.18.1",
+     "size_mb": 63.9,
+     "sha256": "e0ee2cb1480cac1e50d9b113da6516789b65dd9f01b3539996231c74d695e5ea",
+     "root": "The.Adventures.of.Elliot.The.Millennium.Tales.-.Asmar.Arabic.Launcher.v2026.12.18.1",
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "the-blood-of-dawnwalker",
    "name": "The Blood of Dawnwalker",
    "aliases": [
@@ -12459,7 +12525,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dawnwalker/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Blood.of.Dawnwalker.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Blood.of.Dawnwalker.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.23.1",
@@ -12569,7 +12635,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/skyrim-special-edition/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Skyrim.Special.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Skyrim.Special.Edition.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -12612,7 +12678,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/the-evil-within/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Evil.Within.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Evil.Within.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -12668,7 +12734,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/evil-within-2/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Evil.Within.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Evil.Within.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -12753,7 +12819,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/the-last-of-us-part-i/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Last.of.Us.Part.I.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Last.of.Us.Part.I.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -12796,7 +12862,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/the-last-of-us-part-ii-remastered/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Last.of.Us.Part.II.Remastered.-.Asmar.Arabic.Launcher.v2026.11.28.2.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Last.of.Us.Part.II.Remastered.-.Asmar.Arabic.Launcher.v2026.11.28.2.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.28.2",
@@ -12839,7 +12905,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/trails-from-zero/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Legend.of.Heroes.Trails.from.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Legend.of.Heroes.Trails.from.Zero.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -12866,7 +12932,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/trails-sky-3rd/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Legend.of.Heroes.Trails.in.the.Sky.the.3rd.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Legend.of.Heroes.Trails.in.the.Sky.the.3rd.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -12920,7 +12986,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/the-outer-worlds-spacers-choice/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Outer.Worlds.Spacer.s.Choice.Edition.-.Asmar.Arabic.Launcher.v2026.12.09.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Outer.Worlds.Spacer.s.Choice.Edition.-.Asmar.Arabic.Launcher.v2026.12.09.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.09.1",
@@ -12948,7 +13014,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/the-saboteur/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/The.Saboteur.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Saboteur.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -13114,7 +13180,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/thronebreaker/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Thronebreaker.The.Witcher.Tales.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Thronebreaker.The.Witcher.Tales.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -13141,7 +13207,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/total-conflict-resistance/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Total.Conflict.Resistance.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Total.Conflict.Resistance.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -13311,7 +13377,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/trails-sky-1st/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Trails.in.the.Sky.1st.Chapter.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Trails.in.the.Sky.1st.Chapter.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -13353,7 +13419,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/trails-sky-2nd/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Trails.in.the.Sky.2nd.Chapter.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Trails.in.the.Sky.2nd.Chapter.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -13618,7 +13684,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/wandering-sword/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Wandering.Sword.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Wandering.Sword.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -13688,7 +13754,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/warhammer-40000-dawn-of-war-iv/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Warhammer.40.000.Dawn.of.War.IV.-.Asmar.Arabic.Launcher.v2026.12.12.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Warhammer.40.000.Dawn.of.War.IV.-.Asmar.Arabic.Launcher.v2026.12.12.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.12.1",
@@ -13715,7 +13781,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/wh40k-rogue-trader/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Warhammer.40.000.Rogue.Trader.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Warhammer.40.000.Rogue.Trader.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -13772,7 +13838,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/wasteland-2/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Wasteland.2.-.Asmar.Arabic.Launcher.v2026.11.29.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Wasteland.2.-.Asmar.Arabic.Launcher.v2026.11.29.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.29.1",
@@ -13798,7 +13864,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/wasteland-3/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Wasteland.3.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Wasteland.3.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -13852,13 +13918,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/we-happy-few/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/We.Happy.Few.-.Asmar.Arabic.Launcher.v2026.12.10.3.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/We.Happy.Few.-.Asmar.Arabic.Launcher.v2026.12.23.3.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.10.3",
-     "size_mb": 753.7,
-     "sha256": "ff6327686b8e0b096448136eaa1efbf0247fad9321a88cccb51bc130270f23d1",
-     "root": "We.Happy.Few.-.Asmar.Arabic.Launcher.v2026.12.10.3",
+     "version": "2026.12.23.3",
+     "size_mb": 753.8,
+     "sha256": "062e4023238d6210c8316cb1bb253026a5a8fcbafa39c8c6af8bd6a1cf20db5e",
+     "root": "We.Happy.Few.-.Asmar.Arabic.Launcher.v2026.12.23.3",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
@@ -13963,7 +14029,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/windrose/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Windrose.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Windrose.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -13989,7 +14055,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/wo-long/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Wo.Long.Fallen.Dynasty.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Wo.Long.Fallen.Dynasty.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -14127,7 +14193,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/workers-resources/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Workers.Resources.Soviet.Republic.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Workers.Resources.Soviet.Republic.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -14137,6 +14203,50 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "wuchang-fallen-feathers",
+   "name": "WUCHANG: Fallen Feathers",
+   "aliases": [
+    "Wuchang: Fallen Feathers"
+   ],
+   "steam_appid": 2277560,
+   "folder_names": [
+    "WUCHANG: Fallen Feathers"
+   ],
+   "translations": [
+    {
+     "team": "elite",
+     "page": "https://tareeb-elite.com/games/wuchang.html",
+     "download": "https://tareeb-elite.com/dl/Tareeb-Elite-wuchang.exe",
+     "kind": "exe",
+     "tier": 2,
+     "version": null,
+     "size_mb": 0.0,
+     "sha256": null,
+     "after_hint": null,
+     "steps_hint": null,
+     "silent_args": null,
+     "after_kind": "none"
+    },
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/wuchang-fallen-feathers/",
+     "download": "https://etrdream.com/game/wuchang-fallen-feathers/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Wuchang_etrdream_AR_1.0.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 5.5,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 2
@@ -14227,7 +14337,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/yakuza-0-directors-cut/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.0.Directors.Cut.-.Asmar.Arabic.Launcher.v2026.12.05.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Yakuza.0.Directors.Cut.-.Asmar.Arabic.Launcher.v2026.12.05.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.12.05.1",
@@ -14269,7 +14379,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/yakuza-3-remastered/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.3.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Yakuza.3.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.23.1",
@@ -14312,7 +14422,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/yakuza-4-remastered/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.4.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Yakuza.4.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.23.1",
@@ -14355,7 +14465,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/yakuza-5-remastered/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.5.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.3.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Yakuza.5.Remastered.-.Asmar.Arabic.Launcher.v2026.11.23.3.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.23.3",
@@ -14398,7 +14508,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/yakuza-6-the-song-of-life/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.6.The.Song.of.Life.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Yakuza.6.The.Song.of.Life.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.22.1",
@@ -14469,7 +14579,7 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/yakuza-kiwami-2/",
-     "download": "https://github.com/a735622603-collab/asmar-downloads/releases/download/launchers/Yakuza.Kiwami.2.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Yakuza.Kiwami.2.-.Asmar.Arabic.Launcher.v2026.11.23.1.zip",
      "kind": "zip",
      "tier": 2,
      "version": "2026.11.23.1",
@@ -14748,6 +14858,68 @@
    "tier": 2
   },
   {
+   "id": "afterimage",
+   "name": "Afterimage",
+   "aliases": [
+    "Afterimage"
+   ],
+   "steam_appid": 1701520,
+   "folder_names": [
+    "Afterimage"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/afterimage/",
+     "download": "https://etrdream.com/game/afterimage/",
+     "button": "https://files.catbox.moe/o44uqk.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.5,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": "شغّل اللعبة من ملف Afterimage_ar.bat الموجود بمجلد اللعبة، مو من ستيم مباشرة.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "ai-limit",
+   "name": "AI LIMIT",
+   "aliases": [
+    "AI LIMIT"
+   ],
+   "steam_appid": 2407270,
+   "folder_names": [
+    "AI LIMIT"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/ai-limit/",
+     "download": "https://etrdream.com/game/ai-limit/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/AI%20LIMIT_AR.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 76.7,
+     "sha256": null,
+     "into": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "after_hint": "إذا ما طلع العربي: برنامج الحماية ممكن حذف ملف winhttp.dll من مجلد اللعبة. راسل المتجر قبل ما تطفّي الحماية.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
    "id": "alan-wake-2",
    "name": "Alan Wake 2",
    "aliases": [
@@ -14804,6 +14976,246 @@
    "tier": 3
   },
   {
+   "id": "bad-north",
+   "name": "Bad North",
+   "aliases": [
+    "Bad North"
+   ],
+   "steam_appid": 688420,
+   "folder_names": [
+    "Bad North"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/bad-north/",
+     "download": "https://etrdream.com/game/bad-north/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/BadNorth_AR@etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 41.0,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": "من إعدادات اللعبة غيّر اللغة إلى العربية.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "bright-memory",
+   "name": "Bright Memory",
+   "aliases": [
+    "Bright Memory"
+   ],
+   "steam_appid": 955050,
+   "folder_names": [
+    "Bright Memory"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/bright-memory/",
+     "download": "https://etrdream.com/game/bright-memory/",
+     "button": "https://files.catbox.moe/lbwt36.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.7,
+     "sha256": null,
+     "into": "BrightMemory_EP1/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "bright-memory-infinite",
+   "name": "Bright Memory: Infinite",
+   "aliases": [
+    "Bright Memory: Infinite"
+   ],
+   "steam_appid": 1178830,
+   "folder_names": [
+    "Bright Memory: Infinite"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/bright-memory-infinite/",
+     "download": "https://etrdream.com/game/bright-memory-infinite/",
+     "button": "https://files.catbox.moe/rmsux5.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.6,
+     "sha256": null,
+     "into": "BrightMemoryInfinite/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "clair-obscur-expedition-33",
+   "name": "Clair Obscur: Expedition 33",
+   "aliases": [
+    "Clair Obscur: Expedition 33"
+   ],
+   "steam_appid": 1903340,
+   "folder_names": [
+    "Clair Obscur: Expedition 33"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/clair-obscur-expedition-33/",
+     "download": "https://etrdream.com/game/clair-obscur-expedition-33/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Expedition_33_ETRD_v2.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 9.2,
+     "sha256": null,
+     "into": "Sandfall/Content/Paks",
+     "new_folders": [],
+     "after_hint": "من إعدادات اللعبة غيّر اللغة إلى العربية.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "code-vein",
+   "name": "CODE VEIN",
+   "aliases": [
+    "CODE VEIN"
+   ],
+   "steam_appid": 678960,
+   "folder_names": [
+    "CODE VEIN"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/code-vein/",
+     "download": "https://etrdream.com/game/code-vein/",
+     "button": "https://files.catbox.moe/dny4s1.7z",
+     "kind": "7z",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 2.1,
+     "sha256": null,
+     "into": "CodeVein/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "crymachina",
+   "name": "CRYMACHINA",
+   "aliases": [
+    "CRYMACHINA"
+   ],
+   "steam_appid": 2258500,
+   "folder_names": [
+    "CRYMACHINA"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/crymachina/",
+     "download": "https://etrdream.com/game/crymachina/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/CRYMACHINA_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 1.5,
+     "sha256": null,
+     "into": "machina/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "death-s-door",
+   "name": "Death's Door",
+   "aliases": [
+    "Death's Door"
+   ],
+   "steam_appid": 894020,
+   "folder_names": [
+    "Death's Door"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/deaths-door/",
+     "download": "https://etrdream.com/game/deaths-door/",
+     "button": "https://files.catbox.moe/ickv23.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 1.6,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "dolls-nest",
+   "name": "Dolls Nest",
+   "aliases": [
+    "Dolls Nest"
+   ],
+   "steam_appid": 1839430,
+   "folder_names": [
+    "Dolls Nest"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/dolls-nest/",
+     "download": "https://etrdream.com/game/dolls-nest/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/DollsNest_etrdream_AR.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 1.4,
+     "sha256": null,
+     "into": "DollsNest/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
    "id": "end-of-abyss",
    "name": "End of Abyss",
    "aliases": [
@@ -14824,6 +15236,222 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "fez",
+   "name": "FEZ",
+   "aliases": [
+    "FEZ"
+   ],
+   "steam_appid": 224760,
+   "folder_names": [
+    "FEZ"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/fez/",
+     "download": "https://etrdream.com/game/fez/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/FEZ_AR.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 13.1,
+     "sha256": null,
+     "into": "Content",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "half-life",
+   "name": "Half-Life",
+   "aliases": [
+    "Half-Life"
+   ],
+   "steam_appid": 70,
+   "folder_names": [
+    "Half-Life"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/half-life/",
+     "download": "https://etrdream.com/game/half-life/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/HLSubtitles-ar-1.0.2.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 66.3,
+     "sha256": null,
+     "into": null,
+     "new_folders": [
+      "HLSubtitles",
+      "HLSubtitles_addon",
+      "valve_hd"
+     ],
+     "after_hint": [
+      "سدّ ستيم كامل وافتحه من جديد.",
+      "تلگى لعبة جديدة بآخر مكتبتك اسمها «هاف-لايف» بالعربي. شغّلها هي، مو Half-Life الأصلية.",
+      "من داخلها: الخيارات ← المحتوى ← السماح بمحتوى الإضافات المخصصة."
+     ],
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "helltaker",
+   "name": "Helltaker",
+   "aliases": [
+    "Helltaker"
+   ],
+   "steam_appid": 1289310,
+   "folder_names": [
+    "Helltaker"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/helltaker/",
+     "download": "https://etrdream.com/game/helltaker/",
+     "button": "https://files.catbox.moe/hmd4ij.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 1.2,
+     "sha256": null,
+     "into": null,
+     "new_folders": [
+      "local",
+      "localHM"
+     ],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "high-on-life-2",
+   "name": "High On Life 2",
+   "aliases": [
+    "High On Life 2"
+   ],
+   "steam_appid": 2069250,
+   "folder_names": [
+    "High On Life 2"
+   ],
+   "translations": [
+    {
+     "team": "arablocn",
+     "page": "https://arablocn.com/high-on-life-2/",
+     "download": "https://arablocn.com/high-on-life-2/",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": null,
+     "sha256": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "junji-ito-maniac-an-infinite-gaol",
+   "name": "Junji Ito Maniac: An Infinite Gaol",
+   "aliases": [
+    "Junji Ito Maniac: An Infinite Gaol"
+   ],
+   "steam_appid": 3633250,
+   "folder_names": [
+    "Junji Ito Maniac: An Infinite Gaol"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/junji-ito-maniac-an-infinite-gaol/",
+     "download": "https://etrdream.com/game/junji-ito-maniac-an-infinite-gaol/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/JIM_AR_0.7.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.5,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "lethal-company",
+   "name": "Lethal Company",
+   "aliases": [
+    "Lethal Company"
+   ],
+   "steam_appid": 1966720,
+   "folder_names": [
+    "Lethal Company"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/lethal-company/",
+     "download": "https://etrdream.com/game/lethal-company/",
+     "button": "https://files.catbox.moe/gfrgdf.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 3.5,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "little-witch-nobeta",
+   "name": "Little Witch Nobeta",
+   "aliases": [
+    "Little Witch Nobeta"
+   ],
+   "steam_appid": 1049890,
+   "folder_names": [
+    "Little Witch Nobeta"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/little-witch-nobeta/",
+     "download": "https://etrdream.com/game/little-witch-nobeta/",
+     "button": "https://files.catbox.moe/bcjhrg.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 27.3,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 3
@@ -14854,6 +15482,312 @@
    "tier": 3
   },
   {
+   "id": "motorslice",
+   "name": "MOTORSLICE",
+   "aliases": [
+    "MOTORSLICE"
+   ],
+   "steam_appid": 2830030,
+   "folder_names": [
+    "MOTORSLICE"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/motorslice/",
+     "download": "https://etrdream.com/game/motorslice/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/MOTORSLICE_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.1,
+     "sha256": null,
+     "into": "MotorSlice/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "ori-and-the-blind-forest-definitive-edition",
+   "name": "Ori and the Blind Forest: Definitive Edition",
+   "aliases": [
+    "Ori and the Blind Forest: Definitive Edition"
+   ],
+   "steam_appid": 387290,
+   "folder_names": [
+    "Ori and the Blind Forest: Definitive Edition"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/ori-and-the-blind-forest/",
+     "download": "https://etrdream.com/game/ori-and-the-blind-forest/",
+     "button": "https://files.catbox.moe/sqyqqj.7z",
+     "kind": "7z",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 12.4,
+     "sha256": null,
+     "into": "oriDE_Data",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "peak",
+   "name": "PEAK",
+   "aliases": [
+    "PEAK"
+   ],
+   "steam_appid": 3527290,
+   "folder_names": [
+    "PEAK"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/peak/",
+     "download": "https://etrdream.com/game/peak/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Peak%20ETRD%20v1.3.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 2.3,
+     "sha256": null,
+     "into": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "r-e-p-o",
+   "name": "R.E.P.O.",
+   "aliases": [
+    "R.E.P.O."
+   ],
+   "steam_appid": 3241660,
+   "folder_names": [
+    "R.E.P.O."
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/r-e-p-o/",
+     "download": "https://etrdream.com/game/r-e-p-o/",
+     "button": "https://files.catbox.moe/zm76dn.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 1.8,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "snake-pass",
+   "name": "Snake Pass",
+   "aliases": [
+    "Snake Pass"
+   ],
+   "steam_appid": 544330,
+   "folder_names": [
+    "Snake Pass"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/snake-pass/",
+     "download": "https://etrdream.com/game/snake-pass/",
+     "button": "https://files.catbox.moe/2lh6al.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 2.9,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "soulstice",
+   "name": "Soulstice",
+   "aliases": [
+    "Soulstice"
+   ],
+   "steam_appid": 1602080,
+   "folder_names": [
+    "Soulstice"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/soulstice/",
+     "download": "https://etrdream.com/game/soulstice/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Soulstice_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 3.7,
+     "sha256": null,
+     "into": "Soulstice/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "stellar-blade",
+   "name": "Stellar Blade",
+   "aliases": [
+    "Stellar Blade"
+   ],
+   "steam_appid": 3489700,
+   "folder_names": [
+    "Stellar Blade"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/stellar-blade/",
+     "download": "https://etrdream.com/game/stellar-blade/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/SB_AR_ETRD.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 2.1,
+     "sha256": null,
+     "into": "SB/Content/Paks",
+     "new_folders": [],
+     "after_hint": "من إعدادات اللعبة غيّر اللغة إلى العربية.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "super-battle-golf",
+   "name": "Super Battle Golf",
+   "aliases": [
+    "Super Battle Golf"
+   ],
+   "steam_appid": 4069520,
+   "folder_names": [
+    "Super Battle Golf"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/super-battle-golf/",
+     "download": "https://etrdream.com/game/super-battle-golf/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/Super%20Battle%20Golf%20ETRD.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 1.7,
+     "sha256": null,
+     "into": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "the-first-berserker-khazan",
+   "name": "The First Berserker: Khazan",
+   "aliases": [
+    "The First Berserker: Khazan"
+   ],
+   "steam_appid": 2680010,
+   "folder_names": [
+    "The First Berserker: Khazan"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/the-first-berserker-khazan/",
+     "download": "https://etrdream.com/game/the-first-berserker-khazan/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/etrdream_Khazan.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 3.5,
+     "sha256": null,
+     "into": "BBQ/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "the-last-faith",
+   "name": "The Last Faith",
+   "aliases": [
+    "The Last Faith"
+   ],
+   "steam_appid": 1274600,
+   "folder_names": [
+    "The Last Faith"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/the-last-faith/",
+     "download": "https://etrdream.com/game/the-last-faith/",
+     "button": "https://files.catbox.moe/8hjser.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 32.9,
+     "sha256": null,
+     "into": null,
+     "new_folders": [
+      "dotnet"
+     ],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
    "id": "the-life-and-suffering-of-sir-brante",
    "name": "The Life and Suffering of Sir Brante",
    "aliases": [
@@ -14874,6 +15808,258 @@
      "version": null,
      "size_mb": null,
      "sha256": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "titan-souls",
+   "name": "Titan Souls",
+   "aliases": [
+    "Titan Souls"
+   ],
+   "steam_appid": 297130,
+   "folder_names": [
+    "Titan Souls"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/titan-souls/",
+     "download": "https://etrdream.com/game/titan-souls/",
+     "button": "https://files.catbox.moe/qkv9oi.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.1,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "ultra-age",
+   "name": "Ultra Age",
+   "aliases": [
+    "Ultra Age"
+   ],
+   "steam_appid": 1683100,
+   "folder_names": [
+    "Ultra Age"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/ultra-age/",
+     "download": "https://etrdream.com/game/ultra-age/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/UltraAge_etrdream.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 18.0,
+     "sha256": null,
+     "into": "PU/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "untitled-goose-game",
+   "name": "Untitled Goose Game",
+   "aliases": [
+    "Untitled Goose Game"
+   ],
+   "steam_appid": 837470,
+   "folder_names": [
+    "Untitled Goose Game"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/untitled-goose-game/",
+     "download": "https://etrdream.com/game/untitled-goose-game/",
+     "button": "https://files.catbox.moe/dxsmgz.7z",
+     "kind": "7z",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 76.5,
+     "sha256": null,
+     "into": "Untitled_Data",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "wing-of-darkness",
+   "name": "Wing of Darkness",
+   "aliases": [
+    "Wing of Darkness"
+   ],
+   "steam_appid": 1179060,
+   "folder_names": [
+    "Wing of Darkness"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/wing-of-darkness/",
+     "download": "https://etrdream.com/game/wing-of-darkness/",
+     "button": "https://files.catbox.moe/atymk4.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.5,
+     "sha256": null,
+     "into": "YF/Content/Paks",
+     "new_folders": [],
+     "after_hint": null,
+     "after_kind": null,
+     "root": "WoD_AR_PC"
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "wonder-boy-the-dragon-s-trap",
+   "name": "Wonder Boy: The Dragon's Trap",
+   "aliases": [
+    "Wonder Boy: The Dragon's Trap"
+   ],
+   "steam_appid": 543260,
+   "folder_names": [
+    "Wonder Boy: The Dragon's Trap"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/wonder-boy-dragons-trap/",
+     "download": "https://etrdream.com/game/wonder-boy-dragons-trap/",
+     "button": "https://files.catbox.moe/huqf3u.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.5,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": "خلّي لغة اللعبة اليابانية (日本語)، والعربي يطلع بمكانها.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "yoku-s-island-express",
+   "name": "Yoku's Island Express",
+   "aliases": [
+    "Yoku's Island Express"
+   ],
+   "steam_appid": 334940,
+   "folder_names": [
+    "Yoku's Island Express"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/yokus-island-express/",
+     "download": "https://etrdream.com/game/yokus-island-express/",
+     "button": "https://files.catbox.moe/zlbp9x.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 0.3,
+     "sha256": null,
+     "into": null,
+     "new_folders": [],
+     "after_hint": "خلّي لغة اللعبة اليابانية (日本語)، والعربي يطلع بمكانها.",
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "yume-nikki",
+   "name": "Yume Nikki",
+   "aliases": [
+    "Yume Nikki"
+   ],
+   "steam_appid": 650700,
+   "folder_names": [
+    "Yume Nikki"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/yume-nikki/",
+     "download": "https://etrdream.com/game/yume-nikki/",
+     "button": "https://files.catbox.moe/6wk7s5.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 7.0,
+     "sha256": null,
+     "into": "yumenikki",
+     "new_folders": [
+      "Language"
+     ],
+     "after_hint": [
+      "افتح اللعبة من ملف Player.exe داخل مجلد yumenikki، مو من ستيم مباشرة.",
+      "من داخل اللعبة: Change Language ثم Arabic. تختارها كل مرة تفتح اللعبة."
+     ],
+     "after_kind": null
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "yumenikki-dream-diary",
+   "name": "YUMENIKKI -DREAM DIARY-",
+   "aliases": [
+    "YUMENIKKI -DREAM DIARY"
+   ],
+   "steam_appid": 774811,
+   "folder_names": [
+    "YUMENIKKI -DREAM DIARY-"
+   ],
+   "translations": [
+    {
+     "team": "etrdream",
+     "page": "https://etrdream.com/game/yumenikki-dream-diary/",
+     "download": "https://etrdream.com/game/yumenikki-dream-diary/",
+     "button": "https://file.garden/alC9qLnuWEQGo07K/DreamDiary_AR.zip",
+     "kind": "zip",
+     "tier": 3,
+     "manual": true,
+     "version": null,
+     "size_mb": 51.2,
+     "sha256": null,
+     "into": null,
+     "new_folders": [
+      "AutoTranslator",
+      "MelonLoader",
+      "Mods",
+      "UserData",
+      "UserLibs"
+     ],
+     "after_hint": null,
+     "after_kind": null
     }
    ],
    "tier": 3
@@ -15941,306 +17127,6 @@
     }
    ],
    "tier": 4
-  },
-  {
-   "id": "clair-obscur-expedition-33",
-   "name": "Clair Obscur: Expedition 33",
-   "aliases": [
-    "Clair Obscur: Expedition 33"
-   ],
-   "steam_appid": 1903340,
-   "folder_names": [
-    "Clair Obscur: Expedition 33"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/clair-obscur-expedition-33/",
-     "download": "https://etrdream.com/game/clair-obscur-expedition-33/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/Expedition_33_ETRD_v2.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 9.2,
-     "sha256": null,
-     "into": "Sandfall/Content/Paks",
-     "new_folders": [],
-     "after_hint": "من إعدادات اللعبة غيّر اللغة إلى العربية.",
-     "after_kind": null
-    }
-   ],
-   "tier": 3
-  },
-  {
-   "id": "code-vein-ii",
-   "name": "CODE VEIN II",
-   "aliases": [
-    "CODE VEIN II"
-   ],
-   "steam_appid": 2362060,
-   "folder_names": [
-    "CODE VEIN II"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/code-vein-ii/",
-     "download": "https://etrdream.com/game/code-vein-ii/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/CVII_AR@etrdream.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 2.4,
-     "sha256": null,
-     "into": "CodeVein2/Content/Paks",
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 3
-  },
-  {
-   "id": "crymachina",
-   "name": "CRYMACHINA",
-   "aliases": [
-    "CRYMACHINA"
-   ],
-   "steam_appid": 2258500,
-   "folder_names": [
-    "CRYMACHINA"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/crymachina/",
-     "download": "https://etrdream.com/game/crymachina/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/CRYMACHINA_etrdream.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 1.5,
-     "sha256": null,
-     "into": "machina/Content/Paks",
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 3
-  },
-  {
-   "id": "dolls-nest",
-   "name": "Dolls Nest",
-   "aliases": [
-    "Dolls Nest"
-   ],
-   "steam_appid": 1839430,
-   "folder_names": [
-    "Dolls Nest"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/dolls-nest/",
-     "download": "https://etrdream.com/game/dolls-nest/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/DollsNest_etrdream_AR.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 1.4,
-     "sha256": null,
-     "into": "DollsNest/Content/Paks",
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 3
-  },
-  {
-   "id": "fez",
-   "name": "FEZ",
-   "aliases": [
-    "FEZ"
-   ],
-   "steam_appid": 224760,
-   "folder_names": [
-    "FEZ"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/fez/",
-     "download": "https://etrdream.com/game/fez/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/FEZ_AR.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 13.1,
-     "sha256": null,
-     "into": "Content",
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 3
-  },
-  {
-   "id": "motorslice",
-   "name": "MOTORSLICE",
-   "aliases": [
-    "MOTORSLICE"
-   ],
-   "steam_appid": 2830030,
-   "folder_names": [
-    "MOTORSLICE"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/motorslice/",
-     "download": "https://etrdream.com/game/motorslice/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/MOTORSLICE_etrdream.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 0.1,
-     "sha256": null,
-     "into": "MotorSlice/Content/Paks",
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 3
-  },
-  {
-   "id": "soulstice",
-   "name": "Soulstice",
-   "aliases": [
-    "Soulstice"
-   ],
-   "steam_appid": 1602080,
-   "folder_names": [
-    "Soulstice"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/soulstice/",
-     "download": "https://etrdream.com/game/soulstice/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/Soulstice_etrdream.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 3.7,
-     "sha256": null,
-     "into": "Soulstice/Content/Paks",
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 3
-  },
-  {
-   "id": "stellar-blade",
-   "name": "Stellar Blade",
-   "aliases": [
-    "Stellar Blade"
-   ],
-   "steam_appid": 3489700,
-   "folder_names": [
-    "Stellar Blade"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/stellar-blade/",
-     "download": "https://etrdream.com/game/stellar-blade/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/SB_AR_ETRD.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 2.1,
-     "sha256": null,
-     "into": "SB/Content/Paks",
-     "new_folders": [],
-     "after_hint": "من إعدادات اللعبة غيّر اللغة إلى العربية.",
-     "after_kind": null
-    }
-   ],
-   "tier": 3
-  },
-  {
-   "id": "the-first-berserker-khazan",
-   "name": "The First Berserker: Khazan",
-   "aliases": [
-    "The First Berserker: Khazan"
-   ],
-   "steam_appid": 2680010,
-   "folder_names": [
-    "The First Berserker: Khazan"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/the-first-berserker-khazan/",
-     "download": "https://etrdream.com/game/the-first-berserker-khazan/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/etrdream_Khazan.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 3.5,
-     "sha256": null,
-     "into": "BBQ/Content/Paks",
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 3
-  },
-  {
-   "id": "ultra-age",
-   "name": "Ultra Age",
-   "aliases": [
-    "Ultra Age"
-   ],
-   "steam_appid": 1683100,
-   "folder_names": [
-    "Ultra Age"
-   ],
-   "translations": [
-    {
-     "team": "etrdream",
-     "page": "https://etrdream.com/game/ultra-age/",
-     "download": "https://etrdream.com/game/ultra-age/",
-     "button": "https://file.garden/alC9qLnuWEQGo07K/UltraAge_etrdream.zip",
-     "kind": "zip",
-     "tier": 3,
-     "manual": true,
-     "version": null,
-     "size_mb": 18.0,
-     "sha256": null,
-     "into": "PU/Content/Paks",
-     "new_folders": [],
-     "after_hint": null,
-     "after_kind": null
-    }
-   ],
-   "tier": 3
   }
  ],
  "allow_installers": false,

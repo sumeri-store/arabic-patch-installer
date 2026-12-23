@@ -4,8 +4,8 @@
  "exe_sha256": "ed04cb518df0e4dc77e0db37e92be076d07bd539eb383242021e1b7209628dc3",
  "exe_size": 18381016,
  "notes": "البرنامج يجيب آخر التعريبات وحده قبل ما يعرضها، ورسائل أوضح إذا الحماية منعت ملف.",
- "catalog_sha256": "98fa05fe844ee49dd08267a8a2d6d0c9af473eb625aa112024aabda473df517d",
- "catalog_path": "catalogs/98fa05fe844ee49d.json",
- "games": 496,
- "published": "2026-12-23T22:11:18"
+ "catalog_sha256": "2ff825524da6bcab1d0abe63127b9b171f72ac1645be7120aa78e4a75e863c97",
+ "catalog_path": "catalogs/2ff825524da6bcab.json",
+ "games": 519,
+ "published": "2026-12-24T00:23:56"
 }
