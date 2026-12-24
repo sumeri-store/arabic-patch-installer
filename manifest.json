@@ -1,11 +1,11 @@
 {
- "version": "2.25",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.25/ArabicPatchInstaller.exe",
- "exe_sha256": "7e91b73bcd1679ff0b9c7c79e5398b5087fb374ec94d4b5902df5f21f094a8b4",
- "exe_size": 18409613,
- "notes": "حل مشكلة تحميل تعريبات ArgusOs، وتوضيح وقت فحص الملف.",
+ "version": "2.26",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.26/ArabicPatchInstaller.exe",
+ "exe_sha256": "e4e2d7f76f95dca7dbfc99ca6509897045ab6606e59da98d163515f477840ad5",
+ "exe_size": 19501722,
+ "notes": "واجهة جديدة، وبحث عن التعريبات، وأخبار وقصص الألعاب تتجدد وحدها، وحماية أقوى.",
  "catalog_sha256": "1d6da482ca460e9fab6422b9e401296ecc66e50a96960beed88634444ae1a7d6",
  "catalog_path": "catalogs/1d6da482ca460e9f.json",
  "games": 630,
- "published": "2026-12-24T01:34:29"
+ "published": "2026-12-24T14:07:01"
 }
