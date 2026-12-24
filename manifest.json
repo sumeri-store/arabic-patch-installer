@@ -1,11 +1,11 @@
 {
- "version": "2.29",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.29/ArabicPatchInstaller.exe",
- "exe_sha256": "a042965c1f24cba986e248a87ea536421f57eb7e45ae4208cd6b44549be2b2cf",
- "exe_size": 19506629,
- "notes": "الأخبار صارت تتبدل وحدها، وأخبار أكثر.",
+ "version": "2.30",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.30/ArabicPatchInstaller.exe",
+ "exe_sha256": "113876f8a1d6b311781ab5629fe09e1c04be5e35d026b945edc1cc6c0741a69b",
+ "exe_size": 19506045,
+ "notes": "رقم جهازك صار أوضح، بمربع يلمع.",
  "catalog_sha256": "1d6da482ca460e9fab6422b9e401296ecc66e50a96960beed88634444ae1a7d6",
  "catalog_path": "catalogs/1d6da482ca460e9f.json",
  "games": 630,
- "published": "2026-12-24T15:24:11"
+ "published": "2026-12-24T15:52:05"
 }
