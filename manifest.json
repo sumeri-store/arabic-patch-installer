@@ -4,8 +4,8 @@
  "exe_sha256": "113876f8a1d6b311781ab5629fe09e1c04be5e35d026b945edc1cc6c0741a69b",
  "exe_size": 19506045,
  "notes": "رقم جهازك صار أوضح، بمربع يلمع.",
- "catalog_sha256": "1d6da482ca460e9fab6422b9e401296ecc66e50a96960beed88634444ae1a7d6",
- "catalog_path": "catalogs/1d6da482ca460e9f.json",
- "games": 630,
- "published": "2026-12-24T15:52:05"
+ "catalog_sha256": "66432b1fe63d90ea3d9bd4a5c9d9b9be872b002f05c5b778e1d4ca986118e6f4",
+ "catalog_path": "catalogs/66432b1fe63d90ea.json",
+ "games": 635,
+ "published": "2026-12-26T11:35:45"
 }
