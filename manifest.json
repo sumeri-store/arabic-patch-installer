@@ -1,11 +1,11 @@
 {
- "version": "2.34",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.34/ArabicPatchInstaller.exe",
- "exe_sha256": "5b607db2b2d737c8707b40a86b03e5e20ef76918d7cb3fbafa0b241eac0e9bbe",
- "exe_size": 19573924,
- "notes": "تثبيت أسهل لتعريبات شيزر، وزر «ثبّت من ستيم» بدون ديسكورد، وقصص تنضاف وحدها، وتصليحات كثيرة.",
+ "version": "2.35",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.35/ArabicPatchInstaller.exe",
+ "exe_sha256": "a0cf37bc611a114f2b4fd130656911e76ebc5f1270df805848d5b91b14d75196",
+ "exe_size": 19573881,
+ "notes": "حركة القصص صارت أهدأ: القصة اللي تبقى ما تتحرك.",
  "catalog_sha256": "025fdc52858478469b0df08ead8ea975d390f622786d4a6ad969f46f07c10c2d",
  "catalog_path": "catalogs/025fdc5285847846.json",
  "games": 635,
- "published": "2026-12-26T20:55:03"
+ "published": "2026-12-26T21:07:06"
 }
