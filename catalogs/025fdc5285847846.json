@@ -311,7 +311,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Castlevania-Belmonts-Curse"
     }
    ],
    "tier": 1
@@ -918,7 +919,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Hollow-Knight"
     },
     {
      "team": "etrdream",
@@ -1018,7 +1020,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Hollow-Knight-Silksong"
     }
    ],
    "tier": 1
@@ -1466,7 +1469,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_PBZ_Arabic.exe",
+     "direct": true
     },
     {
      "team": "arablocn",
@@ -1477,7 +1482,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/M-Phantom-Blade-Zero"
     }
    ],
    "tier": 1
@@ -1992,7 +1998,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/007-First-Light"
     }
    ],
    "tier": 2
@@ -2064,7 +2071,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_7DaysToDie_Arabic_1.0.1.zip",
+     "direct": true
     }
    ],
    "tier": 2,
@@ -2335,7 +2344,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_AoE2DE_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -2522,13 +2533,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/aniimo/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Aniimo.-.Asmar.Arabic.Launcher.v2026.12.20.3.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Aniimo.-.Asmar.Arabic.Launcher.v2026.12.24.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.20.3",
-     "size_mb": 172.2,
-     "sha256": "dcbcf73a704592cd8abf1b7e5bef4410e1099b1114f46154bce16c952f53447f",
-     "root": "Aniimo.-.Asmar.Arabic.Launcher.v2026.12.20.3",
+     "version": "2026.12.24.1",
+     "size_mb": 171.8,
+     "sha256": "0223c8fead87b825ee35e04d9b776deaaec79afc1280ce4c4ba790396ae5d40c",
+     "root": "Aniimo.-.Asmar.Arabic.Launcher.v2026.12.24.1",
      "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
      "silent_args": null,
@@ -2578,13 +2589,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/arknights-endfield/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Arknights.Endfield.-.Asmar.Arabic.Launcher.v2026.12.02.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Arknights.Endfield.-.Asmar.Arabic.Launcher.v2026.12.25.3.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.02.1",
-     "size_mb": 84.4,
-     "sha256": "e325e740d840c327a9661a9882d77c96ae34f1823e0161a0109ccd5003175940",
-     "root": "Arknights.Endfield.-.Asmar.Arabic.Launcher.v2026.12.02.1",
+     "version": "2026.12.25.3",
+     "size_mb": 84.9,
+     "sha256": "1b784900857e61b8c09228745ac9c4f5f0130e1c5425bf8e4d9317c933e2f3f5",
+     "root": "Arknights.Endfield.-.Asmar.Arabic.Launcher.v2026.12.25.3",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -2835,7 +2846,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_BG3_Arabic_1.0.0.zip",
+     "direct": true
     }
    ],
    "tier": 2
@@ -2940,7 +2953,7 @@
     {
      "team": "keys25",
      "page": "https://keys25.com/t/batman-arkham-city/",
-     "download": "https://keys25.com/ar-packs/downloads/BatmanArkhamCity_Arabic_Setup.zip",
+     "download": "https://keys25.com/ar-packs/downloads/BatmanArkhamCity_Arabic_Setup_V2.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
@@ -3326,7 +3339,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_BigAmbitions_Arabic_1.0.0.zip",
+     "direct": true
     }
    ],
    "tier": 2
@@ -3503,7 +3518,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Black-Myth-Wukong"
     }
    ],
    "tier": 2
@@ -4165,7 +4181,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/CONTROL-Resonant"
     }
    ],
    "tier": 2
@@ -4394,7 +4411,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_CK3_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -6107,13 +6126,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/dying-light/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dying.Light.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Dying.Light.-.Asmar.Arabic.Launcher.v2026.12.24.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.18.1",
-     "size_mb": 50.5,
-     "sha256": "cef7af11061becd605dfa18a620aea356e980a455533338aebd45a5cbcfb67f4",
-     "root": "Dying.Light.-.Asmar.Arabic.Launcher.v2026.12.18.1",
+     "version": "2026.12.24.1",
+     "size_mb": 127.0,
+     "sha256": "064f6f29d53d5dd2e4cc7448d902d130227a8ebbdef334f35ab65fc1fb8d6ed1",
+     "root": "Dying.Light.-.Asmar.Arabic.Launcher.v2026.12.24.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -6190,7 +6209,7 @@
     {
      "team": "keys25",
      "page": "https://keys25.com/t/echoes-of-the-living/",
-     "download": "https://keys25.com/ar-packs/downloads/EchoesOfTheLiving_Arabic_Setup_V3.zip",
+     "download": "https://keys25.com/ar-packs/downloads/EchoesOfTheLiving_Arabic_Setup_V4.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
@@ -6274,7 +6293,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Enshrouded_Arabic.exe",
+     "direct": true
     },
     {
      "team": "iosamai",
@@ -6909,7 +6930,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Final-Fantasy-VII-Rebirth"
     }
    ],
    "tier": 2
@@ -6963,7 +6985,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Final-Fantasy-VII-Remake-Intergrade"
     },
     {
      "team": "etrdream",
@@ -7019,7 +7042,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/FINAL+FANTASY+XV+WINDOWS+EDITION"
     }
    ],
    "tier": 2
@@ -7820,7 +7844,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_HoI4_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -8001,7 +8027,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_HITMAN_Arabic.exe",
+     "direct": true
     },
     {
      "team": "arablocn",
@@ -8012,7 +8040,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Hitman-World-of-Assassination"
     }
    ],
    "tier": 2
@@ -8528,7 +8557,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_JWE2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -8572,7 +8603,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_JWE3_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -8763,7 +8796,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_KCD2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -8809,7 +8844,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_KoH2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -8916,7 +8953,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Lies-of-P"
     }
    ],
    "tier": 2
@@ -9410,7 +9448,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Mafia-The-Old-Country/"
     }
    ],
    "tier": 2
@@ -9454,7 +9493,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_ManorLords_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -9529,13 +9570,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/mass-effect-andromeda/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Mass.Effect.Andromeda.-.Asmar.Arabic.Launcher.v2026.12.09.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Mass.Effect.Andromeda.-.Asmar.Arabic.Launcher.v2026.12.25.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.09.1",
-     "size_mb": 247.4,
-     "sha256": "e09a3229bc1f1955957d9f10b363e877083a5fadc40ff0d9ec6a73539e7bb2ed",
-     "root": "Mass.Effect.Andromeda.-.Asmar.Arabic.Launcher.v2026.12.09.1",
+     "version": "2026.12.25.1",
+     "size_mb": 247.6,
+     "sha256": "beecc7c3c04e56fa078815dc01ed606ee380e41fbaf246dea11aec7673b2be12",
+     "root": "Mass.Effect.Andromeda.-.Asmar.Arabic.Launcher.v2026.12.25.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -9864,7 +9905,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Mordor_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -10072,7 +10115,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Bannerlord_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -10109,7 +10154,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/MOUSE-P-I-For-Hire"
     }
    ],
    "tier": 2
@@ -10291,7 +10337,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/NieR-Replicant-ver-1-22474487139"
     },
     {
      "team": "etrdream",
@@ -10365,7 +10412,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/NieR-Automata"
     },
     {
      "team": "etrdream",
@@ -10583,13 +10631,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/neverness-to-everness/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/NTE.Neverness.to.Everness.-.Asmar.Arabic.Launcher.v2026.12.17.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/NTE.Neverness.to.Everness.-.Asmar.Arabic.Launcher.v2026.12.24.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.17.1",
-     "size_mb": 54.9,
-     "sha256": "6979ebe3589a654a8d61b46d382fd03f8f9dae04e967f24560557d2648777ff1",
-     "root": "NTE.Neverness.to.Everness.-.Asmar.Arabic.Launcher.v2026.12.17.1",
+     "version": "2026.12.24.1",
+     "size_mb": 56.9,
+     "sha256": "f3268da0214eb887fd80bd4d39ba22fce03ed174798c39def08442dd5085f6cb",
+     "root": "NTE.Neverness.to.Everness.-.Asmar.Arabic.Launcher.v2026.12.24.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -11163,13 +11211,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/poe2/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.23.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.24.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.23.1",
-     "size_mb": 107.3,
-     "sha256": "3367d5e0ecb14d9f7100983ccf088ba80d3586dfd57cb99b5127cb45566b1e23",
-     "root": "Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.23.1",
+     "version": "2026.12.24.1",
+     "size_mb": 108.4,
+     "sha256": "9624b77f9b7f08a2c1cb2ffc433bc2b4d207694985c78ce51a354c9f918e8060",
+     "root": "Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.24.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -11380,13 +11428,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/persona-5-royal/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Persona.5.Royal.-.Asmar.Arabic.Launcher.v2026.12.16.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Persona.5.Royal.-.Asmar.Arabic.Launcher.v2026.12.23.2.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.16.1",
-     "size_mb": 544.9,
-     "sha256": "5e8158ac1be31bce39e4da1bb2e5c643b0931d959151e50ec31f0c1bdf23216b",
-     "root": "Persona.5.Royal.-.Asmar.Arabic.Launcher.v2026.12.16.1",
+     "version": "2026.12.23.2",
+     "size_mb": 492.2,
+     "sha256": "ff064abe371bc2a4d7ab73bee5731e784aee42a7ffb2a65ab6bc4daad6c7d40d",
+     "root": "Persona.5.Royal.-.Asmar.Arabic.Launcher.v2026.12.23.2",
      "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
      "silent_args": null,
@@ -11935,7 +11983,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_RDR2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -12608,7 +12658,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Sekiro-Shadows-Die-Twice"
     }
    ],
    "tier": 2
@@ -12907,7 +12958,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Silent-Hill-2"
     },
     {
      "team": "etrdream",
@@ -12992,7 +13044,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/SILENT-HILL-F"
     }
    ],
    "tier": 2
@@ -13090,7 +13143,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/SILENT-HILL-Townfall"
     },
     {
      "team": "etrdream",
@@ -13534,7 +13588,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_SonsOfTheForest_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -13735,7 +13791,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_StardewValley_Arabic_1.0.0.zip",
+     "direct": true
     }
    ],
    "tier": 2
@@ -13867,7 +13925,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_Stellaris_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -14376,7 +14436,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/The-Blood-of-Dawnwalker"
     }
    ],
    "tier": 2
@@ -14491,7 +14552,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Skyrim_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -14665,13 +14728,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/the-last-of-us-part-i/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Last.of.Us.Part.I.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Last.of.Us.Part.I.-.Asmar.Arabic.Launcher.v2026.12.18.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.11.22.1",
-     "size_mb": 65.0,
-     "sha256": "14ea3e0b6e111a1c8393c229b133ce07c5011d60446363b96eb6970d01282916",
-     "root": "The.Last.of.Us.Part.I.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "version": "2026.12.18.1",
+     "size_mb": 56.2,
+     "sha256": "ee4621eb342d8629e8f96f79458ab6c4b6559c35430a3dac4391750609508e16",
+     "root": "The.Last.of.Us.Part.I.-.Asmar.Arabic.Launcher.v2026.12.18.1",
      "after_hint": "من إعدادات اللعبة، قائمة اللغة، اختر «العربية».",
      "steps_hint": null,
      "silent_args": null,
@@ -14691,7 +14754,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_TLOU_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -14766,7 +14831,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_TLOU2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -14980,7 +15047,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_Sims4_Arabic_1.0.0.zip",
+     "direct": true
     }
    ],
    "tier": 2
@@ -15190,7 +15259,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Pharaoh_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -15201,7 +15272,7 @@
    "aliases": [
     "Total War: SHOGUN 2"
    ],
-   "steam_appid": 201270,
+   "steam_appid": 34330,
    "folder_names": [
     "Total War: SHOGUN 2"
    ],
@@ -15249,7 +15320,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Shogun2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -15293,7 +15366,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_3K_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -15724,7 +15799,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_Vic3_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 2
@@ -15843,7 +15920,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_DoW4_Arabic_1.0.3.zip",
+     "direct": true
     }
    ],
    "tier": 2
@@ -16100,13 +16179,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/where-winds-meet/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.11.2.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.25.2.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.11.2",
-     "size_mb": 192.3,
-     "sha256": "d73f0408084683562bb81be54ade4fe36815dc3ee3e6758a933a13ea3a5149fd",
-     "root": "Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.11.2",
+     "version": "2026.12.25.2",
+     "size_mb": 191.1,
+     "sha256": "c7779979ce13712ea43df0da3e4750268f93e4df8fc59587b921d2ff25247bd3",
+     "root": "Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.25.2",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -16368,13 +16447,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/wuthering-waves/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Wuthering.Waves.-.Asmar.Arabic.Launcher.v2026.12.22.5.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Wuthering.Waves.-.Asmar.Arabic.Launcher.v2026.12.25.2.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.22.5",
+     "version": "2026.12.25.2",
      "size_mb": 41.3,
-     "sha256": "ae7c963aff146a9fe74884328de8bc670e6e82378f8abf9177f8433ce9712e37",
-     "root": "Wuthering.Waves.-.Asmar.Arabic.Launcher.v2026.12.22.5",
+     "sha256": "366dc45b58b3ea6dfefc218cba4106b198e57f6a433de453bc3e82d8109b520a",
+     "root": "Wuthering.Waves.-.Asmar.Arabic.Launcher.v2026.12.25.2",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -16933,7 +17012,8 @@
      "size_mb": null,
      "sha256": null,
      "after_kind": null,
-     "after_hint": "من الإعدادات اختر لغة النصوص Polish (البولندية): العربي يطلع بمكانها."
+     "after_hint": "من الإعدادات اختر لغة النصوص Polish (البولندية): العربي يطلع بمكانها.",
+     "button": "https://arablocn.com/loc/Alan-Wake-2"
     }
    ],
    "tier": 3
@@ -17262,7 +17342,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/End-of-Abyss"
     }
    ],
    "tier": 3
@@ -17388,7 +17469,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/High-On-Life-2"
     }
    ],
    "tier": 3
@@ -17503,7 +17585,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/Lords-Of-The-Fallen"
     }
    ],
    "tier": 3
@@ -17772,7 +17855,8 @@
      "manual": true,
      "version": null,
      "size_mb": null,
-     "sha256": null
+     "sha256": null,
+     "button": "https://arablocn.com/loc/The-Life-and-Suffering-of-Sir-Brante"
     }
    ],
    "tier": 3
@@ -19202,7 +19286,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Troy_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19262,7 +19348,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Anno117_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19292,7 +19380,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Anno1800_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19322,7 +19412,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_ARK_Arabic_1.0.1.zip",
+     "direct": true
     }
    ],
    "tier": 5,
@@ -19357,7 +19449,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Arma2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5,
@@ -19392,7 +19486,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Arma3_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5,
@@ -19517,7 +19613,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Breathedge_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19577,7 +19675,9 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
-     "page_only": true
+     "page_only": true,
+     "open": "https://drive.usercontent.google.com/download?id=15qqSnfWmmJ97rRuIFsnmWUcBaQ9-ZUHv&export=download",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19607,7 +19707,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_ContrabandPolice_Arabic_1.0.3.zip",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19638,7 +19740,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_CK2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19728,7 +19832,9 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
-     "page_only": true
+     "page_only": true,
+     "open": "https://drive.usercontent.google.com/download?id=1aeJCulKPQKUY7uRi3fHd5q1Cudr7kcxs&export=download",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19819,7 +19925,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_EoS_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19880,7 +19988,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_EU4_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -19911,7 +20021,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_EU5_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20064,7 +20176,9 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
-     "page_only": true
+     "page_only": true,
+     "open": "https://drive.usercontent.google.com/download?id=1k-358PWpfgF8FCZRe3AVdjQiegzIOBjN&export=download",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20094,7 +20208,9 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
-     "page_only": true
+     "page_only": true,
+     "open": "https://drive.usercontent.google.com/download?id=1sJ82XRmT49pL8mvQoeXz9Mel-r2wqPuS&export=download",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20155,7 +20271,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_Imperator_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20215,7 +20333,9 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
-     "page_only": true
+     "page_only": true,
+     "open": "https://drive.usercontent.google.com/download?id=1SXefyqkJvukCYiQRwedcswW580d6zbMD&export=download",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20336,7 +20456,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Metro2033_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20428,7 +20550,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Warband_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20645,7 +20769,9 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
-     "page_only": true
+     "page_only": true,
+     "open": "https://drive.usercontent.google.com/download?id=11v22jKVLhAa2gJLuccKPuzVVEV5D5IaK&export=download",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20675,7 +20801,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Zomboid_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20705,7 +20833,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Prototype2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20735,7 +20865,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Prototype_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20934,7 +21066,9 @@
      "steps_hint": null,
      "silent_args": null,
      "account": true,
-     "outside_game": true
+     "outside_game": true,
+     "open": "https://smh.sa/downloads/Shyizer_Civ6_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -20995,7 +21129,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Soulmask_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5,
@@ -21060,7 +21196,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_StrandedDeep_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21151,7 +21289,9 @@
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
-     "page_only": true
+     "page_only": true,
+     "open": "https://drive.usercontent.google.com/download?id=1u2qUHNVeb93t5H0aYWgl-doKNGdgYmB_&export=download",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21181,7 +21321,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Suzerain_Arabic_1.3.zip",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21272,7 +21414,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_TheForest_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21302,7 +21446,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Operator_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21452,7 +21598,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Attila_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21482,7 +21630,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Empire_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21512,7 +21662,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Medieval2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21542,7 +21694,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_Napoleon_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21572,7 +21726,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_RomeII_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21602,7 +21758,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_RomeR_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
@@ -21632,7 +21790,9 @@
      "after_hint": "خلي لغة اللعبة English، إلا إذا صفحة الفريق كاتبة غير هذا.",
      "steps_hint": null,
      "silent_args": null,
-     "account": true
+     "account": true,
+     "open": "https://smh.sa/downloads/Shyizer_WH2_Arabic.exe",
+     "direct": true
     }
    ],
    "tier": 5
