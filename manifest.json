@@ -1,11 +1,11 @@
 {
- "version": "2.35",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.35/ArabicPatchInstaller.exe",
- "exe_sha256": "a0cf37bc611a114f2b4fd130656911e76ebc5f1270df805848d5b91b14d75196",
- "exe_size": 19573881,
- "notes": "حركة القصص صارت أهدأ: القصة اللي تبقى ما تتحرك.",
- "catalog_sha256": "b00456a88f6cabf4627b59e7e591532ecdab05a0516e2f8cff2daaee5de0155f",
- "catalog_path": "catalogs/b00456a88f6cabf4.json",
+ "version": "2.37",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.37/ArabicPatchInstaller.exe",
+ "exe_sha256": "619a8b63c77cf385e433dbdc125d876428515957f1bb6d595e534b12fb6bca23",
+ "exe_size": 19806231,
+ "notes": "صفحة لكل لعبة بصورها ووصفها، زر «ما طلع العربي؟» يفحص السبب، تنبيه من اللعبة تتحدث أو ينزل تعريبها، طلب تعريب لعبة، وتصليح تعريبات أبو يزن.",
+ "catalog_sha256": "eb52ddd71aa7c56345b4654677da5d14d91a0fd19dabb6f48f5eb737470f0a5c",
+ "catalog_path": "catalogs/eb52ddd71aa7c563.json",
  "games": 635,
- "published": "2026-12-31T19:13:26"
+ "published": "2026-12-31T20:54:21"
 }
