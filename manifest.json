@@ -1,11 +1,11 @@
 {
- "version": "2.37",
- "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.37/ArabicPatchInstaller.exe",
- "exe_sha256": "619a8b63c77cf385e433dbdc125d876428515957f1bb6d595e534b12fb6bca23",
- "exe_size": 19806231,
- "notes": "صفحة لكل لعبة بصورها ووصفها، زر «ما طلع العربي؟» يفحص السبب، تنبيه من اللعبة تتحدث أو ينزل تعريبها، طلب تعريب لعبة، وتصليح تعريبات أبو يزن.",
+ "version": "2.38",
+ "exe_url": "https://github.com/sumeri-store/arabic-patch-installer/releases/download/v2.38/ArabicPatchInstaller.exe",
+ "exe_sha256": "09428ef5de4c7a71a4228ce01e4c53ebcfd46fcfe3d3d658d38b46851cefac29",
+ "exe_size": 19805331,
+ "notes": "الضغط على أي لعبة في القائمة أو الصورة الكبيرة صار يفتح صفحتها مباشرة، ورسالة الطلب تنسخ من زر «اطلب» فقط.",
  "catalog_sha256": "eb52ddd71aa7c56345b4654677da5d14d91a0fd19dabb6f48f5eb737470f0a5c",
  "catalog_path": "catalogs/eb52ddd71aa7c563.json",
  "games": 635,
- "published": "2026-12-31T20:54:21"
+ "published": "2027-01-01T13:48:22"
 }
