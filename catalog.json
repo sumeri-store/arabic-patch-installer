@@ -796,11 +796,11 @@
     {
      "team": "keys25",
      "page": "https://keys25.com/t/hades/",
-     "download": "https://keys25.com/ar-packs/downloads/Hades_Arabic_Setup_V2b.zip",
+     "download": "https://keys25.com/ar-packs/downloads/Hades_Arabic_Setup_V2c.zip",
      "kind": "zip",
      "tier": 2,
      "version": null,
-     "size_mb": 7.3,
+     "size_mb": 7.2,
      "sha256": null,
      "root": null,
      "new_folders": null,
@@ -981,6 +981,20 @@
      "after_hint": null
     },
     {
+     "team": "keys25",
+     "page": "https://keys25.com/t/hollow-knight-silksong/",
+     "download": "https://keys25.com/ar-packs/downloads/HollowKnightSilksong_Arabic_Setup_V2b.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 7.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
      "team": "l10hub",
      "translator": "علي العجيلي",
      "page": "https://arabic-l10-hub.pages.dev/translations/hollow-knight-silksong/",
@@ -1145,13 +1159,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/mortal-shell-ii/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Mortal.Shell.II.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Mortal.Shell.II.-.Asmar.Arabic.Launcher.v2026.12.29.5.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.11.22.1",
-     "size_mb": 41.2,
-     "sha256": "a816b1e4d1cd0346050dbd96f96266adc972d49e83d7db38f05b64a3615ab775",
-     "root": "Mortal.Shell.II.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "version": "2026.12.29.5",
+     "size_mb": 35.6,
+     "sha256": "74971b253fecefca41d4d2ef99475a97d9c748bca679cf18861835eac4dbfa92",
+     "root": "Mortal.Shell.II.-.Asmar.Arabic.Launcher.v2026.12.29.5",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -2136,6 +2150,20 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/a-plague-tale-innocence/",
+     "download": "https://ta3reebat.net/Tarib_A_Plague_Tale_Innocence_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 1.8,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -2560,13 +2588,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/anno-mutationem/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/ANNO.Mutationem.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/ANNO.Mutationem.-.Asmar.Arabic.Launcher.v2026.12.29.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.11.22.1",
-     "size_mb": 111.9,
-     "sha256": "09145c7217acbae1cfbe45fe625dceb3735bf9b75d53f4921930f4e9f55e4c5c",
-     "root": "ANNO.Mutationem.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "version": "2026.12.29.1",
+     "size_mb": 172.3,
+     "sha256": "a48797fc6d08454cbed80dc14fe60a2a09ebf2fa50b6c3f9d3b3f71caa30416a",
+     "root": "ANNO.Mutationem.-.Asmar.Arabic.Launcher.v2026.12.29.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null,
@@ -2778,13 +2806,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/attack-on-titan-3/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Attack.on.Titan.3.-.Asmar.Arabic.Launcher.v2026.12.11.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Attack.on.Titan.3.-.Asmar.Arabic.Launcher.v2026.12.27.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.11.1",
+     "version": "2026.12.27.1",
      "size_mb": 588.7,
-     "sha256": "9b7e446664908ed9396e7e6e264ce54f5e4b5465c32d70af8a9005c0ac0b8f8d",
-     "root": "Attack.on.Titan.3.-.Asmar.Arabic.Launcher.v2026.12.11.1",
+     "sha256": "08ff07cbfc147085f3ab36cb428907e5ec8eba54b28a5aeede66b7f14cd54838",
+     "root": "Attack.on.Titan.3.-.Asmar.Arabic.Launcher.v2026.12.27.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -3253,6 +3281,47 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "beyond-hanwell",
+   "name": "Beyond Hanwell",
+   "aliases": [],
+   "steam_appid": 2565550,
+   "folder_names": [
+    "Beyond Hanwell"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/beyond-hanwell/",
+     "download": "https://keys25.com/ar-packs/downloads/BeyondHanwell_Arabic_Setup_V2b.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 79.3,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
+     "team": "arabpatch",
+     "page": "https://arabpatch.com/games/beyond-hanwell/",
+     "download": "https://arabpatch.com/download/beyond-hanwell-v1.0.0#/beyond-hanwell-v1.0.0.zip",
+     "kind": "zip",
+     "tier": 4,
+     "version": "1.0.0",
+     "size_mb": 109.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": [],
+     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
+     "steps_hint": null,
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -4710,6 +4779,34 @@
    ]
   },
   {
+   "id": "darkest-dungeon",
+   "name": "Darkest Dungeon®",
+   "aliases": [
+    "Darkest Dungeon"
+   ],
+   "steam_appid": 262060,
+   "folder_names": [
+    "Darkest Dungeon®"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/darkest-dungeon/",
+     "download": "https://ta3reebat.net/Tarib_Darkest_Dungeon_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 1.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "darq",
    "name": "DARQ",
    "aliases": [
@@ -5605,13 +5702,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/divinity-original-sin-2/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Divinity.Original.Sin.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Divinity.Original.Sin.2.-.Asmar.Arabic.Launcher.v2026.12.27.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.11.22.1",
-     "size_mb": 193.0,
-     "sha256": "29432cecbcadbc24196e32e425b73b99f02a7f8606f3847996ab0d274c9a6526",
-     "root": "Divinity.Original.Sin.2.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "version": "2026.12.27.1",
+     "size_mb": 207.7,
+     "sha256": "e9e82d4c1768de2798adf16ddb45f205c3a87dc1bce20e931dce9fc0508f66ba",
+     "root": "Divinity.Original.Sin.2.-.Asmar.Arabic.Launcher.v2026.12.27.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -6083,13 +6180,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/duskfade/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Duskfade.-.Asmar.Arabic.Launcher.v2026.12.17.3.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Duskfade.-.Asmar.Arabic.Launcher.v2026.12.28.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.17.3",
-     "size_mb": 40.1,
-     "sha256": "f680186789f354c722c3a027701c870ba33857fdc8368d1160f7e4e9a1157fd1",
-     "root": "Duskfade.-.Asmar.Arabic.Launcher.v2026.12.17.3",
+     "version": "2026.12.28.1",
+     "size_mb": 40.9,
+     "sha256": "d63f82d9bfdf1d4d80cb225ea89d0897d88518dc4f0d68b6d8f9a9667872b834",
+     "root": "Duskfade.-.Asmar.Arabic.Launcher.v2026.12.28.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -7328,13 +7425,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/granblue-fantasy-relink/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Granblue.Fantasy.Relink.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Granblue.Fantasy.Relink.-.Asmar.Arabic.Launcher.v2026.12.30.2.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.11.22.1",
-     "size_mb": 53.8,
-     "sha256": "214cf141b7fcf3935ba49109ba31d540548b9f4806e43850633ba761f1cc0f69",
-     "root": "Granblue.Fantasy.Relink.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "version": "2026.12.30.2",
+     "size_mb": 58.7,
+     "sha256": "c11ec9da561a19b2ba5418722d7b8bb892b7482b3e58d8ea73fd04c8e450a7cb",
+     "root": "Granblue.Fantasy.Relink.-.Asmar.Arabic.Launcher.v2026.12.30.2",
      "after_hint": "خلّي لغة اللعبة English (الإنجليزية): العربي يطلع بمكانها.",
      "steps_hint": null,
      "silent_args": null,
@@ -7720,6 +7817,34 @@
    "tier": 2
   },
   {
+   "id": "halo-infinite",
+   "name": "Halo Infinite",
+   "aliases": [
+    "Halo Infinite"
+   ],
+   "steam_appid": 1240440,
+   "folder_names": [
+    "Halo Infinite"
+   ],
+   "translations": [
+    {
+     "team": "ta3reebat",
+     "page": "https://ta3reebat.com/translations/halo-infinite/",
+     "download": "https://ta3reebat.net/Tarib_Halo_Infinite_Campaign_Installer.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 4.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "halo-campaign-evolved",
    "name": "Halo: Campaign Evolved",
    "aliases": [
@@ -7932,13 +8057,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/heros-adventure/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Heros.Adventure.Road.to.Passion.-.Asmar.Arabic.Launcher.v2026.12.23.3.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Hero.s.Adventure.Road.to.Passion.-.Asmar.Arabic.Launcher.v2026.12.27.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.23.3",
-     "size_mb": 97.2,
-     "sha256": "611c6f8c5926bcc3e3b0ffaebf6739345b70f0b685b11957f49d3b382bf8dd54",
-     "root": "Hero's.Adventure.Road.to.Passion.-.Asmar.Arabic.Launcher.v2026.12.23.3",
+     "version": "2026.12.27.1",
+     "size_mb": 97.3,
+     "sha256": "a9ac25731fb5db32ba2124535e1e665207cc134b37651c5da9021c165a85489d",
+     "root": "Hero's.Adventure.Road.to.Passion.-.Asmar.Arabic.Launcher.v2026.12.27.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -8132,6 +8257,34 @@
    "tier": 2
   },
   {
+   "id": "homura-hime",
+   "name": "Homura Hime",
+   "aliases": [
+    "Homura Hime"
+   ],
+   "steam_appid": 1820000,
+   "folder_names": [
+    "Homura Hime"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/homura-hime/",
+     "download": "https://keys25.com/ar-packs/downloads/HomuraHime_Arabic_Setup_V10.1.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 148.5,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "honkai-star-rail",
    "name": "Honkai: Star Rail",
    "aliases": [
@@ -8145,13 +8298,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/honkai-star-rail/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Honkai.Star.Rail.-.Asmar.Arabic.Launcher.v2026.12.23.3.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Honkai.Star.Rail.-.Asmar.Arabic.Launcher.v2026.12.28.2.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.23.3",
-     "size_mb": 248.7,
-     "sha256": "d0952fc62dd30f3fd2210495ad78d1cfc39da224b22b63029fed7ab93d590a77",
-     "root": "Honkai.Star.Rail.-.Asmar.Arabic.Launcher.v2026.12.23.3",
+     "version": "2026.12.28.2",
+     "size_mb": 248.9,
+     "sha256": "fd12a66d16f49086339d095357a3dfecc309d192019ed37508ed9e7d54f30029",
+     "root": "Honkai.Star.Rail.-.Asmar.Arabic.Launcher.v2026.12.28.2",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -11211,13 +11364,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/poe2/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.24.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.30.2.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.24.1",
-     "size_mb": 108.4,
-     "sha256": "9624b77f9b7f08a2c1cb2ffc433bc2b4d207694985c78ce51a354c9f918e8060",
-     "root": "Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.24.1",
+     "version": "2026.12.30.2",
+     "size_mb": 111.2,
+     "sha256": "fb30508af6fa0edae7084afc336377c97236e3c25fd9ca45dd6d73c7f4bdd8a2",
+     "root": "Path.of.Exile.2.-.Asmar.Arabic.Launcher.v2026.12.30.2",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -12012,6 +12165,20 @@
      "steps_hint": null,
      "silent_args": null,
      "after_kind": null
+    },
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/remothered-red-nuns-legacy/",
+     "download": "https://keys25.com/ar-packs/downloads/RemotheredRedNunsLegacy_Arabic_Setup.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 20.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -12650,6 +12817,20 @@
      "after_hint": null
     },
     {
+     "team": "keys25",
+     "page": "https://keys25.com/t/sekiro/",
+     "download": "https://keys25.com/ar-packs/downloads/Sekiro_Arabic_Setup_V6c.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 7.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    },
+    {
      "team": "arablocn",
      "page": "https://arablocn.com/sekiro-shadows-die-twice/",
      "download": "https://arablocn.com/sekiro-shadows-die-twice/",
@@ -13179,13 +13360,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/silver_palace/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Silver.Palace.-.Asmar.Arabic.Launcher.v2026.12.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Silver.Palace.-.Asmar.Arabic.Launcher.v2026.12.31.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.22.1",
-     "size_mb": 37.0,
-     "sha256": "ba6042924d9ce2e10521f19adc99d3bcf384c894fee683f4cafa1a86418dd360",
-     "root": "Silver.Palace.-.Asmar.Arabic.Launcher.v2026.12.22.1",
+     "version": "2026.12.31.1",
+     "size_mb": 43.8,
+     "sha256": "98f9927b380c1590f80d96283297c972c6241debed463e171490ac4cd6df3a62",
+     "root": "Silver.Palace.-.Asmar.Arabic.Launcher.v2026.12.31.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -14646,13 +14827,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/evil-within-2/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Evil.Within.2.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Evil.Within.2.-.Asmar.Arabic.Launcher.v2026.12.28.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.11.22.1",
-     "size_mb": 38.5,
-     "sha256": "bc55a1d81bb3fe995fe08cd951013cbae92498f0fd1d4b2368db05b9dd6ea0cd",
-     "root": "The.Evil.Within.2.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "version": "2026.12.28.1",
+     "size_mb": 29.9,
+     "sha256": "f8f10b8387b933afa0280f8230c9018c8852ccfaf54125b48400178297d0a62b",
+     "root": "The.Evil.Within.2.-.Asmar.Arabic.Launcher.v2026.12.28.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -14923,6 +15104,34 @@
    "tier": 2
   },
   {
+   "id": "the-mute-house",
+   "name": "THE MUTE HOUSE",
+   "aliases": [
+    "The Mute House"
+   ],
+   "steam_appid": 2219890,
+   "folder_names": [
+    "THE MUTE HOUSE"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/the-mute-house/",
+     "download": "https://keys25.com/ar-packs/downloads/TheMuteHouse_Arabic_Setup_V1b.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 26.2,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
+    }
+   ],
+   "tier": 2
+  },
+  {
    "id": "the-outer-worlds-spacer-s-choice-edition",
    "name": "The Outer Worlds: Spacer's Choice Edition",
    "aliases": [],
@@ -14990,13 +15199,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/sds-origin/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Seven.Deadly.Sins.Origin.-.Asmar.Arabic.Launcher.v2026.11.22.1.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/The.Seven.Deadly.Sins.Origin.-.Asmar.Arabic.Launcher.v2027.01.01.2.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.11.22.1",
-     "size_mb": 42.4,
-     "sha256": "e9fa96be63755ff83badbf83ac7a4257576de44e0024eef3112332512e4503c7",
-     "root": "The.Seven.Deadly.Sins.Origin.-.Asmar.Arabic.Launcher.v2026.11.22.1",
+     "version": "2027.01.01.2",
+     "size_mb": 89.0,
+     "sha256": "2e83ca490915c0c658151b0f6d0b20e7fa8ec5f88ea6b80b0bb6cea21ee1e30e",
+     "root": "The.Seven.Deadly.Sins.Origin.-.Asmar.Arabic.Launcher.v2027.01.01.2",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -15165,6 +15374,34 @@
      "silent_args": null,
      "after_kind": "none",
      "after_hint": null
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "them-and-us",
+   "name": "Them and Us",
+   "aliases": [
+    "Them and Us"
+   ],
+   "steam_appid": 915600,
+   "folder_names": [
+    "Them and Us"
+   ],
+   "translations": [
+    {
+     "team": "keys25",
+     "page": "https://keys25.com/t/them-and-us/",
+     "download": "https://keys25.com/ar-packs/downloads/ThemAndUs_Arabic_Setup_V1c.zip",
+     "kind": "zip",
+     "tier": 2,
+     "version": null,
+     "size_mb": 44.9,
+     "sha256": null,
+     "root": null,
+     "new_folders": null,
+     "steps_hint": "تنفتح نافذة الفريق: اضغط زر التثبيت فيها، وبعدها سدّها.",
+     "silent_args": null
     }
    ],
    "tier": 2
@@ -16182,13 +16419,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/where-winds-meet/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.25.2.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.26.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.25.2",
+     "version": "2026.12.26.1",
      "size_mb": 191.1,
-     "sha256": "c7779979ce13712ea43df0da3e4750268f93e4df8fc59587b921d2ff25247bd3",
-     "root": "Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.25.2",
+     "sha256": "ea774178b91c1efe49bb1cfd8f63502cf2e3e3053f0c31bdc1942304e2a2d979",
+     "root": "Where.Winds.Meet.-.Asmar.Arabic.Launcher.v2026.12.26.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -16911,13 +17148,13 @@
     {
      "team": "asmar",
      "page": "https://asmar-ar.com/games/zenless-zone-zero/",
-     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Zenless.Zone.Zero.-.Asmar.Arabic.Launcher.v2026.12.20.2.zip",
+     "download": "https://github.com/asmar2027/asmar-downloads/releases/download/launchers/Zenless.Zone.Zero.-.Asmar.Arabic.Launcher.v2026.12.29.1.zip",
      "kind": "zip",
      "tier": 2,
-     "version": "2026.12.20.2",
-     "size_mb": 256.3,
-     "sha256": "b7f547fafcc09424ba0ef791d90c59978a2c258359ffa4675ef4b2afff5cfcbb",
-     "root": "Zenless.Zone.Zero.-.Asmar.Arabic.Launcher.v2026.12.20.2",
+     "version": "2026.12.29.1",
+     "size_mb": 256.9,
+     "sha256": "81b111a4fbee52dce840f387f519b302a04ad6fab5a4a0c3e024c86e62adbb4f",
+     "root": "Zenless.Zone.Zero.-.Asmar.Arabic.Launcher.v2026.12.29.1",
      "after_hint": null,
      "steps_hint": null,
      "silent_args": null
@@ -18225,33 +18462,6 @@
       "LICENSES"
      ],
      "after_hint": null,
-     "steps_hint": null,
-     "silent_args": null
-    }
-   ],
-   "tier": 4
-  },
-  {
-   "id": "beyond-hanwell",
-   "name": "Beyond Hanwell",
-   "aliases": [],
-   "steam_appid": 2565550,
-   "folder_names": [
-    "Beyond Hanwell"
-   ],
-   "translations": [
-    {
-     "team": "arabpatch",
-     "page": "https://arabpatch.com/games/beyond-hanwell/",
-     "download": "https://arabpatch.com/download/beyond-hanwell-v1.0.0#/beyond-hanwell-v1.0.0.zip",
-     "kind": "zip",
-     "tier": 4,
-     "version": "1.0.0",
-     "size_mb": 109.5,
-     "sha256": null,
-     "root": null,
-     "new_folders": [],
-     "after_hint": "مهم: خلّي لغة النصوص بإعدادات اللعبة English، وتطلع بالعربي.",
      "steps_hint": null,
      "silent_args": null
     }

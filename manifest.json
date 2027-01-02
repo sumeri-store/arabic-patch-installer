@@ -4,8 +4,8 @@
  "exe_sha256": "09428ef5de4c7a71a4228ce01e4c53ebcfd46fcfe3d3d658d38b46851cefac29",
  "exe_size": 19805331,
  "notes": "الضغط على أي لعبة في القائمة أو الصورة الكبيرة صار يفتح صفحتها مباشرة، ورسالة الطلب تنسخ من زر «اطلب» فقط.",
- "catalog_sha256": "eb52ddd71aa7c56345b4654677da5d14d91a0fd19dabb6f48f5eb737470f0a5c",
- "catalog_path": "catalogs/eb52ddd71aa7c563.json",
- "games": 635,
- "published": "2027-01-01T13:48:22"
+ "catalog_sha256": "1cc68f3f8ed2513e556ee8b58ac3335d71ce92e035c717b90995cfd3e455be7d",
+ "catalog_path": "catalogs/1cc68f3f8ed2513e.json",
+ "games": 640,
+ "published": "2027-01-02T11:39:32"
 }
